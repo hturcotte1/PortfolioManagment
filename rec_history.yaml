@@ -1138,3 +1138,18 @@
   executed_shares: null
   resolved_at: null
   created_at: '2026-11-04T02:28:58Z'
+- rec_id: b7cecd77
+  date: '2026-12-01'
+  ticker: ROKU
+  action: buy
+  size:
+    display: Deploy 29% of cash -> $321 -> 2 shares (would be 2.5% of portfolio)
+    shares: 2
+    dollars: 321.04
+  status: pending
+  user_reason: null
+  counter_proposal: null
+  executed_price: null
+  executed_shares: null
+  resolved_at: null
+  created_at: '2026-12-01T00:26:07Z'

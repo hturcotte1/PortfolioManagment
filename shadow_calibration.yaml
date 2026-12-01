@@ -1,11 +1,11 @@
-generated_at: '2026-11-28'
+generated_at: '2026-12-01'
 horizons:
 - 5
 - 10
 - 20
 benchmark: SPY
 direction: long
-total_records: 418
+total_records: 420
 by_failed_signal:
   news:
     count: 138
@@ -23,32 +23,32 @@ by_failed_signal:
         avg_excess_return: -0.035770742739455526
         avg_forward_return: -0.039254256984873996
       '20':
-        n_realized: 120
-        n_pending: 18
-        hit_rate: 0.3333333333333333
-        avg_excess_return: -0.0651033876939585
-        avg_forward_return: -0.06575961740122999
+        n_realized: 122
+        n_pending: 16
+        hit_rate: 0.3442622950819672
+        avg_excess_return: -0.0614810835549468
+        avg_forward_return: -0.06263774724855246
   sector_momentum:
-    count: 262
+    count: 264
     horizons:
       '5':
         n_realized: 262
-        n_pending: 0
+        n_pending: 2
         hit_rate: 0.49236641221374045
         avg_excess_return: -0.015566902736296356
         avg_forward_return: -0.013325976062103935
       '10':
-        n_realized: 259
+        n_realized: 261
         n_pending: 3
-        hit_rate: 0.43243243243243246
-        avg_excess_return: -0.022297693740779556
-        avg_forward_return: -0.021148927716994084
+        hit_rate: 0.42911877394636017
+        avg_excess_return: -0.02314667494588341
+        avg_forward_return: -0.022202624408662226
       '20':
-        n_realized: 241
-        n_pending: 21
-        hit_rate: 0.4107883817427386
-        avg_excess_return: -0.03349142891064493
-        avg_forward_return: -0.0354013326917367
+        n_realized: 242
+        n_pending: 22
+        hit_rate: 0.4132231404958678
+        avg_excess_return: -0.0332759271327474
+        avg_forward_return: -0.035306792893560514
   trump_endorse:
     count: 14
     horizons:
@@ -92,26 +92,26 @@ by_failed_signal:
         avg_excess_return: -0.11547053140704866
         avg_forward_return: -0.09855250664745481
 overall:
-  count: 418
+  count: 420
   horizons:
     '5':
       n_realized: 418
-      n_pending: 0
+      n_pending: 2
       hit_rate: 0.4473684210526316
       avg_excess_return: -0.01984341440285024
       avg_forward_return: -0.019270059695655428
     '10':
-      n_realized: 415
+      n_realized: 417
       n_pending: 3
-      hit_rate: 0.43132530120481927
-      avg_excess_return: -0.02967443858185345
-      avg_forward_return: -0.029690539541807046
+      hit_rate: 0.4292565947242206
+      avg_excess_return: -0.0301704352361699
+      avg_forward_return: -0.03030908057987841
     '20':
-      n_realized: 377
-      n_pending: 41
-      hit_rate: 0.38461538461538464
-      avg_excess_return: -0.0469625454056914
-      avg_forward_return: -0.0478043846420647
+      n_realized: 380
+      n_pending: 40
+      hit_rate: 0.3894736842105263
+      avg_excess_return: -0.04572238233429892
+      avg_forward_return: -0.04680375470465077
 trump:
   count: 14
   by_valence:
