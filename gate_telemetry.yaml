@@ -1170,12 +1170,12 @@
     outage: 0
     unknown: 0
 - date: '2026-12-01'
-  candidates_evaluated: 10
-  cleared_primary: 1
+  candidates_evaluated: 11
+  cleared_primary: 0
   cleared_insider_promotion: 0
   blocked_by:
     technical: 4
-    sector_momentum: 5
+    sector_momentum: 7
     news: 0
     trump: 0
     earnings_window: 0
@@ -1185,6 +1185,22 @@
     soft_veto: 0
     trump_block: 0
   near_miss:
+  - ticker: CRWD
+    passed:
+    - technical
+    - news
+    failed: sector_momentum
+    insider_score: 0
+    insider_status: zero
+    news_status: ok
+  - ticker: LRCX
+    passed:
+    - technical
+    - news
+    failed: sector_momentum
+    insider_score: 0
+    insider_status: zero
+    news_status: ok
   - ticker: NET
     passed:
     - technical
@@ -1193,7 +1209,7 @@
     insider_score: 0
     insider_status: zero
     news_status: ok
-  - ticker: PANW
+  - ticker: ZS
     passed:
     - technical
     - news
@@ -1210,11 +1226,11 @@
     firings: []
   insider:
     scored: 0
-    zero: 2
+    zero: 4
     unavailable: 0
-    not_evaluated: 8
+    not_evaluated: 7
   news:
-    ok: 6
+    ok: 7
     empty: 0
     outage: 0
     unknown: 4

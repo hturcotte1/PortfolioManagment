@@ -13,7 +13,7 @@
   idea_id: fc242aea
   first_seen: '2026-05-21'
   last_seen: '2026-12-01'
-  last_rank: 32
+  last_rank: 33
   last_score: 1.0
   last_why: Momentum signal
   verdict: open
@@ -44,7 +44,7 @@
   idea_id: 6539c7c4
   first_seen: '2026-05-21'
   last_seen: '2026-12-01'
-  last_rank: 37
+  last_rank: 38
   last_score: 1.0
   last_why: Momentum signal
   verdict: open
@@ -88,12 +88,12 @@
   last_score: 2.5
   last_why: Momentum signal
   swing_plan:
-    entry_low: 351.73
+    entry_low: 351.72
     entry_high: 357.79
-    entry_zone: $351.73 - $357.79
-    stop: 340.36
+    entry_zone: $351.72 - $357.79
+    stop: 340.34
     stop_pct: -4.1
-    target: 383.56
+    target: 383.59
     target_pct: 8.1
     reward_risk: 2.0
     hold_window: 2-3 weeks
@@ -248,7 +248,7 @@
   idea_id: cf9741a9
   first_seen: '2026-07-29'
   last_seen: '2026-12-01'
-  last_rank: 35
+  last_rank: 36
   last_score: 1.0
   last_why: Momentum signal
   swing_plan:
@@ -267,18 +267,18 @@
 - ticker: MA
   idea_id: 83125cc8
   first_seen: '2026-07-30'
-  last_seen: '2026-11-28'
-  last_rank: 9
+  last_seen: '2026-12-01'
+  last_rank: 15
   last_score: 2.5
   last_why: Momentum signal
   swing_plan:
-    entry_low: 662.81
-    entry_high: 673.87
-    entry_zone: $662.81 - $673.87
-    stop: 642.08
+    entry_low: 659.68
+    entry_high: 670.59
+    entry_zone: $659.68 - $670.59
+    stop: 639.21
     stop_pct: -3.9
-    target: 720.86
-    target_pct: 7.9
+    target: 716.98
+    target_pct: 7.8
     reward_risk: 2.0
     hold_window: 2-3 weeks
   verdict: open
@@ -428,19 +428,10 @@
   idea_id: a31c4739
   first_seen: '2026-09-10'
   last_seen: '2026-12-01'
-  last_rank: 14
-  last_score: 2.5
+  last_rank: 31
+  last_score: 2.0
   last_why: Momentum signal
-  swing_plan:
-    entry_low: 159.67
-    entry_high: 161.93
-    entry_zone: $159.67 - $161.93
-    stop: 155.44
-    stop_pct: -3.3
-    target: 171.52
-    target_pct: 6.7
-    reward_risk: 2.0
-    hold_window: 2-3 weeks
+  swing_plan: null
   verdict: open
   verdict_at: null
   user_note: null
@@ -612,7 +603,7 @@
   idea_id: babbb87b
   first_seen: '2026-10-07'
   last_seen: '2026-12-01'
-  last_rank: 15
+  last_rank: 14
   last_score: 2.5
   last_why: Momentum signal
   swing_plan:
@@ -643,7 +634,7 @@
   idea_id: dda1d8f1
   first_seen: '2026-10-12'
   last_seen: '2026-12-01'
-  last_rank: 33
+  last_rank: 34
   last_score: 1.0
   last_why: Momentum signal
   swing_plan:
@@ -841,10 +832,10 @@
     entry_low: 10.45
     entry_high: 11.47
     entry_zone: $10.45 - $11.47
-    stop: 8.54
-    stop_pct: -22.1
-    target: 15.8
-    target_pct: 44.2
+    stop: 8.53
+    stop_pct: -22.2
+    target: 15.82
+    target_pct: 44.3
     reward_risk: 2.0
     hold_window: 2-3 weeks
   verdict: open
@@ -874,7 +865,7 @@
   idea_id: 09bd6a35
   first_seen: '2026-10-30'
   last_seen: '2026-12-01'
-  last_rank: 36
+  last_rank: 37
   last_score: 1.0
   last_why: Momentum signal
   swing_plan:
@@ -1238,7 +1229,7 @@
   idea_id: 110be084
   first_seen: '2026-11-23'
   last_seen: '2026-12-01'
-  last_rank: 31
+  last_rank: 32
   last_score: 1.0
   last_why: Momentum signal
   swing_plan:
@@ -1638,7 +1629,7 @@
   idea_id: c3d33ec2
   first_seen: '2026-12-01'
   last_seen: '2026-12-01'
-  last_rank: 34
+  last_rank: 35
   last_score: 1.0
   last_why: Momentum signal
   swing_plan:
