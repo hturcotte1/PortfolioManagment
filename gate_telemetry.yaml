@@ -1163,11 +1163,11 @@
     unknown: 4
 - date: '2026-12-02'
   candidates_evaluated: 3
-  cleared_primary: 1
+  cleared_primary: 0
   cleared_insider_promotion: 0
   blocked_by:
     technical: 2
-    sector_momentum: 0
+    sector_momentum: 1
     news: 0
     trump: 0
     earnings_window: 0

@@ -16135,14 +16135,14 @@
       excess_return: 0.1266483659859779
       hit: true
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-02'
+      exit_price: 1086.6700439453125
+      benchmark_exit_price: 738.8599853515625
+      forward_return: 0.06426723170937354
+      benchmark_forward_return: -0.02333085377089811
+      excess_return: 0.08759808548027165
+      hit: true
   last_updated: '2026-12-02'
 - ticker: FSLR
   miss_date: '2026-11-03'
@@ -16177,14 +16177,14 @@
       excess_return: -0.152239370285971
       hit: false
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-02'
+      exit_price: 153.0399932861328
+      benchmark_exit_price: 738.8599853515625
+      forward_return: -0.18487353775694906
+      benchmark_forward_return: -0.02333085377089811
+      excess_return: -0.16154268398605096
+      hit: false
   last_updated: '2026-12-02'
 - ticker: OKLO
   miss_date: '2026-11-03'
@@ -16219,14 +16219,14 @@
       excess_return: -0.013782798563414855
       hit: false
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-02'
+      exit_price: 22.834999084472656
+      benchmark_exit_price: 738.8599853515625
+      forward_return: -0.028297911299035906
+      benchmark_forward_return: -0.02333085377089811
+      excess_return: -0.004967057528137794
+      hit: false
   last_updated: '2026-12-02'
 - ticker: PYPL
   miss_date: '2026-11-03'
@@ -16261,14 +16261,14 @@
       excess_return: 0.027425648011248204
       hit: true
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-02'
+      exit_price: 60.380001068115234
+      benchmark_exit_price: 738.8599853515625
+      forward_return: 0.025214374714480646
+      benchmark_forward_return: -0.02333085377089811
+      excess_return: 0.04854522848537876
+      hit: true
   last_updated: '2026-12-02'
 - ticker: TEM
   miss_date: '2026-11-03'
@@ -16303,14 +16303,14 @@
       excess_return: -0.1864898478613209
       hit: false
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-02'
+      exit_price: 63.20000076293945
+      benchmark_exit_price: 738.8599853515625
+      forward_return: -0.2178218022782051
+      benchmark_forward_return: -0.02333085377089811
+      excess_return: -0.194490948507307
+      hit: false
   last_updated: '2026-12-02'
 - ticker: TOST
   miss_date: '2026-11-03'
@@ -16345,14 +16345,14 @@
       excess_return: 0.03563428287695314
       hit: true
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-02'
+      exit_price: 35.5099983215332
+      benchmark_exit_price: 738.8599853515625
+      forward_return: 0.05105811697238254
+      benchmark_forward_return: -0.02333085377089811
+      excess_return: 0.07438897074328066
+      hit: true
   last_updated: '2026-12-02'
 - ticker: COST
   miss_date: '2026-11-04'
