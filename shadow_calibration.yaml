@@ -1,4 +1,4 @@
-generated_at: '2026-12-01'
+generated_at: '2026-12-02'
 horizons:
 - 5
 - 10
@@ -23,11 +23,11 @@ by_failed_signal:
         avg_excess_return: -0.035770742739455526
         avg_forward_return: -0.039254256984873996
       '20':
-        n_realized: 122
-        n_pending: 16
-        hit_rate: 0.3442622950819672
-        avg_excess_return: -0.0614810835549468
-        avg_forward_return: -0.06263774724855246
+        n_realized: 124
+        n_pending: 14
+        hit_rate: 0.3548387096774194
+        avg_excess_return: -0.060090622851375626
+        avg_forward_return: -0.06152533366765677
   sector_momentum:
     count: 267
     horizons:
@@ -38,17 +38,17 @@ by_failed_signal:
         avg_excess_return: -0.015566902736296356
         avg_forward_return: -0.013325976062103935
       '10':
-        n_realized: 261
-        n_pending: 6
-        hit_rate: 0.42911877394636017
-        avg_excess_return: -0.02314667494588341
-        avg_forward_return: -0.022202624408662226
+        n_realized: 262
+        n_pending: 5
+        hit_rate: 0.42748091603053434
+        avg_excess_return: -0.023156308879216297
+        avg_forward_return: -0.022218751483405828
       '20':
-        n_realized: 242
-        n_pending: 25
-        hit_rate: 0.4132231404958678
-        avg_excess_return: -0.0332759271327474
-        avg_forward_return: -0.035306792893560514
+        n_realized: 244
+        n_pending: 23
+        hit_rate: 0.4098360655737705
+        avg_excess_return: -0.03449846577545602
+        avg_forward_return: -0.03666346858166809
   trump_endorse:
     count: 14
     horizons:
@@ -101,17 +101,17 @@ overall:
       avg_excess_return: -0.01984341440285024
       avg_forward_return: -0.019270059695655428
     '10':
-      n_realized: 417
-      n_pending: 6
-      hit_rate: 0.4292565947242206
-      avg_excess_return: -0.0301704352361699
-      avg_forward_return: -0.03030908057987841
+      n_realized: 418
+      n_pending: 5
+      hit_rate: 0.42822966507177035
+      avg_excess_return: -0.03015967047598552
+      avg_forward_return: -0.030299795501915746
     '20':
-      n_realized: 380
-      n_pending: 43
-      hit_rate: 0.3894736842105263
-      avg_excess_return: -0.04572238233429892
-      avg_forward_return: -0.04680375470465077
+      n_realized: 384
+      n_pending: 39
+      hit_rate: 0.390625
+      avg_excess_return: -0.046067452109341295
+      avg_forward_return: -0.04732918086437162
 trump:
   count: 14
   by_valence:
