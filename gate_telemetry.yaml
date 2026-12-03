@@ -1162,12 +1162,12 @@
     outage: 0
     unknown: 2
 - date: '2026-12-03'
-  candidates_evaluated: 3
-  cleared_primary: 1
+  candidates_evaluated: 15
+  cleared_primary: 0
   cleared_insider_promotion: 0
   blocked_by:
     technical: 2
-    sector_momentum: 0
+    sector_momentum: 13
     news: 0
     trump: 0
     earnings_window: 0
@@ -1176,7 +1176,47 @@
     regime: 0
     soft_veto: 0
     trump_block: 0
-  near_miss: []
+  near_miss:
+  - ticker: FTNT
+    passed:
+    - technical
+    - news
+    failed: sector_momentum
+    insider_score: 0
+    insider_status: zero
+    news_status: ok
+  - ticker: QLYS
+    passed:
+    - technical
+    - news
+    failed: sector_momentum
+    insider_score: 0
+    insider_status: zero
+    news_status: ok
+  - ticker: RBRK
+    passed:
+    - technical
+    - news
+    failed: sector_momentum
+    insider_score: 0
+    insider_status: zero
+    news_status: ok
+  - ticker: S
+    passed:
+    - technical
+    - news
+    failed: sector_momentum
+    insider_score: 0
+    insider_status: zero
+    news_status: ok
+  - ticker: TOST
+    passed:
+    - technical
+    - news
+    failed: sector_momentum
+    insider_score: 0
+    insider_status: zero
+    news_status: ok
   trump:
     mentions: 0
     endorsements: 0
@@ -1186,11 +1226,11 @@
     firings: []
   insider:
     scored: 0
-    zero: 0
+    zero: 5
     unavailable: 0
-    not_evaluated: 3
+    not_evaluated: 10
   news:
-    ok: 1
+    ok: 13
     empty: 0
     outage: 0
     unknown: 2
