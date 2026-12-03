@@ -1168,3 +1168,18 @@
   executed_shares: null
   resolved_at: null
   created_at: '2026-12-02T09:08:36Z'
+- rec_id: e9835a02
+  date: '2026-12-03'
+  ticker: ABNB
+  action: buy
+  size:
+    display: Deploy 33% of cash -> $369 -> 2 shares (would be 2.9% of portfolio)
+    shares: 2
+    dollars: 368.64
+  status: pending
+  user_reason: null
+  counter_proposal: null
+  executed_price: null
+  executed_shares: null
+  resolved_at: null
+  created_at: '2026-12-03T13:38:11Z'
