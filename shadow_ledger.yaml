@@ -16679,14 +16679,14 @@
       excess_return: -0.0892527647181613
       hit: false
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-04'
+      exit_price: 150.8699951171875
+      benchmark_exit_price: 729.6799926757812
+      forward_return: -0.09842238305926053
+      benchmark_forward_return: -0.008411815242474304
+      excess_return: -0.09001056781678622
+      hit: false
   last_updated: '2026-12-04'
 - ticker: REGN
   miss_date: '2026-11-05'
@@ -16721,14 +16721,14 @@
       excess_return: 0.04162844851148852
       hit: true
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-04'
+      exit_price: 1019.2999877929688
+      benchmark_exit_price: 729.6799926757812
+      forward_return: 0.11542752360785884
+      benchmark_forward_return: -0.008411815242474304
+      excess_return: 0.12383933885033314
+      hit: true
   last_updated: '2026-12-04'
 - ticker: RIOT
   miss_date: '2026-11-05'
@@ -16763,14 +16763,14 @@
       excess_return: 0.22516096308488265
       hit: true
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-04'
+      exit_price: 18.885000228881836
+      benchmark_exit_price: 729.6799926757812
+      forward_return: 0.2623663222410683
+      benchmark_forward_return: -0.008411815242474304
+      excess_return: 0.2707781374835426
+      hit: true
   last_updated: '2026-12-04'
 - ticker: ACHR
   miss_date: '2026-11-09'
@@ -17959,8 +17959,8 @@
   - news
   insider_score: 0
   source: null
-  entry_price: null
-  benchmark_entry_price: null
+  entry_price: 266.20001220703125
+  benchmark_entry_price: 729.6799926757812
   horizons:
     '5':
       status: pending
@@ -18001,8 +18001,50 @@
   - news
   insider_score: 0
   source: null
-  entry_price: null
-  benchmark_entry_price: null
+  entry_price: 176.4250030517578
+  benchmark_entry_price: 729.6799926757812
+  horizons:
+    '5':
+      status: pending
+      exit_date: null
+      exit_price: null
+      benchmark_exit_price: null
+      forward_return: null
+      benchmark_forward_return: null
+      excess_return: null
+      hit: null
+    '10':
+      status: pending
+      exit_date: null
+      exit_price: null
+      benchmark_exit_price: null
+      forward_return: null
+      benchmark_forward_return: null
+      excess_return: null
+      hit: null
+    '20':
+      status: pending
+      exit_date: null
+      exit_price: null
+      benchmark_exit_price: null
+      forward_return: null
+      benchmark_forward_return: null
+      excess_return: null
+      hit: null
+  last_updated: '2026-12-04'
+- ticker: PANW
+  miss_date: '2026-12-04'
+  direction: long
+  kind: near_miss
+  valence: null
+  failed_signal: sector_momentum
+  passed_signals:
+  - technical
+  - news
+  insider_score: 0
+  source: null
+  entry_price: 463.4849853515625
+  benchmark_entry_price: 729.6799926757812
   horizons:
     '5':
       status: pending
@@ -18043,8 +18085,8 @@
   - news
   insider_score: 0
   source: null
-  entry_price: null
-  benchmark_entry_price: null
+  entry_price: 243.875
+  benchmark_entry_price: 729.6799926757812
   horizons:
     '5':
       status: pending
@@ -18085,8 +18127,8 @@
   - news
   insider_score: 0
   source: null
-  entry_price: null
-  benchmark_entry_price: null
+  entry_price: 120.11499786376953
+  benchmark_entry_price: 729.6799926757812
   horizons:
     '5':
       status: pending
@@ -18127,8 +18169,8 @@
   - news
   insider_score: 0
   source: null
-  entry_price: null
-  benchmark_entry_price: null
+  entry_price: 32.0098991394043
+  benchmark_entry_price: 729.6799926757812
   horizons:
     '5':
       status: pending

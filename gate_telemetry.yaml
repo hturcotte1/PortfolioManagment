@@ -1186,12 +1186,12 @@
     outage: 0
     unknown: 2
 - date: '2026-12-04'
-  candidates_evaluated: 15
+  candidates_evaluated: 11
   cleared_primary: 0
   cleared_insider_promotion: 0
   blocked_by:
-    technical: 2
-    sector_momentum: 13
+    technical: 4
+    sector_momentum: 7
     news: 0
     trump: 0
     earnings_window: 0
@@ -1201,7 +1201,7 @@
     soft_veto: 0
     trump_block: 0
   near_miss:
-  - ticker: CRWD
+  - ticker: FTNT
     passed:
     - technical
     - news
@@ -1209,7 +1209,7 @@
     insider_score: 0
     insider_status: zero
     news_status: ok
-  - ticker: FTNT
+  - ticker: PANW
     passed:
     - technical
     - news
@@ -1250,11 +1250,11 @@
     firings: []
   insider:
     scored: 0
-    zero: 7
+    zero: 6
     unavailable: 0
-    not_evaluated: 8
+    not_evaluated: 5
   news:
-    ok: 13
+    ok: 7
     empty: 0
     outage: 0
-    unknown: 2
+    unknown: 4
