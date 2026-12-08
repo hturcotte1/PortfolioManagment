@@ -610,9 +610,9 @@
     entry_low: 1027.33
     entry_high: 1048.4
     entry_zone: $1027.33 - $1048.40
-    stop: 987.83
+    stop: 987.81
     stop_pct: -4.8
-    target: 1137.93
+    target: 1137.98
     target_pct: 9.6
     reward_risk: 2.0
     hold_window: 2-3 weeks
@@ -1691,10 +1691,10 @@
   last_score: 2.0
   last_why: Momentum signal
   swing_plan:
-    entry_low: 115.09
+    entry_low: 115.1
     entry_high: 117.89
-    entry_zone: $115.09 - $117.89
-    stop: 110.9
+    entry_zone: $115.10 - $117.89
+    stop: 110.91
     stop_pct: -4.8
     target: 127.67
     target_pct: 9.6
@@ -1751,13 +1751,13 @@
   last_score: 2.5
   last_why: Momentum signal
   swing_plan:
-    entry_low: 271.19
-    entry_high: 283.35
-    entry_zone: $271.19 - $283.35
-    stop: 252.94
+    entry_low: 271.12
+    entry_high: 283.37
+    entry_zone: $271.12 - $283.37
+    stop: 252.74
     stop_pct: -8.8
-    target: 325.93
-    target_pct: 17.5
+    target: 326.25
+    target_pct: 17.7
     reward_risk: 2.0
     hold_window: 2-3 weeks
   verdict: open
@@ -1791,12 +1791,12 @@
   last_score: 1.34
   last_why: News / social signal
   swing_plan:
-    entry_low: 177.54
-    entry_high: 183.64
-    entry_zone: $177.54 - $183.64
-    stop: 166.09
+    entry_low: 177.53
+    entry_high: 183.65
+    entry_zone: $177.53 - $183.65
+    stop: 166.07
     stop_pct: -8.0
-    target: 209.59
+    target: 209.63
     target_pct: 16.1
     reward_risk: 2.0
     hold_window: 2-3 weeks
