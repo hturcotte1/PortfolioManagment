@@ -1218,12 +1218,12 @@
     outage: 0
     unknown: 3
 - date: '2026-12-08'
-  candidates_evaluated: 0
+  candidates_evaluated: 9
   cleared_primary: 0
   cleared_insider_promotion: 0
   blocked_by:
-    technical: 0
-    sector_momentum: 0
+    technical: 4
+    sector_momentum: 5
     news: 0
     trump: 0
     earnings_window: 0
@@ -1232,7 +1232,15 @@
     regime: 0
     soft_veto: 0
     trump_block: 0
-  near_miss: []
+  near_miss:
+  - ticker: FTNT
+    passed:
+    - technical
+    - news
+    failed: sector_momentum
+    insider_score: 0
+    insider_status: zero
+    news_status: ok
   trump:
     mentions: 0
     endorsements: 0
@@ -1242,11 +1250,11 @@
     firings: []
   insider:
     scored: 0
-    zero: 0
+    zero: 1
     unavailable: 0
-    not_evaluated: 0
+    not_evaluated: 8
   news:
-    ok: 0
+    ok: 5
     empty: 0
     outage: 0
-    unknown: 0
+    unknown: 4

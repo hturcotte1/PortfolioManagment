@@ -16805,14 +16805,14 @@
       excess_return: -0.32135786238541697
       hit: false
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-08'
+      exit_price: 3.140000104904175
+      benchmark_exit_price: 724.3599853515625
+      forward_return: -0.34719331761786426
+      benchmark_forward_return: -0.03763835974697847
+      excess_return: -0.30955495787088577
+      hit: false
   last_updated: '2026-12-08'
 - ticker: NNE
   miss_date: '2026-11-09'
@@ -16847,14 +16847,14 @@
       excess_return: -0.20079734255919807
       hit: false
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-08'
+      exit_price: 7.670000076293945
+      benchmark_exit_price: 724.3599853515625
+      forward_return: -0.3854166380105864
+      benchmark_forward_return: -0.03763835974697847
+      excess_return: -0.3477782782636079
+      hit: false
   last_updated: '2026-12-08'
 - ticker: IREN
   miss_date: '2026-11-10'
@@ -17543,14 +17543,14 @@
   benchmark_entry_price: 739.0499877929688
   horizons:
     '5':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-08'
+      exit_price: 257.2300109863281
+      benchmark_exit_price: 724.3599853515625
+      forward_return: 0.10413362080314531
+      benchmark_forward_return: -0.019876872585134774
+      excess_return: 0.12401049338828009
+      hit: true
     '10':
       status: pending
       exit_date: null
@@ -17585,14 +17585,14 @@
   benchmark_entry_price: 739.0499877929688
   horizons:
     '5':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-08'
+      exit_price: 188.96499633789062
+      benchmark_exit_price: 724.3599853515625
+      forward_return: -0.08774260454432581
+      benchmark_forward_return: -0.019876872585134774
+      excess_return: -0.06786573195919103
+      hit: false
     '10':
       status: pending
       exit_date: null
@@ -17627,14 +17627,14 @@
   benchmark_entry_price: 739.0499877929688
   horizons:
     '5':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-08'
+      exit_price: 376.0
+      benchmark_exit_price: 724.3599853515625
+      forward_return: 0.13082706766917293
+      benchmark_forward_return: -0.019876872585134774
+      excess_return: 0.1507039402543077
+      hit: true
     '10':
       status: pending
       exit_date: null
@@ -17669,14 +17669,14 @@
   benchmark_entry_price: 739.0499877929688
   horizons:
     '5':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-08'
+      exit_price: 471.1099853515625
+      benchmark_exit_price: 724.3599853515625
+      forward_return: 0.18497365664551205
+      benchmark_forward_return: -0.019876872585134774
+      excess_return: 0.2048505292306468
+      hit: true
     '10':
       status: pending
       exit_date: null
@@ -17711,14 +17711,14 @@
   benchmark_entry_price: 739.0499877929688
   horizons:
     '5':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-08'
+      exit_price: 287.3599853515625
+      benchmark_exit_price: 724.3599853515625
+      forward_return: 0.11427340737988341
+      benchmark_forward_return: -0.019876872585134774
+      excess_return: 0.1341502799650182
+      hit: true
     '10':
       status: pending
       exit_date: null
@@ -18297,6 +18297,48 @@
   source: null
   entry_price: 110.47000122070312
   benchmark_entry_price: 721.1400146484375
+  horizons:
+    '5':
+      status: pending
+      exit_date: null
+      exit_price: null
+      benchmark_exit_price: null
+      forward_return: null
+      benchmark_forward_return: null
+      excess_return: null
+      hit: null
+    '10':
+      status: pending
+      exit_date: null
+      exit_price: null
+      benchmark_exit_price: null
+      forward_return: null
+      benchmark_forward_return: null
+      excess_return: null
+      hit: null
+    '20':
+      status: pending
+      exit_date: null
+      exit_price: null
+      benchmark_exit_price: null
+      forward_return: null
+      benchmark_forward_return: null
+      excess_return: null
+      hit: null
+  last_updated: '2026-12-08'
+- ticker: FTNT
+  miss_date: '2026-12-08'
+  direction: long
+  kind: near_miss
+  valence: null
+  failed_signal: sector_momentum
+  passed_signals:
+  - technical
+  - news
+  insider_score: 0
+  source: null
+  entry_price: 184.55499267578125
+  benchmark_entry_price: 724.3599853515625
   horizons:
     '5':
       status: pending
