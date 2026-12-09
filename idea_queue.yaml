@@ -1,7 +1,7 @@
 - ticker: ABNB
   idea_id: 72c2c9d7
   first_seen: '2026-05-21'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 18
   last_score: 2.5
   last_why: Momentum signal
@@ -10,12 +10,12 @@
   user_note: null
   swing_plan:
     entry_low: 184.05
-    entry_high: 188.61
-    entry_zone: $184.05 - $188.61
-    stop: 175.49
+    entry_high: 188.62
+    entry_zone: $184.05 - $188.62
+    stop: 175.48
     stop_pct: -5.8
-    target: 208.01
-    target_pct: 11.6
+    target: 208.05
+    target_pct: 11.7
     reward_risk: 2.0
     hold_window: 2-3 weeks
 - ticker: MU
@@ -61,7 +61,7 @@
 - ticker: CRWD
   idea_id: 6539c7c4
   first_seen: '2026-05-21'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 20
   last_score: 2.4
   last_why: Theme fit signal
@@ -83,7 +83,7 @@
 - ticker: AAPL
   idea_id: 82e2e180
   first_seen: '2026-06-01'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 29
   last_score: 1.8
   last_why: Theme fit signal
@@ -94,17 +94,17 @@
 - ticker: FTNT
   idea_id: ee949e10
   first_seen: '2026-06-09'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 1
   last_score: 7.02
   last_why: Momentum & News / social -- 2 signals aligned
   swing_plan:
-    entry_low: 181.53
-    entry_high: 189.59
-    entry_zone: $181.53 - $189.59
-    stop: 166.42
+    entry_low: 181.54
+    entry_high: 189.6
+    entry_zone: $181.54 - $189.60
+    stop: 166.43
     stop_pct: -10.3
-    target: 223.84
+    target: 223.85
     target_pct: 20.6
     reward_risk: 2.0
     hold_window: 2-3 weeks
@@ -114,7 +114,7 @@
 - ticker: QLYS
   idea_id: 5b0ff15f
   first_seen: '2026-06-17'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 13
   last_score: 5.26
   last_why: Momentum & News / social -- 2 signals aligned
@@ -154,7 +154,7 @@
 - ticker: OKTA
   idea_id: b87152fe
   first_seen: '2026-06-25'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 12
   last_score: 5.41
   last_why: Theme fit & News / social -- 2 signals aligned
@@ -174,7 +174,7 @@
 - ticker: V
   idea_id: c9ee5681
   first_seen: '2026-06-26'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 28
   last_score: 2.0
   last_why: Momentum signal
@@ -194,7 +194,7 @@
 - ticker: TENB
   idea_id: 8fb35854
   first_seen: '2026-06-26'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 14
   last_score: 4.6
   last_why: Momentum & News / social -- 2 signals aligned
@@ -214,7 +214,7 @@
 - ticker: S
   idea_id: 02aa629c
   first_seen: '2026-06-29'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 15
   last_score: 3.5
   last_why: Momentum signal
@@ -234,7 +234,7 @@
 - ticker: RBRK
   idea_id: 7f034043
   first_seen: '2026-07-10'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 8
   last_score: 5.86
   last_why: Theme fit & News / social -- 2 signals aligned
@@ -242,10 +242,10 @@
     entry_low: 115.57
     entry_high: 124.01
     entry_zone: $115.57 - $124.01
-    stop: 99.76
+    stop: 99.75
     stop_pct: -16.7
-    target: 159.85
-    target_pct: 33.4
+    target: 159.87
+    target_pct: 33.5
     reward_risk: 2.0
     hold_window: 2-3 weeks
   verdict: open
@@ -254,18 +254,18 @@
 - ticker: MRNA
   idea_id: '61406834'
   first_seen: '2026-07-28'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 6
   last_score: 6.37
   last_why: Momentum & Theme fit -- 2 signals aligned
   swing_plan:
-    entry_low: 251.74
-    entry_high: 264.92
-    entry_zone: $251.74 - $264.92
-    stop: 227.03
-    stop_pct: -12.1
-    target: 320.93
-    target_pct: 24.2
+    entry_low: 251.71
+    entry_high: 264.97
+    entry_zone: $251.71 - $264.97
+    stop: 226.85
+    stop_pct: -12.2
+    target: 321.32
+    target_pct: 24.4
     reward_risk: 2.0
     hold_window: 2-3 weeks
   verdict: open
@@ -274,7 +274,7 @@
 - ticker: ESTC
   idea_id: cf9741a9
   first_seen: '2026-07-29'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 30
   last_score: 1.65
   last_why: News / social signal
@@ -414,7 +414,7 @@
 - ticker: PLTR
   idea_id: e5f2231f
   first_seen: '2026-09-03'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 19
   last_score: 2.4
   last_why: Theme fit signal
@@ -425,7 +425,7 @@
 - ticker: ROKU
   idea_id: a31c4739
   first_seen: '2026-09-10'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 27
   last_score: 2.0
   last_why: Momentum signal
@@ -436,7 +436,7 @@
 - ticker: ZS
   idea_id: 1fb28f23
   first_seen: '2026-09-14'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 32
   last_score: 1.23
   last_why: News / social signal
@@ -456,7 +456,7 @@
 - ticker: URI
   idea_id: cb371c93
   first_seen: '2026-09-18'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 3
   last_score: 6.37
   last_why: Momentum & Theme fit -- 2 signals aligned
@@ -464,9 +464,9 @@
     entry_low: 1111.5
     entry_high: 1153.0
     entry_zone: $1111.50 - $1153.00
-    stop: 1033.69
+    stop: 1033.68
     stop_pct: -8.7
-    target: 1329.37
+    target: 1329.39
     target_pct: 17.4
     reward_risk: 2.0
     hold_window: 2-3 weeks
@@ -476,7 +476,7 @@
 - ticker: XLF
   idea_id: 5c78664e
   first_seen: '2026-09-24'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 10
   last_score: 5.72
   last_why: Momentum & Theme fit -- 2 signals aligned
@@ -578,7 +578,7 @@
 - ticker: VRNS
   idea_id: babbb87b
   first_seen: '2026-10-07'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 17
   last_score: 3.0
   last_why: Momentum signal
@@ -629,7 +629,7 @@
 - ticker: REGN
   idea_id: 23c02e02
   first_seen: '2026-10-14'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 25
   last_score: 2.0
   last_why: Momentum signal
@@ -649,7 +649,7 @@
 - ticker: TOST
   idea_id: f3304a81
   first_seen: '2026-10-15'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 2
   last_score: 6.37
   last_why: Momentum & Theme fit -- 2 signals aligned
@@ -689,7 +689,7 @@
 - ticker: LMT
   idea_id: 5dcca286
   first_seen: '2026-10-19'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 5
   last_score: 6.37
   last_why: Momentum & Theme fit -- 2 signals aligned
@@ -749,7 +749,7 @@
 - ticker: VRTX
   idea_id: 8e5f936c
   first_seen: '2026-10-20'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 21
   last_score: 2.4
   last_why: Theme fit signal
@@ -760,7 +760,7 @@
 - ticker: XBI
   idea_id: 47e64e8c
   first_seen: '2026-10-22'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 4
   last_score: 6.37
   last_why: Momentum & Theme fit -- 2 signals aligned
@@ -780,7 +780,7 @@
 - ticker: PYPL
   idea_id: 8a541958
   first_seen: '2026-10-26'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 9
   last_score: 5.72
   last_why: Momentum & Theme fit -- 2 signals aligned
@@ -788,9 +788,9 @@
     entry_low: 55.66
     entry_high: 57.47
     entry_zone: $55.66 - $57.47
-    stop: 52.95
+    stop: 52.94
     stop_pct: -6.4
-    target: 63.79
+    target: 63.81
     target_pct: 12.8
     reward_risk: 2.0
     hold_window: 2-3 weeks
@@ -911,7 +911,7 @@
 - ticker: SPGI
   idea_id: a12b8e15
   first_seen: '2026-11-06'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 7
   last_score: 6.37
   last_why: Momentum & Theme fit -- 2 signals aligned
@@ -963,26 +963,6 @@
     stop_pct: -4.2
     target: 796.46
     target_pct: 8.4
-    reward_risk: 2.0
-    hold_window: 2-3 weeks
-  verdict: open
-  verdict_at: null
-  user_note: null
-- ticker: GOOGL
-  idea_id: a50a5ec3
-  first_seen: '2026-11-12'
-  last_seen: '2026-11-24'
-  last_rank: 30
-  last_score: 1.0
-  last_why: Momentum signal
-  swing_plan:
-    entry_low: 277.09
-    entry_high: 287.11
-    entry_zone: $277.09 - $287.11
-    stop: 258.3
-    stop_pct: -8.4
-    target: 329.7
-    target_pct: 16.9
     reward_risk: 2.0
     hold_window: 2-3 weeks
   verdict: open
@@ -1071,7 +1051,7 @@
 - ticker: PANW
   idea_id: dc56a626
   first_seen: '2026-11-18'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 26
   last_score: 2.0
   last_why: Momentum signal
@@ -1123,26 +1103,6 @@
     stop_pct: -18.2
     target: 208.23
     target_pct: 36.5
-    reward_risk: 2.0
-    hold_window: 2-3 weeks
-  verdict: open
-  verdict_at: null
-  user_note: null
-- ticker: SMH
-  idea_id: 8064baf6
-  first_seen: '2026-11-23'
-  last_seen: '2026-11-24'
-  last_rank: 14
-  last_score: 3.0
-  last_why: News / social signal
-  swing_plan:
-    entry_low: 446.99
-    entry_high: 473.37
-    entry_zone: $446.99 - $473.37
-    stop: 397.52
-    stop_pct: -13.6
-    target: 585.5
-    target_pct: 27.2
     reward_risk: 2.0
     hold_window: 2-3 weeks
   verdict: open
@@ -1311,7 +1271,7 @@
 - ticker: RKLB
   idea_id: 76478b0f
   first_seen: '2026-11-27'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 33
   last_score: 1.22
   last_why: News / social signal
@@ -1331,7 +1291,7 @@
 - ticker: XLE
   idea_id: e42b2c82
   first_seen: '2026-11-27'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 24
   last_score: 2.0
   last_why: Momentum signal
@@ -1542,7 +1502,7 @@
 - ticker: DDOG
   idea_id: 4749d1a7
   first_seen: '2026-12-02'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 22
   last_score: 2.04
   last_why: News / social signal
@@ -1722,7 +1682,7 @@
 - ticker: XLY
   idea_id: f56b7ccc
   first_seen: '2026-12-03'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 11
   last_score: 5.72
   last_why: Momentum & Theme fit -- 2 signals aligned
@@ -1782,7 +1742,7 @@
 - ticker: VEEV
   idea_id: 2d7322db
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 23
   last_score: 2.0
   last_why: Momentum signal
@@ -1842,7 +1802,7 @@
 - ticker: LDOS
   idea_id: 30133c55
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 16
   last_score: 3.0
   last_why: Momentum signal
@@ -1862,7 +1822,7 @@
 - ticker: SNOW
   idea_id: 4bbd1caa
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-09'
   last_rank: 31
   last_score: 1.39
   last_why: News / social signal

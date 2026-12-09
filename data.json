@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 22:45 UTC",
+  "generated_at": "2026-12-09 07:02 UTC",
   "diagnostics": {
     "stooq": "no data",
     "yahoo_chart": "ok (251 rows, last close $660.62)",
@@ -43,7 +43,7 @@
     {
       "model": "openai/gpt-4o-mini",
       "tag": "news_classify",
-      "prompt_chars": 2244,
+      "prompt_chars": 2189,
       "status": 200,
       "kind": "parse_error",
       "msg": "Expecting value: line 1 column 1 (char 0)",
@@ -52,7 +52,7 @@
     {
       "model": "openai/gpt-4o-mini",
       "tag": "news_classify",
-      "prompt_chars": 2154,
+      "prompt_chars": 2140,
       "status": 200,
       "kind": "parse_error",
       "msg": "Expecting value: line 1 column 1 (char 0)",
@@ -70,7 +70,7 @@
     {
       "model": "openai/gpt-4o-mini",
       "tag": "news_classify",
-      "prompt_chars": 2360,
+      "prompt_chars": 2159,
       "status": 200,
       "kind": "parse_error",
       "msg": "Expecting value: line 1 column 1 (char 0)",
@@ -79,16 +79,7 @@
     {
       "model": "openai/gpt-4o-mini",
       "tag": "news_classify",
-      "prompt_chars": 2157,
-      "status": 200,
-      "kind": "parse_error",
-      "msg": "Expecting value: line 1 column 1 (char 0)",
-      "body": "OK\r\n"
-    },
-    {
-      "model": "openai/gpt-4o-mini",
-      "tag": "news_classify",
-      "prompt_chars": 2415,
+      "prompt_chars": 2400,
       "status": 200,
       "kind": "parse_error",
       "msg": "Expecting value: line 1 column 1 (char 0)",
@@ -106,7 +97,7 @@
     {
       "model": "openai/gpt-4o-mini",
       "tag": "news_classify",
-      "prompt_chars": 2046,
+      "prompt_chars": 2107,
       "status": 200,
       "kind": "parse_error",
       "msg": "Expecting value: line 1 column 1 (char 0)",
@@ -124,7 +115,7 @@
     {
       "model": "openai/gpt-4o-mini",
       "tag": "news_classify",
-      "prompt_chars": 2435,
+      "prompt_chars": 2428,
       "status": 200,
       "kind": "parse_error",
       "msg": "Expecting value: line 1 column 1 (char 0)",
@@ -143,19 +134,19 @@
       },
       "NDX": {
         "ticker": "^NDX",
-        "price": 26691.376953125,
-        "day_change_pct": 0.8966343633670838,
+        "price": 26691.380859375,
+        "day_change_pct": 0.8966491294647142,
         "high_52w": 31224.470703125,
         "low_52w": 22953.380859375,
-        "pct_off_52w_high": -14.517760102643853
+        "pct_off_52w_high": -14.517747592423785
       },
       "RUT": {
         "ticker": "^RUT",
-        "price": 2716.49462890625,
-        "day_change_pct": -0.3216346634069911,
+        "price": 2716.489990234375,
+        "day_change_pct": -0.32180487365696275,
         "high_52w": 3068.419921875,
         "low_52w": 2414.010009765625,
-        "pct_off_52w_high": -11.469267633802263
+        "pct_off_52w_high": -11.469418808413074
       },
       "VIX": {
         "ticker": "^VIX",
@@ -167,11 +158,11 @@
       },
       "DXY": {
         "ticker": "DX-Y.NYB",
-        "price": 104.74099731445312,
-        "day_change_pct": 0.09651942411486554,
+        "price": 104.77200317382812,
+        "day_change_pct": 0.03055691303356868,
         "high_52w": 105.04000091552734,
         "low_52w": 96.22000122070312,
-        "pct_off_52w_high": -0.2846568911539481
+        "pct_off_52w_high": -0.2551387465378463
       },
       "TNX": {
         "ticker": "^TNX",
@@ -389,51 +380,51 @@
   "headlines": [
     {
       "source": "CNBC",
-      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "published": "Tue, 08 Dec 2026 21:54:50 GMT",
-      "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China."
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "published": "Wed, 09 Dec 2026 03:01:08 GMT",
+      "summary": "Natalie Harp\u2019s email to Fed governors conveying Trump\u2019s views on interest rates shows the president escalating efforts to influence the central bank."
     },
     {
       "source": "CNBC",
-      "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-      "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-      "published": "Tue, 08 Dec 2026 20:29:54 GMT",
-      "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so."
+      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+      "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+      "published": "Wed, 09 Dec 2026 06:24:15 GMT",
+      "summary": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia."
     },
     {
       "source": "CNBC",
-      "title": "Lululemon says it will exit footwear category, reports declining sales",
-      "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-      "published": "Tue, 08 Dec 2026 22:01:48 GMT",
-      "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business."
+      "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+      "url": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+      "published": "Wed, 09 Dec 2026 06:00:01 GMT",
+      "summary": "From fiscal consolidation at home to a retreat from military aggression abroad, potential new leader Gadi Eisenkot's ambitions may clash with political reality."
     },
     {
       "source": "CNBC",
-      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-      "published": "Tue, 08 Dec 2026 19:52:12 GMT",
-      "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet."
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "published": "Wed, 09 Dec 2026 06:03:11 GMT",
+      "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable."
     },
     {
       "source": "CNBC",
-      "title": "Congress scrambles to avoid government shutdown looming days away",
-      "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-      "published": "Tue, 08 Dec 2026 21:38:30 GMT",
-      "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down."
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+      "published": "Wed, 09 Dec 2026 02:19:47 GMT",
+      "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS."
     },
     {
       "source": "CNBC",
-      "title": "Peterson: Why this could be the last boring Fed meeting",
-      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-      "published": "Tue, 08 Dec 2026 16:05:05 GMT",
-      "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance."
+      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+      "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+      "published": "Wed, 09 Dec 2026 00:43:18 GMT",
+      "summary": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said."
     },
     {
       "source": "CNBC markets",
       "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
       "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-      "published": "Tue, 08 Dec 2026 21:57:43 GMT",
+      "published": "Tue, 08 Dec 2026 22:56:25 GMT",
       "summary": "S&amp;P is reviewing Nvidia\u2019s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads."
     },
     {
@@ -473,86 +464,86 @@
     },
     {
       "source": "MarketWatch",
-      "title": "Micron is gearing up for a historic stock-buyback push, \u2018but nobody believes it,\u2019 analyst says",
-      "url": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-      "published": "Tue, 08 Dec 2026 22:26:00 GMT",
-      "summary": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes."
+      "title": "How to stop money anxiety from ruining your holidays",
+      "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 04:08:00 GMT",
+      "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood."
     },
     {
       "source": "MarketWatch",
-      "title": "A new batch of SpaceX shares will soon hit the market. Here\u2019s what to know about the next lockup expiration.",
-      "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-      "published": "Tue, 08 Dec 2026 22:24:00 GMT",
-      "summary": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock\u2019s decline may limit any selling, according to one analyst."
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 02:30:00 GMT",
+      "summary": "\u201cBetween my pension and Social Security, we have an income of about $7,600 a month.\u201d"
     },
     {
       "source": "MarketWatch",
-      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-      "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-      "published": "Tue, 08 Dec 2026 22:20:00 GMT",
-      "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips."
+      "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 02:15:00 GMT",
+      "summary": "\u201cCombined, our accounts generate about $4,000 a month in bond and money-market interest.\u201d"
     },
     {
       "source": "MarketWatch",
-      "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-      "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-      "published": "Tue, 08 Dec 2026 22:16:00 GMT",
-      "summary": "S&amp;P 500\u2019s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Investors are anxious ahead of the Federal Reserve\u2019s interest-rate decision. These charts show why.",
-      "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
-      "published": "Tue, 08 Dec 2026 22:06:00 GMT",
-      "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative."
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Lululemon has gotten off to a tough start this holiday season",
+      "title": "Lululemon is staring down yet another reset: \u2018Our beloved icons became stale\u2019",
       "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-      "published": "Tue, 08 Dec 2026 22:00:00 GMT",
-      "summary": "The yoga-wear maker trimmed its full-year forecast, citing  \u201csofter sales trends during the Cyber Five period.\u201d"
+      "published": "Wed, 09 Dec 2026 01:03:00 GMT",
+      "summary": "The yoga-wear maker trimmed its full-year forecast, citing \u201csofter sales trends during the Cyber Five period.\u201d"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
+      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "published": "Wed, 09 Dec 2026 00:31:00 GMT",
+      "summary": "\u201cHe was with a man in a black suit, asking her to sign a document.\u201d"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Tesla\u2019s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+      "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+      "published": "Tue, 08 Dec 2026 23:15:00 GMT",
+      "summary": "Tesla has shed more than $180 billion in market cap since talks with SpaceX were called off."
     },
     {
       "source": "Seeking Alpha",
-      "title": "Paul Antony buys 1.5M AutoCanada shares for C$21.9M",
-      "url": "https://seekingalpha.com/news/4680557-paul-antony-buys-15m-autocanada-shares-for-c219m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "published": "Tue, 08 Dec 2026 17:22:15 -0500",
+      "title": "WisdomTree Efficient Long/Short U.S. Equity Fund declares combined annual distribution of $3.6617",
+      "url": "https://seekingalpha.com/news/4680615-wisdomtree-efficient-longshort-us-equity-fund-declares-combined-annual-distribution-of-36617?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "published": "Wed, 09 Dec 2026 01:36:34 -0500",
       "summary": ""
     },
     {
       "source": "Seeking Alpha",
-      "title": "DOJ indicts Chinese executive who helped divert Nvidia chips to China",
-      "url": "https://seekingalpha.com/news/4680514-doj-indicts-chinese-executive-who-helped-divert-nvidia-chips-to-china?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "published": "Tue, 08 Dec 2026 17:21:24 -0500",
+      "title": "Space42 and Viasat incorporate Equatys JV for direct-to-device push",
+      "url": "https://seekingalpha.com/news/4680608-space42-and-viasat-incorporate-equatys-jv-for-direct-to-device-push?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "published": "Wed, 09 Dec 2026 01:29:26 -0500",
       "summary": ""
     },
     {
       "source": "Seeking Alpha",
-      "title": "Lululemon athletica in charts: China & Rest of the world climb while U.S. sales drop 17.2% YoY",
-      "url": "https://seekingalpha.com/news/4680465-lululemon-athletica-in-charts-china-rest-of-the-world-climb-while-us-sales-drop-172-yoy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "published": "Tue, 08 Dec 2026 17:16:37 -0500",
+      "title": "Asia markets retreat ahead of Fed rate decision; China inflation eases to 0.6%",
+      "url": "https://seekingalpha.com/news/4680605-asia-markets-retreat-ahead-of-fed-rate-decision-china-inflation-eases-to-06?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "published": "Wed, 09 Dec 2026 01:22:46 -0500",
       "summary": ""
     },
     {
       "source": "Seeking Alpha",
-      "title": "Seegnal terminates private placement, secures $240K related-party loan",
-      "url": "https://seekingalpha.com/news/4680566-seegnal-terminates-private-placement-secures-240k-related-party-loan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "published": "Tue, 08 Dec 2026 17:16:02 -0500",
+      "title": "U.S. Bancorp 4.50% DEP PFD O declares $0.2813 dividend",
+      "url": "https://seekingalpha.com/news/4680614-u-s-bancorp-4_50-percent-dep-pfd-o-declares-0_2813-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "published": "Wed, 09 Dec 2026 01:20:39 -0500",
       "summary": ""
     },
     {
       "source": "Seeking Alpha",
-      "title": "Orchid Island Capital declares $0.10 dividend",
-      "url": "https://seekingalpha.com/news/4680565-orchid-island-capital-declares-0_10-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "published": "Tue, 08 Dec 2026 17:08:17 -0500",
+      "title": "U.S. Bancorp 4% DEP PFD SER M declares $0.25 dividend",
+      "url": "https://seekingalpha.com/news/4680613-u-s-bancorp-4-percent-dep-pfd-ser-m-declares-0_25-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "published": "Wed, 09 Dec 2026 01:20:28 -0500",
       "summary": ""
     },
     {
       "source": "Seeking Alpha",
-      "title": "Casey's General Stores declares $0.65 dividend",
-      "url": "https://seekingalpha.com/news/4680564-caseys-general-stores-declares-0_65-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "published": "Tue, 08 Dec 2026 17:07:21 -0500",
+      "title": "U.S. Bancorp DEP PER PFD SR L declares $0.2344 dividend",
+      "url": "https://seekingalpha.com/news/4680612-u-s-bancorp-dep-per-pfd-sr-l-declares-0_2344-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "published": "Wed, 09 Dec 2026 01:20:26 -0500",
       "summary": ""
     }
   ],
@@ -582,14 +573,14 @@
           "bb_lower": 120.13253189694984,
           "atr14": 4.875714438302176,
           "atr_pct": 3.4256406770019128,
-          "vol_ratio_20d": 1.6367596148864587,
+          "vol_ratio_20d": 1.9888036177302915,
           "high_52w": 198.33999633789062,
           "pct_off_52w_high": -28.23938466320112,
           "stacked_uptrend": false,
           "stacked_downtrend": false,
           "breakout_20d": true,
           "held": false,
-          "score": 2.3471224793466687,
+          "score": 2.6991664821905017,
           "trump_signal_result": {
             "mention": false,
             "valence": "none",
@@ -604,33 +595,33 @@
         {
           "ticker": "FTNT",
           "theme": "Cybersecurity",
-          "price": 184.55499267578125,
-          "day_change_pct": 9.599734749524877,
+          "price": 184.55999755859375,
+          "day_change_pct": 9.602706946704426,
           "sector": null,
           "market_cap": null,
           "pe_ratio": null,
-          "sma20": 140.78024978637694,
-          "sma50": 156.63770050048828,
-          "sma200": 135.68017486572265,
+          "sma20": 140.78050003051757,
+          "sma50": 156.63780059814454,
+          "sma200": 135.68019989013672,
           "above_sma50": true,
           "above_sma200": true,
-          "rsi14": 70.57677106163095,
-          "macd_hist": 6.969304216094827,
+          "rsi14": 70.5783798837802,
+          "macd_hist": 6.969623616023602,
           "macd_cross_up": false,
           "macd_cross_down": false,
-          "bb_pct": 1.0827158266094168,
-          "bb_upper": 178.34121937949018,
-          "bb_lower": 103.2192801932637,
+          "bb_pct": 1.082760066185012,
+          "bb_upper": 178.34269763842406,
+          "bb_lower": 103.21830242261109,
           "atr14": 10.072141374860491,
-          "atr_pct": 5.457528527854471,
-          "vol_ratio_20d": 1.7097882951843064,
+          "atr_pct": 5.457380531045362,
+          "vol_ratio_20d": 1.8283575993692236,
           "high_52w": 194.75,
-          "pct_off_52w_high": -5.2349203205231065,
+          "pct_off_52w_high": -5.232350419207317,
           "stacked_uptrend": false,
           "stacked_downtrend": false,
           "breakout_20d": true,
           "held": false,
-          "score": 2.2982528739516876,
+          "score": 2.4167900016936197,
           "trump_signal_result": {
             "mention": false,
             "valence": "none",
@@ -664,14 +655,14 @@
           "bb_lower": 18.251382541662394,
           "atr14": 1.890714236668178,
           "atr_pct": 5.613759559193419,
-          "vol_ratio_20d": 1.3147009044101752,
+          "vol_ratio_20d": 1.316204567821631,
           "high_52w": 33.68000030517578,
           "pct_off_52w_high": 0.0,
           "stacked_uptrend": true,
           "stacked_downtrend": false,
           "breakout_20d": true,
           "held": false,
-          "score": 1.738761046472494,
+          "score": 1.74026470988395,
           "trump_signal_result": {
             "mention": false,
             "valence": "none",
@@ -707,7 +698,7 @@
           "bb_lower": 31.85814773829125,
           "atr14": 1.5224287850516183,
           "atr_pct": 4.38109002892552,
-          "vol_ratio_20d": 0.7570192373330216,
+          "vol_ratio_20d": 0.7570480653864256,
           "high_52w": 37.279998779296875,
           "pct_off_52w_high": -6.7864776344946875,
           "stacked_uptrend": true,
@@ -736,9 +727,9 @@
           "bb_pct": 0.6700414156905611,
           "bb_upper": 1194.8879807304302,
           "bb_lower": 989.3230239082419,
-          "atr14": 51.874298095703125,
-          "atr_pct": 4.602620570231855,
-          "vol_ratio_20d": 1.0649928916767137,
+          "atr14": 51.878587995256694,
+          "atr_pct": 4.603001197645705,
+          "vol_ratio_20d": 1.0450060819029598,
           "high_52w": 1198.6800537109375,
           "pct_off_52w_high": -5.974905054560849,
           "stacked_uptrend": true,
@@ -767,9 +758,9 @@
           "bb_pct": 0.6078212625503574,
           "bb_upper": 169.4840241749077,
           "bb_lower": 139.10497576405714,
-          "atr14": 4.826786586216518,
-          "atr_pct": 3.0632648104691897,
-          "vol_ratio_20d": 0.8912573418030346,
+          "atr14": 4.827144077845982,
+          "atr_pct": 3.0634916884363452,
+          "vol_ratio_20d": 0.8918810284595172,
           "high_52w": 169.5500030517578,
           "pct_off_52w_high": -7.065759664942018,
           "stacked_uptrend": true,
@@ -798,9 +789,9 @@
           "bb_pct": 0.764125093404901,
           "bb_upper": 190.69672800060357,
           "bb_lower": 169.76727193836126,
-          "atr14": 5.709359305245536,
-          "atr_pct": 3.0735139287676025,
-          "vol_ratio_20d": 0.6302003021943319,
+          "atr14": 5.710788181849888,
+          "atr_pct": 3.074283134542046,
+          "vol_ratio_20d": 0.6379374006667701,
           "high_52w": 190.5,
           "pct_off_52w_high": -2.4881918599286417,
           "stacked_uptrend": true,
@@ -831,7 +822,7 @@
           "bb_lower": 48.72069777192957,
           "atr14": 0.29914283752441406,
           "atr_pct": 0.5998452856054801,
-          "vol_ratio_20d": 1.2878434211618044,
+          "vol_ratio_20d": 1.3049834986808977,
           "high_52w": 50.119998931884766,
           "pct_off_52w_high": -0.4988028837346161,
           "stacked_uptrend": true,
@@ -870,9 +861,9 @@
           "bb_pct": 0.8447579437974819,
           "bb_upper": 634.0241772570598,
           "bb_lower": 563.0758288464558,
-          "atr14": 14.252846854073661,
-          "atr_pct": 2.2877396238682506,
-          "vol_ratio_20d": 0.612235014379069,
+          "atr14": 14.253570556640625,
+          "atr_pct": 2.287855786137816,
+          "vol_ratio_20d": 0.6124140665122942,
           "high_52w": 676.7000122070312,
           "pct_off_52w_high": -7.934092134311976,
           "stacked_uptrend": true,
@@ -901,9 +892,9 @@
           "bb_pct": 0.8145728395329888,
           "bb_upper": 272.2375261963595,
           "bb_lower": 188.33647587883578,
-          "atr14": 16.476407732282365,
-          "atr_pct": 6.419046362173663,
-          "vol_ratio_20d": 0.5444736717418894,
+          "atr14": 16.57643018450056,
+          "atr_pct": 6.458014125564766,
+          "vol_ratio_20d": 0.5451098895702308,
           "high_52w": 269.0,
           "pct_off_52w_high": -4.5799283733155205,
           "stacked_uptrend": true,
@@ -932,9 +923,9 @@
           "bb_pct": 0.8561970991405784,
           "bb_upper": 485.1758351279089,
           "bb_lower": 439.51716108791146,
-          "atr14": 10.559644426618304,
-          "atr_pct": 2.2063151103840277,
-          "vol_ratio_20d": 0.9546071518401655,
+          "atr14": 10.559289114815849,
+          "atr_pct": 2.206240872107909,
+          "vol_ratio_20d": 0.9546965406869383,
           "high_52w": 516.8873901367188,
           "pct_off_52w_high": -7.40536633618238,
           "stacked_uptrend": true,
@@ -966,9 +957,9 @@
           "bb_pct": 0.4923202819865107,
           "bb_upper": 309.5332294274199,
           "bb_lower": 250.4147747229707,
-          "atr14": 12.15214102608817,
-          "atr_pct": 4.347503400014009,
-          "vol_ratio_20d": 0.9031241057082335,
+          "atr14": 12.152856009347099,
+          "atr_pct": 4.347759189684527,
+          "vol_ratio_20d": 0.9032523802734344,
           "high_52w": 323.0400085449219,
           "pct_off_52w_high": -13.472021539151896,
           "stacked_uptrend": false,
@@ -999,7 +990,7 @@
           "bb_lower": 59.59659912937518,
           "atr14": 1.2099996294294084,
           "atr_pct": 1.9310559086753367,
-          "vol_ratio_20d": 0.6861869653774169,
+          "vol_ratio_20d": 0.6862578723910571,
           "high_52w": 70.0199966430664,
           "pct_off_52w_high": -10.51127841832467,
           "stacked_uptrend": false,
@@ -1028,9 +1019,9 @@
           "bb_pct": 0.383840883231779,
           "bb_upper": 61.02732595169304,
           "bb_lower": 54.66967378890755,
-          "atr14": 1.8088577815464564,
-          "atr_pct": 3.167322294194809,
-          "vol_ratio_20d": 1.1970405091114302,
+          "atr14": 1.8117147173200334,
+          "atr_pct": 3.172324808190684,
+          "vol_ratio_20d": 1.1839949772702192,
           "high_52w": 62.29999923706055,
           "pct_off_52w_high": -8.330656003638596,
           "stacked_uptrend": false,
@@ -1061,7 +1052,7 @@
           "bb_lower": 54.71211664693009,
           "atr14": 0.9528571537562779,
           "atr_pct": 1.6903621994168778,
-          "vol_ratio_20d": 0.9232696536836964,
+          "vol_ratio_20d": 0.9243675686720803,
           "high_52w": 59.20000076293945,
           "pct_off_52w_high": -4.780408436795719,
           "stacked_uptrend": false,
@@ -1090,9 +1081,9 @@
           "bb_pct": 0.325850449109293,
           "bb_upper": 123.36051935079499,
           "bb_lower": 114.20748067972258,
-          "atr14": 2.728214808872768,
-          "atr_pct": 2.328026923829826,
-          "vol_ratio_20d": 0.9089887770809428,
+          "atr14": 2.7292861938476562,
+          "atr_pct": 2.3289411528191324,
+          "vol_ratio_20d": 0.9092235677032509,
           "high_52w": 124.5199966430664,
           "pct_off_52w_high": -5.886600063659984,
           "stacked_uptrend": false,
@@ -1126,7 +1117,7 @@
           "bb_lower": 126.0191654612654,
           "atr14": 13.052142007010323,
           "atr_pct": 10.05093327095664,
-          "vol_ratio_20d": 0.6094069360529404,
+          "vol_ratio_20d": 0.6116335943242186,
           "high_52w": 239.24000549316406,
           "pct_off_52w_high": -45.7197802923215,
           "stacked_uptrend": false,
@@ -1154,9 +1145,9 @@
           "bb_pct": 0.19974468763777728,
           "bb_upper": 432.5812190933846,
           "bb_lower": 347.7567813948967,
-          "atr14": 22.455459594726562,
-          "atr_pct": 6.157241251195558,
-          "vol_ratio_20d": 1.181051748519704,
+          "atr14": 22.456425258091517,
+          "atr_pct": 6.157506034121972,
+          "vol_ratio_20d": 1.2036607915973445,
           "high_52w": 489.8800048828125,
           "pct_off_52w_high": -25.55319495143028,
           "stacked_uptrend": false,
@@ -1184,9 +1175,9 @@
           "bb_pct": 0.2744799796896742,
           "bb_upper": 367.6555471137574,
           "bb_lower": 290.999442510266,
-          "atr14": 19.362147739955358,
-          "atr_pct": 6.2050208978788515,
-          "vol_ratio_20d": 0.7750248539059761,
+          "atr14": 19.36714826311384,
+          "atr_pct": 6.20662342416444,
+          "vol_ratio_20d": 0.8050295156977562,
           "high_52w": 481.57000732421875,
           "pct_off_52w_high": -35.203604086821834,
           "stacked_uptrend": false,
@@ -1214,9 +1205,9 @@
           "bb_pct": 0.23596510593649725,
           "bb_upper": 577.4517180710851,
           "bb_lower": 370.0112885207118,
-          "atr14": 41.4621342250279,
-          "atr_pct": 9.896442398002476,
-          "vol_ratio_20d": 0.4850539411524983,
+          "atr14": 41.46214076450893,
+          "atr_pct": 9.896443958886847,
+          "vol_ratio_20d": 0.4861398886268355,
           "high_52w": 649.4199829101562,
           "pct_off_52w_high": -35.48704960114556,
           "stacked_uptrend": false,
@@ -1244,9 +1235,9 @@
           "bb_pct": 0.15872711606723228,
           "bb_upper": 111.305472344114,
           "bb_lower": 70.51552756433328,
-          "atr14": 7.58892822265625,
-          "atr_pct": 9.857031345921751,
-          "vol_ratio_20d": 1.6865186697517645,
+          "atr14": 7.628571101597378,
+          "atr_pct": 9.908522292851345,
+          "vol_ratio_20d": 1.6867796978294216,
           "high_52w": 337.760009765625,
           "pct_off_52w_high": -77.20570948668741,
           "stacked_uptrend": false,
@@ -1276,7 +1267,7 @@
           "bb_lower": 225.2452417609673,
           "atr14": 12.267858232770648,
           "atr_pct": 5.109053174344551,
-          "vol_ratio_20d": 0.8185756079008162,
+          "vol_ratio_20d": 0.8477689753002545,
           "high_52w": 378.6000061035156,
           "pct_off_52w_high": -36.576864435777466,
           "stacked_uptrend": false,
@@ -1304,9 +1295,9 @@
           "bb_pct": 0.48895728033937214,
           "bb_upper": 87.84280019288673,
           "bb_lower": 83.04319986814843,
-          "atr14": 1.4403582981654577,
-          "atr_pct": 1.686799752267088,
-          "vol_ratio_20d": 0.9052296509459279,
+          "atr14": 1.4414291381835938,
+          "atr_pct": 1.6880538101494984,
+          "vol_ratio_20d": 0.9052723682499143,
           "high_52w": 97.87999725341797,
           "pct_off_52w_high": -12.76052126506714,
           "stacked_uptrend": false,
@@ -1317,28 +1308,28 @@
         {
           "ticker": "MARA",
           "theme": "Bitcoin / digital assets infra",
-          "price": 4.735000133514404,
-          "day_change_pct": -0.31578666285464635,
+          "price": 4.739999771118164,
+          "day_change_pct": -0.21053113435444082,
           "sector": null,
           "market_cap": null,
           "pe_ratio": null,
-          "sma20": 6.043249988555909,
-          "sma50": 7.45589994430542,
-          "sma200": 10.433124995231628,
+          "sma20": 6.0434999704360965,
+          "sma50": 7.455999937057495,
+          "sma200": 10.433149993419647,
           "above_sma50": false,
           "above_sma200": false,
-          "rsi14": 33.55855822587152,
-          "macd_hist": -0.016918898313280417,
+          "rsi14": 33.592078415891635,
+          "macd_hist": -0.016599833121474394,
           "macd_cross_up": false,
           "macd_cross_down": true,
-          "bb_pct": 0.11937115227639965,
-          "bb_upper": 7.761787433714966,
-          "bb_lower": 4.324712543396851,
+          "bb_pct": 0.12057641547775981,
+          "bb_upper": 7.761237418095372,
+          "bb_lower": 4.325762522776821,
           "atr14": 0.6685713359287807,
-          "atr_pct": 14.119774383882747,
-          "vol_ratio_20d": 0.8042995674225834,
+          "atr_pct": 14.104881185913328,
+          "vol_ratio_20d": 0.8045776642971793,
           "high_52w": 14.850000381469727,
-          "pct_off_52w_high": -68.1144780344728,
+          "pct_off_52w_high": -68.08081044204634,
           "stacked_uptrend": false,
           "stacked_downtrend": true,
           "breakout_20d": false,
@@ -1368,14 +1359,14 @@
           "bb_lower": 18.251382541662394,
           "atr14": 1.890714236668178,
           "atr_pct": 5.613759559193419,
-          "vol_ratio_20d": 1.3147009044101752,
+          "vol_ratio_20d": 1.316204567821631,
           "high_52w": 33.68000030517578,
           "pct_off_52w_high": 0.0,
           "stacked_uptrend": true,
           "stacked_downtrend": false,
           "breakout_20d": true,
           "held": false,
-          "score": 1.6573504522050877
+          "score": 1.6581022839108155
         },
         {
           "ticker": "VRNS",
@@ -1399,14 +1390,14 @@
           "bb_lower": 48.72069777192957,
           "atr14": 0.29914283752441406,
           "atr_pct": 0.5998452856054801,
-          "vol_ratio_20d": 1.2878434211618044,
+          "vol_ratio_20d": 1.3049834986808977,
           "high_52w": 50.119998931884766,
           "pct_off_52w_high": -0.4988028837346161,
           "stacked_uptrend": true,
           "stacked_downtrend": false,
           "breakout_20d": false,
           "held": false,
-          "score": 1.6439217105809023
+          "score": 1.6524917493404487
         },
         {
           "ticker": "REGN",
@@ -1430,14 +1421,14 @@
           "bb_lower": 896.2312824179618,
           "atr14": 27.707140241350448,
           "atr_pct": 2.6126980944141374,
-          "vol_ratio_20d": 1.2496270124114968,
+          "vol_ratio_20d": 1.2498360512394526,
           "high_52w": 1060.47998046875,
           "pct_off_52w_high": 0.0,
           "stacked_uptrend": true,
           "stacked_downtrend": false,
           "breakout_20d": true,
           "held": false,
-          "score": 1.6248135062057485,
+          "score": 1.6249180256197264,
           "trump_signal_result": {
             "mention": false,
             "valence": "none",
@@ -1471,45 +1462,14 @@
           "bb_lower": 152.28448186458473,
           "atr14": 16.270001002720424,
           "atr_pct": 6.4730457957577325,
-          "vol_ratio_20d": 1.134647813720205,
+          "vol_ratio_20d": 1.1365029235245725,
           "high_52w": 251.35000610351562,
           "pct_off_52w_high": 0.0,
           "stacked_uptrend": false,
           "stacked_downtrend": false,
           "breakout_20d": true,
           "held": false,
-          "score": 1.5673239068601026
-        },
-        {
-          "ticker": "TENB",
-          "theme": "Cybersecurity",
-          "price": 57.540000915527344,
-          "day_change_pct": 6.162361818400002,
-          "sector": null,
-          "market_cap": null,
-          "pe_ratio": null,
-          "sma20": 46.609000015258786,
-          "sma50": 43.91599990844727,
-          "sma200": 31.957250080108643,
-          "above_sma50": true,
-          "above_sma200": true,
-          "rsi14": 70.4459179180576,
-          "macd_hist": 1.2136287193400799,
-          "macd_cross_up": false,
-          "macd_cross_down": false,
-          "bb_pct": 0.9841371508834647,
-          "bb_upper": 57.89815731326971,
-          "bb_lower": 35.319842717247866,
-          "atr14": 3.684999738420759,
-          "atr_pct": 6.40423997182515,
-          "vol_ratio_20d": 1.0697087354387087,
-          "high_52w": 57.540000915527344,
-          "pct_off_52w_high": 0.0,
-          "stacked_uptrend": true,
-          "stacked_downtrend": false,
-          "breakout_20d": true,
-          "held": false,
-          "score": 1.5348543677193542
+          "score": 1.5682514617622862
         },
         {
           "ticker": "PANW",
@@ -1533,20 +1493,51 @@
           "bb_lower": 265.83089103999396,
           "atr14": 28.84356471470424,
           "atr_pct": 6.122469404502207,
-          "vol_ratio_20d": 1.0571012815160596,
+          "vol_ratio_20d": 1.090570144718268,
           "high_52w": 471.1099853515625,
           "pct_off_52w_high": 0.0,
           "stacked_uptrend": false,
           "stacked_downtrend": false,
           "breakout_20d": true,
           "held": false,
-          "score": 1.5285506407580298
+          "score": 1.545285072359134
+        },
+        {
+          "ticker": "TENB",
+          "theme": "Cybersecurity",
+          "price": 57.540000915527344,
+          "day_change_pct": 6.162361818400002,
+          "sector": null,
+          "market_cap": null,
+          "pe_ratio": null,
+          "sma20": 46.609000015258786,
+          "sma50": 43.91599990844727,
+          "sma200": 31.957250080108643,
+          "above_sma50": true,
+          "above_sma200": true,
+          "rsi14": 70.4459179180576,
+          "macd_hist": 1.2136287193400799,
+          "macd_cross_up": false,
+          "macd_cross_down": false,
+          "bb_pct": 0.9841371508834647,
+          "bb_upper": 57.89815731326971,
+          "bb_lower": 35.319842717247866,
+          "atr14": 3.684999738420759,
+          "atr_pct": 6.40423997182515,
+          "vol_ratio_20d": 1.069765603383533,
+          "high_52w": 57.540000915527344,
+          "pct_off_52w_high": 0.0,
+          "stacked_uptrend": true,
+          "stacked_downtrend": false,
+          "breakout_20d": true,
+          "held": false,
+          "score": 1.5348828016917664
         },
         {
           "ticker": "ROKU",
           "theme": "Consumer growth",
           "price": 160.52000427246094,
-          "day_change_pct": null,
+          "day_change_pct": 0.0,
           "sector": null,
           "market_cap": null,
           "pe_ratio": null,
@@ -1593,16 +1584,16 @@
           "bb_pct": 0.8705643708159072,
           "bb_upper": 442.58575129339306,
           "bb_lower": 403.0622437017241,
-          "atr14": 8.370001656668526,
-          "atr_pct": 1.9132744264322412,
-          "vol_ratio_20d": 0.7098986504241286,
+          "atr14": 8.370716639927455,
+          "atr_pct": 1.9134378623837198,
+          "vol_ratio_20d": 0.7112865320406938,
           "high_52w": 437.4700012207031,
           "pct_off_52w_high": 0.0,
           "stacked_uptrend": true,
           "stacked_downtrend": false,
           "breakout_20d": true,
           "held": false,
-          "score": 1.3549493252120643
+          "score": 1.3556432660203468
         }
       ],
       "rsi_extreme_overbought": [
@@ -1628,7 +1619,7 @@
           "bb_lower": 18.251382541662394,
           "atr14": 1.890714236668178,
           "atr_pct": 5.613759559193419,
-          "vol_ratio_20d": 1.3147009044101752,
+          "vol_ratio_20d": 1.316204567821631,
           "high_52w": 33.68000030517578,
           "pct_off_52w_high": 0.0,
           "stacked_uptrend": true,
@@ -1658,7 +1649,7 @@
           "bb_lower": 896.2312824179618,
           "atr14": 27.707140241350448,
           "atr_pct": 2.6126980944141374,
-          "vol_ratio_20d": 1.2496270124114968,
+          "vol_ratio_20d": 1.2498360512394526,
           "high_52w": 1060.47998046875,
           "pct_off_52w_high": 0.0,
           "stacked_uptrend": true,
@@ -1672,28 +1663,28 @@
       {
         "ticker": "FTNT",
         "theme": "Cybersecurity",
-        "price": 184.55499267578125,
-        "day_change_pct": 9.599734749524877,
+        "price": 184.55999755859375,
+        "day_change_pct": 9.602706946704426,
         "sector": null,
         "market_cap": null,
         "pe_ratio": null,
-        "sma20": 140.78024978637694,
-        "sma50": 156.63770050048828,
-        "sma200": 135.68017486572265,
+        "sma20": 140.78050003051757,
+        "sma50": 156.63780059814454,
+        "sma200": 135.68019989013672,
         "above_sma50": true,
         "above_sma200": true,
-        "rsi14": 70.57677106163095,
-        "macd_hist": 6.969304216094827,
+        "rsi14": 70.5783798837802,
+        "macd_hist": 6.969623616023602,
         "macd_cross_up": false,
         "macd_cross_down": false,
-        "bb_pct": 1.0827158266094168,
-        "bb_upper": 178.34121937949018,
-        "bb_lower": 103.2192801932637,
+        "bb_pct": 1.082760066185012,
+        "bb_upper": 178.34269763842406,
+        "bb_lower": 103.21830242261109,
         "atr14": 10.072141374860491,
-        "atr_pct": 5.457528527854471,
-        "vol_ratio_20d": 1.7097882951843064,
+        "atr_pct": 5.457380531045362,
+        "vol_ratio_20d": 1.8283575993692236,
         "high_52w": 194.75,
-        "pct_off_52w_high": -5.2349203205231065,
+        "pct_off_52w_high": -5.232350419207317,
         "stacked_uptrend": false,
         "stacked_downtrend": false,
         "breakout_20d": true,
@@ -1719,9 +1710,9 @@
         "bb_pct": 0.8819341525417933,
         "bb_upper": 122.6113959730259,
         "bb_lower": 98.71460347765768,
-        "atr14": 10.541071210588727,
-        "atr_pct": 8.799625285938518,
-        "vol_ratio_20d": 1.044317047135744,
+        "atr14": 10.544642857142858,
+        "atr_pct": 8.802606875826518,
+        "vol_ratio_20d": 1.072885898762644,
         "high_52w": 136.0,
         "pct_off_52w_high": -11.919116973876953,
         "stacked_uptrend": false,
@@ -1751,7 +1742,7 @@
         "bb_lower": 152.28448186458473,
         "atr14": 16.270001002720424,
         "atr_pct": 6.4730457957577325,
-        "vol_ratio_20d": 1.134647813720205,
+        "vol_ratio_20d": 1.1365029235245725,
         "high_52w": 251.35000610351562,
         "pct_off_52w_high": 0.0,
         "stacked_uptrend": false,
@@ -1781,7 +1772,7 @@
         "bb_lower": 153.80776270228827,
         "atr14": 12.455213274274554,
         "atr_pct": 6.594246586345752,
-        "vol_ratio_20d": 1.427668527644668,
+        "vol_ratio_20d": 1.4284856301450881,
         "high_52w": 293.260009765625,
         "pct_off_52w_high": -35.59298963613674,
         "stacked_uptrend": false,
@@ -1811,7 +1802,7 @@
         "bb_lower": 166.212070079488,
         "atr14": 19.452001299176896,
         "atr_pct": 8.704524631011095,
-        "vol_ratio_20d": 1.1890469296745765,
+        "vol_ratio_20d": 1.1898754409800318,
         "high_52w": 232.1699981689453,
         "pct_off_52w_high": -3.7472528823088416,
         "stacked_uptrend": false,
@@ -1841,7 +1832,7 @@
         "bb_lower": 75.31849958409337,
         "atr14": 4.688571384974888,
         "atr_pct": 5.526369150585303,
-        "vol_ratio_20d": 1.9964003311112892,
+        "vol_ratio_20d": 1.9964577487248096,
         "high_52w": 106.58000183105469,
         "pct_off_52w_high": -20.397828034967798,
         "stacked_uptrend": false,
@@ -1871,7 +1862,7 @@
         "bb_lower": 35.319842717247866,
         "atr14": 3.684999738420759,
         "atr_pct": 6.40423997182515,
-        "vol_ratio_20d": 1.0697087354387087,
+        "vol_ratio_20d": 1.069765603383533,
         "high_52w": 57.540000915527344,
         "pct_off_52w_high": 0.0,
         "stacked_uptrend": true,
@@ -1899,9 +1890,9 @@
         "bb_pct": 0.7697219604142181,
         "bb_upper": 310.60616918098606,
         "bb_lower": 257.07883142936555,
-        "atr14": 18.463709150041854,
-        "atr_pct": 6.190059415852254,
-        "vol_ratio_20d": 1.006922353313079,
+        "atr14": 18.46585191999163,
+        "atr_pct": 6.190777791190373,
+        "vol_ratio_20d": 1.007189991906804,
         "high_52w": 368.8900146484375,
         "pct_off_52w_high": -19.141210947776383,
         "stacked_uptrend": false,
@@ -1929,9 +1920,9 @@
         "bb_pct": 0.8551439190518739,
         "bb_upper": 310.2625396047579,
         "bb_lower": 152.15696265354293,
-        "atr14": 21.47856685093471,
-        "atr_pct": 7.474445972238396,
-        "vol_ratio_20d": 0.6270599960696002,
+        "atr14": 21.47928183419364,
+        "atr_pct": 7.474694783240407,
+        "vol_ratio_20d": 0.6274623170519278,
         "high_52w": 302.75,
         "pct_off_52w_high": -5.0834069854459125,
         "stacked_uptrend": true,
@@ -1959,9 +1950,9 @@
         "bb_pct": 0.572116167225163,
         "bb_upper": 67.2917998210057,
         "bb_lower": 43.566200362099785,
-        "atr14": 4.58477919442313,
-        "atr_pct": 8.023764864186742,
-        "vol_ratio_20d": 0.7448733365236418,
+        "atr14": 4.58478627886091,
+        "atr_pct": 8.023777262572908,
+        "vol_ratio_20d": 0.7502913086736664,
         "high_52w": 150.22999572753906,
         "pct_off_52w_high": -61.96498634448543,
         "stacked_uptrend": false,
@@ -1993,7 +1984,7 @@
         "bb_lower": 15.756662478857974,
         "atr14": 0.9328572409493583,
         "atr_pct": 6.053583713084971,
-        "vol_ratio_20d": 2.533775209500902,
+        "vol_ratio_20d": 2.533847105539998,
         "high_52w": 21.780000686645508,
         "pct_off_52w_high": -29.247018541827636,
         "stacked_uptrend": false,
@@ -2004,28 +1995,28 @@
       {
         "ticker": "BTBT",
         "theme": "Bitcoin / digital assets infra",
-        "price": 0.5076000094413757,
-        "day_change_pct": -4.586465331440475,
+        "price": 0.5080000162124634,
+        "day_change_pct": -4.511276089496149,
         "sector": null,
         "market_cap": null,
         "pe_ratio": null,
-        "sma20": 0.6065799966454506,
-        "sma50": 0.8998719984292984,
-        "sma200": 1.4571929962933063,
+        "sma20": 0.606599996984005,
+        "sma50": 0.8998799985647201,
+        "sma200": 1.4571949963271618,
         "above_sma50": false,
         "above_sma200": false,
-        "rsi14": 36.40795713565715,
-        "macd_hist": 0.017927234019293567,
+        "rsi14": 36.428997500327,
+        "macd_hist": 0.0179527615169357,
         "macd_cross_up": false,
         "macd_cross_down": false,
-        "bb_pct": 0.23824002084556598,
-        "bb_upper": 0.7956463075532734,
-        "bb_lower": 0.4175136857376278,
-        "atr14": 0.09006429144314357,
-        "atr_pct": 17.74316189281816,
-        "vol_ratio_20d": 0.927894702443772,
+        "bb_pct": 0.23918426873230114,
+        "bb_upper": 0.7956223007620304,
+        "bb_lower": 0.4175776932059796,
+        "atr14": 0.09007143548556737,
+        "atr_pct": 17.730596970669453,
+        "vol_ratio_20d": 0.9288986778429761,
         "high_52w": 2.4600000381469727,
-        "pct_off_52w_high": -79.36585359471245,
+        "pct_off_52w_high": -79.34959315711552,
         "stacked_uptrend": false,
         "stacked_downtrend": true,
         "breakout_20d": false,
@@ -2051,9 +2042,9 @@
         "bb_pct": -0.01714889698497695,
         "bb_upper": 13.604265003419423,
         "bb_lower": 5.98073503472755,
-        "atr14": 0.8657144137791225,
-        "atr_pct": 14.798537228924912,
-        "vol_ratio_20d": 1.214703491884914,
+        "atr14": 0.8660715648106166,
+        "atr_pct": 14.804642374861945,
+        "vol_ratio_20d": 1.216243159056629,
         "high_52w": 16.030000686645508,
         "pct_off_52w_high": -63.505928546178005,
         "stacked_uptrend": false,
@@ -2083,7 +2074,7 @@
         "bb_lower": 154.48028280819167,
         "atr14": 7.918572562081473,
         "atr_pct": 4.54985800250109,
-        "vol_ratio_20d": 1.3051920589576633,
+        "vol_ratio_20d": 1.3263835985205827,
         "high_52w": 236.92999267578125,
         "pct_off_52w_high": -26.543705454677536,
         "stacked_uptrend": false,
@@ -2113,7 +2104,7 @@
         "bb_lower": 5.341764272684605,
         "atr14": 0.8470714432852608,
         "atr_pct": 12.873426339010724,
-        "vol_ratio_20d": 0.7837850564110221,
+        "vol_ratio_20d": 0.7839951969204989,
         "high_52w": 29.18000030517578,
         "pct_off_52w_high": -77.45030892772495,
         "stacked_uptrend": false,
@@ -2141,9 +2132,9 @@
         "bb_pct": 0.20286535558704533,
         "bb_upper": 28.96636523501213,
         "bb_lower": 20.653635222751543,
-        "atr14": 2.024014745439802,
-        "atr_pct": 9.06004803766905,
-        "vol_ratio_20d": 1.1491527832383441,
+        "atr14": 2.0242861339024136,
+        "atr_pct": 9.061262847251674,
+        "vol_ratio_20d": 1.1554526084121195,
         "high_52w": 50.16999816894531,
         "pct_off_52w_high": -55.471395320049844,
         "stacked_uptrend": false,
@@ -2173,7 +2164,7 @@
         "bb_lower": 177.2617750158009,
         "atr14": 24.040213448660715,
         "atr_pct": 13.267226188490246,
-        "vol_ratio_20d": 0.7062278012267562,
+        "vol_ratio_20d": 0.7095477539093918,
         "high_52w": 483.0199890136719,
         "pct_off_52w_high": -62.48602520192734,
         "stacked_uptrend": false,
@@ -2203,7 +2194,7 @@
         "bb_lower": 5.931378499076978,
         "atr14": 0.4913572243281773,
         "atr_pct": 7.152215902667232,
-        "vol_ratio_20d": 0.7578292807843282,
+        "vol_ratio_20d": 0.7994207390169757,
         "high_52w": 21.40999984741211,
         "pct_off_52w_high": -67.91219087098929,
         "stacked_uptrend": false,
@@ -2231,9 +2222,9 @@
         "bb_pct": 0.6078212625503574,
         "bb_upper": 169.4840241749077,
         "bb_lower": 139.10497576405714,
-        "atr14": 4.826786586216518,
-        "atr_pct": 3.0632648104691897,
-        "vol_ratio_20d": 0.8912573418030346,
+        "atr14": 4.827144077845982,
+        "atr_pct": 3.0634916884363452,
+        "vol_ratio_20d": 0.8918810284595172,
         "high_52w": 169.5500030517578,
         "pct_off_52w_high": -7.065759664942018,
         "stacked_uptrend": true,
@@ -2263,7 +2254,7 @@
         "bb_lower": 61.60194714716979,
         "atr14": 2.401214599609375,
         "atr_pct": 3.8493340148990898,
-        "vol_ratio_20d": 1.153343279427945,
+        "vol_ratio_20d": 1.1540918655991752,
         "high_52w": 89.06999969482422,
         "pct_off_52w_high": -29.965194474183786,
         "stacked_uptrend": false,
@@ -2637,7 +2628,7 @@
       "URI - watching for pullback entry",
       "VEEV - watching SMA50 hold"
     ],
-    "generated_for": "2026-12-08",
+    "generated_for": "2026-12-09",
     "regime": {
       "regime": "risk_off",
       "confidence": 2,
@@ -2660,7 +2651,7 @@
       "summary": "Risk-off - below the 50-day, vol elevated (VIX 21.8, breadth 50%) [confidence 2/3]"
     },
     "telemetry": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "candidates_evaluated": 9,
       "cleared_primary": 0,
       "cleared_insider_promotion": 0,
@@ -2712,22 +2703,22 @@
     },
     "telemetry_30d": {
       "days": 30,
-      "cleared": 2,
+      "cleared": 1,
       "reached_2of3": 33,
       "mean_near_miss_per_day": 1.1,
       "top_blocker_signal": "sector_momentum",
-      "top_blocker_pct": 51.3,
+      "top_blocker_pct": 51.7,
       "insider": {
         "scored": 0,
         "zero": 33,
         "unavailable": 0,
-        "not_evaluated": 82
+        "not_evaluated": 86
       },
       "news": {
-        "ok": 78,
+        "ok": 79,
         "empty": 0,
         "outage": 0,
-        "unknown": 37
+        "unknown": 40
       },
       "insider_unavailable_days": 0,
       "news_outage_days": 0
@@ -2736,15 +2727,15 @@
       {
         "ticker": "FTNT",
         "theme": "Cybersecurity",
-        "price": 184.55499267578125,
-        "day_change_pct": 9.599734749524877,
+        "price": 184.55999755859375,
+        "day_change_pct": 9.602706946704426,
         "score": 7.02,
         "source_count": 2,
         "sources": [
           {
             "source": "momentum",
             "label": "Momentum",
-            "detail": "20-day breakout on 1.7x volume",
+            "detail": "20-day breakout on 1.8x volume",
             "points": 3.0
           },
           {
@@ -2756,12 +2747,12 @@
         ],
         "why": "Momentum & News / social -- 2 signals aligned",
         "swing_plan": {
-          "entry_low": 181.53,
-          "entry_high": 189.59,
-          "entry_zone": "$181.53 - $189.59",
-          "stop": 166.42,
+          "entry_low": 181.54,
+          "entry_high": 189.6,
+          "entry_zone": "$181.54 - $189.60",
+          "stop": 166.43,
           "stop_pct": -10.3,
-          "target": 223.84,
+          "target": 223.85,
           "target_pct": 20.6,
           "reward_risk": 2.0,
           "hold_window": "2-3 weeks"
@@ -2798,10 +2789,10 @@
           "entry_low": 115.57,
           "entry_high": 124.01,
           "entry_zone": "$115.57 - $124.01",
-          "stop": 99.76,
+          "stop": 99.75,
           "stop_pct": -16.7,
-          "target": 159.85,
-          "target_pct": 33.4,
+          "target": 159.87,
+          "target_pct": 33.5,
           "reward_risk": 2.0,
           "hold_window": "2-3 weeks"
         },
@@ -2837,9 +2828,9 @@
           "entry_low": 55.66,
           "entry_high": 57.47,
           "entry_zone": "$55.66 - $57.47",
-          "stop": 52.95,
+          "stop": 52.94,
           "stop_pct": -6.4,
-          "target": 63.79,
+          "target": 63.81,
           "target_pct": 12.8,
           "reward_risk": 2.0,
           "hold_window": "2-3 weeks"
@@ -2925,7 +2916,7 @@
       ],
       "suggested_action_detail": "Exit fully on bounce toward SMA200",
       "source": "rules",
-      "rec_id": "baffdbab",
+      "rec_id": "2d92087e",
       "ticker": "NBIS",
       "quote": {
         "ticker": "NBIS",
@@ -3974,12 +3965,18 @@
         "bb_upper": 140.65960619581801,
         "bb_lower": 68.85639340745347,
         "bb_pct": 0.32977090209663906,
-        "atr14": 12.677256992885045,
-        "atr_pct": 13.699958384587005,
-        "vol_ratio_20d": 0.49568654512373683,
+        "atr14": 12.678714752197266,
+        "atr_pct": 13.701533744455736,
+        "vol_ratio_20d": 0.497362862018288,
         "breakout_20d": false
       },
       "news": [
+        {
+          "headline": "Cloudflare (NET) Opens Native AI Deployment Access For Enterprise Customers",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-net-opens-native-ai-031630680.html",
+          "source": "Simply Wall St.",
+          "published": "2026-12-09T03:16:30Z"
+        },
         {
           "headline": "Nebius Eyes Q4 2027 Breakeven, Luxor Estimates 25% Haircut to BTC Hashrate, and ERCOT OKs Batch Zero\u2019s First 5 GW",
           "url": "https://finance.yahoo.com/video/nebius-eyes-q4-2027-breakeven-214357241.html",
@@ -4035,27 +4032,21 @@
           "published": "2026-12-08T14:02:23Z"
         },
         {
-          "headline": "Can CoreWeave's $9.5B Financing Push Ease Its Funding Concerns?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/coreweaves-9-5b-financing-push-133100693.html",
-          "source": "Zacks",
-          "published": "2026-12-08T13:31:00Z"
-        },
-        {
-          "headline": "Nebius Stock Dips 61% in the Past 3 Months: Buy, Hold or Offload? - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVy1GMy1OcUxVckt6WGZHYlp4elVOX05aSElGZkRfTFJhbkNvWHV2Z2VYYmR0YmxXRmljVXZMX3oyV2R4RExaZVZpbm5ZWU95ZHFrZl9jaDc2amJ3MTB5LVNpTUt3ZGZnNjFzTG9uVjRFa0VmSk9tRTQ3eU0yaUNaWGNrX3NKSWs4NVZocjg3NzBPUGMyUjJEVWNNUEtmS3J5RzlNMWVBSlVST2E2QklNUWhDTjBMVWdfLW5VcmhKTXhvWWsxQVl5Tl9DZThtYXpZakFGZGFzTmZmeVZleWRr?oc=5",
-          "source": "The Globe and Mail",
-          "published": "Tue, 08 Dec 2026 16:29:55 GMT"
-        },
-        {
           "headline": "Will Partner Network Expansion Change Nebius Group (NBIS) Stock Narrative - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRG53N04wbEZoOUhDVjBCWHo5bnk4Y1ROVm9UaElFQ1ZmbWZMcW1QMUU1WV8tOHFyWlE0RHJOdXZHa3lnX2tUVjBtb0NRV0NFQUJRc01Pd1VoMjFPZ0JqUjBSLUVvSXFjMmk5Q2NvbkhVQmY5dWRkQXRPVWo0a05NMWtkVjlmd1VSV0dEQVpfZ0FreWdmNDh4VFhBZUNQRWM3cGJxc3ZRQQ?oc=5",
           "source": "Yahoo Finance",
           "published": "Thu, 03 Dec 2026 03:16:00 GMT"
+        },
+        {
+          "headline": "Nebius: 0.7x Backlog Is Ridiculous (NASDAQ:NBIS) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HZlVxaG82YWcxZVRRZnN2WGQwVmgzMGE4WVlCVnU3RjdSMGRpWl92VV9Lc2lJTlByRERHV041eDZMOHdRYndjcXV2RUJ5QS1RZ0gzNjBiM002N0NadHZyZ2Y5TmhEcUI2eWE0TEtnQWoyWmp0MDNGYUtKbTdKRXM?oc=5",
+          "source": "Seeking Alpha",
+          "published": "Tue, 08 Dec 2026 13:18:42 GMT"
         }
       ],
       "earnings": {
         "date": "2027-02-11",
-        "days_away": 65
+        "days_away": 64
       },
       "consensus": {
         "target_mean": 226.61905,
@@ -4215,7 +4206,7 @@
       "key_risks": [],
       "suggested_action_detail": "Scale in on dips toward SMA50; do not chase",
       "source": "rules",
-      "rec_id": "7c93fbbc",
+      "rec_id": "758bc863",
       "ticker": "AMZN",
       "quote": {
         "ticker": "AMZN",
@@ -5264,9 +5255,9 @@
         "bb_upper": 272.63032261666496,
         "bb_lower": 245.03167689505378,
         "bb_pct": 0.521703706984899,
-        "atr14": 9.97071293422154,
-        "atr_pct": 3.8433154283291713,
-        "vol_ratio_20d": 0.711341584868711,
+        "atr14": 9.971427917480469,
+        "atr_pct": 3.843591026093159,
+        "vol_ratio_20d": 0.7126533663169227,
         "breakout_20d": false
       },
       "news": [
@@ -5289,63 +5280,63 @@
           "published": "2026-12-08T15:00:54Z"
         },
         {
-          "headline": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",
-          "url": "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html",
-          "source": "Yahoo Finance",
-          "published": "2026-12-08T12:26:08Z"
+          "headline": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html",
+          "source": "Zacks",
+          "published": "2026-12-09T04:54:00Z"
         },
         {
-          "headline": "Deutsche Bank says AWS is reasserting its AI edge",
-          "url": "https://finance.yahoo.com/technology/ai/articles/deutsche-bank-says-aws-reasserting-221700917.html",
+          "headline": "A Four-Legged Delivery Robot Knocks Him Down on His Own Sidewalk, and He Settles for $300,000. Medicare Paid His Hospital Bills, and Takes Its Cut Before He Sees a Dollar",
+          "url": "https://finance.yahoo.com/healthcare/articles/four-legged-delivery-robot-knocks-040308673.html",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-09T04:03:08Z"
+        },
+        {
+          "headline": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
+          "url": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html",
+          "source": "Yahoo Finance",
+          "published": "2026-12-08T20:00:51Z"
+        },
+        {
+          "headline": "Amazon joins a $10 billion bet on Elon Musk's biggest rival",
+          "url": "https://finance.yahoo.com/technology/articles/amazon-joins-10-billion-bet-033300124.html",
           "source": "TheStreet",
-          "published": "2026-12-08T22:17:00Z"
+          "published": "2026-12-09T03:33:00Z"
         },
         {
-          "headline": "Air cargo executive de Bruijn resurfaces at ATSG",
-          "url": "https://finance.yahoo.com/small-business/articles/air-cargo-executive-bruijn-resurfaces-213544042.html",
-          "source": "FreightWaves",
-          "published": "2026-12-08T21:35:44Z"
+          "headline": "Stagwell CEO on How Trust in Companies Has Changed Since the Pandemic",
+          "url": "https://finance.yahoo.com/video/stagwell-ceo-trust-companies-changed-015600586.html",
+          "source": "WSJ",
+          "published": "2026-12-09T01:56:00Z"
         },
         {
-          "headline": "US stocks advance ahead of Fed decision",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html",
-          "source": "AFP",
-          "published": "2026-12-08T21:33:53Z"
+          "headline": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/amazon-tried-stop-spacexs-1-002502892.html",
+          "source": "Motley Fool",
+          "published": "2026-12-09T00:25:02Z"
         },
         {
-          "headline": "Amazon.com (AMZN), What Is Behind The Fresh Attention?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-behind-fresh-211144023.html",
-          "source": "Simply Wall St.",
-          "published": "2026-12-08T21:11:44Z"
-        },
-        {
-          "headline": "Billionaires Are Quietly Buying These 5 AI Stocks With a Little-Known Options Trick",
-          "url": "https://finance.yahoo.com/markets/options/articles/billionaires-quietly-buying-5-ai-204633499.html",
+          "headline": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
+          "url": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html",
           "source": "Insider Monkey",
-          "published": "2026-12-08T20:46:33Z"
+          "published": "2026-12-09T00:22:13Z"
         },
         {
-          "headline": "OpenAI Says an 80% Price Cut Sparked \u201c10x Usage.\u201d Its Run Rate Stalled Anyway. That\u2019s Microsoft\u2019s Problem",
-          "url": "https://finance.yahoo.com/technology/ai/articles/openai-says-80-price-cut-202355826.html",
-          "source": "TIKR",
-          "published": "2026-12-08T20:23:55Z"
+          "headline": "Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump - Barron's",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVZLM1ZCQjdQZVZWMkk4c2NzY2ZfMjItTzdQWjZBY01BbzVBY1pSdzNKWWFSb0ZPMTNVTTJSeXBNTTlSUjRjLUZ6WkpBbllQQWRMd1UxRUFCaXZBczdqdDczVG1NR3NhM2hXTnJaZkJWY01ISGpfQTBNTWNXbk5EYQ?oc=5",
+          "source": "Barron's",
+          "published": "Mon, 07 Dec 2026 15:42:00 GMT"
         },
         {
-          "headline": "TD Cowen Names Amazon Stock (AMZN) \u201cTop Mega-Cap Internet Pick\u201d for 2027, Raises Price Target to $360 - TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMldBdWlTTzJETzkyYURjbWZLd2ptemZqeXBmTFZwRUtkUF9ybEYxOTJGTWE3UW4yVnVYTTQ5dTJpSEw0N21GMkRRS191eHpyV21vVzZCaEF5VVBlazFkWTN1MkwwZEFQQVYyXy1hRTN6Y09feTk2aE1DMThnOTZkNWZ2b1hMWGZfdDQ5TFFWTThRaFJuYU93djZaVE1wTW1JRTZZVG5DandubU1SMm5ZcDZxRWhCYml3OFVVUG15bERoU1k?oc=5",
-          "source": "TipRanks",
-          "published": "Mon, 07 Dec 2026 22:03:54 GMT"
-        },
-        {
-          "headline": "Amazon.com (AMZN), What Is Behind The Fresh Attention? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZnZlSnBVbXRtRHF0dDdmNWxCS1RCOHNnLTBKMXZCWXI5M3VCSVBSajk5S0ZOWjJqVTZ2TEkyV0FueGJGc2RIVkY2bUtKMy1jY0t1VlpyYTFXUEJoMHdSQk9GUU5NN1N5RjRJTU9OVFpleS1tMV9qVF94QlJGWkkxS1hGQks0VE5hbFZ5LXlFZi00WE0wMEhQYg?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Tue, 08 Dec 2026 21:11:44 GMT"
+          "headline": "Prediction: This Will Be Amazon's Stock Price at the End of 2027 - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTU9wdTlza01udkZfdFNaUzl2WWhjWXlseEJHUWNhVmhCeURLTkpQbGV1bkJiNWpNNHJhQ1R2QkxtTHIzc05kLXo5Z2U5dTVCU1l1WTNtQzBmVXRJc3BPT1piQXluREl5Ny13aEtmQzJ1TF9VRFFNN25hQzRBMFpFdVBtNVFtdGdzS0tyUlNPUno1SzNTM0RjVEp2ai1SNmRrc2dYWEtvRHZsUQ?oc=5",
+          "source": "The Motley Fool",
+          "published": "Mon, 07 Dec 2026 17:55:02 GMT"
         }
       ],
       "earnings": {
         "date": "2027-02-04",
-        "days_away": 58
+        "days_away": 57
       },
       "consensus": {
         "target_mean": 326.64624,
@@ -5569,7 +5560,7 @@
       ],
       "suggested_action_detail": "Exit fully on any bounce toward SMA50",
       "source": "rules",
-      "rec_id": "ea96a75a",
+      "rec_id": "debae9ce",
       "ticker": "OKLO",
       "quote": {
         "ticker": "OKLO",
@@ -6620,7 +6611,7 @@
         "bb_pct": 0.1847185716212911,
         "atr14": 1.880856922694615,
         "atr_pct": 9.857740724399761,
-        "vol_ratio_20d": 1.0965826929608236,
+        "vol_ratio_20d": 1.0981001478106331,
         "breakout_20d": false
       },
       "news": [
@@ -6685,10 +6676,10 @@
           "published": "2026-12-05T01:53:23Z"
         },
         {
-          "headline": "Oklo Sinks 14% in a Week, NuScale Down 13%, as the AI Selloff Buries Oklo\u2019s First Isotope Deal - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNjBlWVExcHVQS0hMNXBoMTIxakJKZ3ZncjFiTDY5eGpkTWFmem5CVUFGLTZuUTQ5Nmh6RlNQcVF1Z3FNQkE2ZlNRQUh0TDNSRG5VaXZFTXZnTUhHSnp0NnVVLW1Cb0w1WTJ3dDhYdWFvNzNrYnozSENnVmszaTBYTi15N2dKZVBwQS1JOU1JdmhHckFkakE?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Tue, 08 Dec 2026 10:46:02 GMT"
+          "headline": "Oklo Sinks 14% in a Week, NuScale Down 13%, as the AI Selloff Buries Oklo\u2019s First Isotope Deal - TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMEV6QmM0U3hJaEFacW1HSm9KVW9sbHhzMmRtSnJrejlFdk5CenJMeHNUS05pRnlqX1NCRk9TcnpkZy1rOGxqbkxhaFpSbGxUUXpRLXdSUm1jRWQwdmRNV0gtNHhhbjRXcTRkdDRKaENiZTk5UUdOMm0yNjlZaE1FQldPSEgtSko2YkZheC1jdXozclk1R3pWNUFJRENxU0p5dlFGZFJOeTZINGQyRUhMTlg4U2J1dw?oc=5",
+          "source": "TIKR.com",
+          "published": "Tue, 08 Dec 2026 14:07:56 GMT"
         },
         {
           "headline": "What's Going On With Oklo Stock Monday? - Benzinga",
@@ -6699,7 +6690,7 @@
       ],
       "earnings": {
         "date": "2027-03-16",
-        "days_away": 98
+        "days_away": 97
       },
       "consensus": {
         "target_mean": 55.42857,
@@ -6936,7 +6927,7 @@
       ],
       "suggested_action_detail": "Exit fully on bounce toward SMA200",
       "source": "rules",
-      "rec_id": "258309ae",
+      "rec_id": "7a3f16ed",
       "ticker": "NFLX",
       "quote": {
         "ticker": "NFLX",
@@ -6944,7 +6935,7 @@
         "prev_close": 58.97999954223633,
         "day_change_pct": 0.8138344285550466,
         "market_cap": 244162134016,
-        "pe_ratio": 17.18497,
+        "pe_ratio": 17.037249,
         "high_52w": 107.79000091552734,
         "low_52w": 56.72999954223633,
         "sector": "Communication Services",
@@ -7987,10 +7978,28 @@
         "bb_pct": 0.40179958622619105,
         "atr14": 1.9042857033865792,
         "atr_pct": 3.202633253796775,
-        "vol_ratio_20d": 0.7937829943775325,
+        "vol_ratio_20d": 0.794867874186274,
         "breakout_20d": false
       },
       "news": [
+        {
+          "headline": "Zacks Industry Outlook Highlights Netflix, Fox, Sirius and Gray Media",
+          "url": "https://finance.yahoo.com/media-advertising/articles/zacks-industry-outlook-highlights-netflix-054100324.html",
+          "source": "Zacks",
+          "published": "2026-12-09T05:41:00Z"
+        },
+        {
+          "headline": "Netflix brings something new to the Las Vegas Strip",
+          "url": "https://finance.yahoo.com/media-advertising/articles/netflix-coming-las-vegas-strip-014500118.html",
+          "source": "TheStreet",
+          "published": "2026-12-09T01:45:00Z"
+        },
+        {
+          "headline": "Musk Says AI Will Be \u201cVery Good at Succeeding in the Attention Economy.\u201d So Where Does That Leave Netflix and Meta?",
+          "url": "https://finance.yahoo.com/media-advertising/articles/musk-says-ai-very-good-205440364.html",
+          "source": "TIKR",
+          "published": "2026-12-08T20:54:40Z"
+        },
         {
           "headline": "Netflix\u2019s Ad Revenue Missed Its Own Forecast. Sarandos Says 80% Growth Is \u201cNot Too Bad\u201d",
           "url": "https://finance.yahoo.com/media-advertising/articles/netflix-ad-revenue-missed-own-192219800.html",
@@ -8034,28 +8043,10 @@
           "published": "2026-12-08T05:16:35Z"
         },
         {
-          "headline": "Netflix CEO Reaffirms TV-First Strategy Even As It Prepares For Narnia, Charlie Vs. The Chocolate Factory Theatrical Releases",
-          "url": "https://finance.yahoo.com/media-advertising/articles/netflix-ceo-reaffirms-tv-first-012257400.html",
-          "source": "Stocktwits",
-          "published": "2026-12-08T01:22:57Z"
-        },
-        {
-          "headline": "Ad Growth Plans Could Be A Game Changer For Netflix Stock (NFLX)",
-          "url": "https://finance.yahoo.com/media-advertising/articles/ad-growth-plans-could-game-001442934.html",
-          "source": "Simply Wall St.",
-          "published": "2026-12-08T00:14:42Z"
-        },
-        {
-          "headline": "Netflix Sees Room for Growth as 2027 Slate, Live Events and Ads Take Shape",
-          "url": "https://finance.yahoo.com/media-advertising/articles/netflix-sees-room-growth-2027-221211782.html",
-          "source": "MarketBeat",
-          "published": "2026-12-07T22:12:11Z"
-        },
-        {
-          "headline": "3 Movie Theater Stocks to Buy While Netflix (NFLX) Wallows - Cabot Wealth Network",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9heUVReGJmWW52VUlaYjBaQk03OHlqWGVNdERObXp2WXMwOGFVNVFiQXh6ZXV2Qm9US1h2d3RFNl9MV3dhVW1BMF96bHNtSndfSV9nSEZxMmY1NjRRME54OUNET2d1eGQxVXVpS3FISlJKVmo0ZEFQOFgyLVJzT0k?oc=5",
-          "source": "Cabot Wealth Network",
-          "published": "Tue, 08 Dec 2026 19:38:52 GMT"
+          "headline": "Could Netflix Stock Lose Half Its Value Again? - Trefis",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdHBCMG1rcEVRaDZCcnhEZkF6UFFsTGQxMkx2b0M2VTBsS0pHaklWNDVvQ3pMX1p6VTkxTU5Ja0VET3ROTjd1ZlFHc1RFbXRCQ0NVOGhLTHlFUGJrYm9KRDBjcXdGdmZ5TjZ1RGNPVmVXUnVuQ3daMkJxYUR0S24wQ01NQXpEMU50NERXdW9ZNEUyNHNkeWYwaF9EMGJtMjViUTRSTWY5U1AtUQ?oc=5",
+          "source": "Trefis",
+          "published": "Tue, 08 Dec 2026 15:54:24 GMT"
         },
         {
           "headline": "Ad Growth Plans Could Be A Game Changer For Netflix Stock (NFLX) - Yahoo Finance",
@@ -8066,7 +8057,7 @@
       ],
       "earnings": {
         "date": "2027-01-19",
-        "days_away": 42
+        "days_away": 41
       },
       "consensus": {
         "target_mean": 84.10455,
@@ -8260,7 +8251,7 @@
       ],
       "suggested_action_detail": "Exit fully on any bounce toward SMA50",
       "source": "rules",
-      "rec_id": "3066e32b",
+      "rec_id": "7398514b",
       "ticker": "IREN",
       "quote": {
         "ticker": "IREN",
@@ -9311,15 +9302,27 @@
         "bb_pct": 0.2803653983990606,
         "atr14": 1.9554997852870397,
         "atr_pct": 14.647938048011913,
-        "vol_ratio_20d": 0.6239012870749947,
+        "vol_ratio_20d": 0.625082871371192,
         "breakout_20d": false
       },
       "news": [
+        {
+          "headline": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/anthony-pompliano-challenges-nvidia-microsoft-000738025.html",
+          "source": "24/7 Wall St.",
+          "published": "2026-12-09T00:07:38Z"
+        },
         {
           "headline": "Crusoe Raises H100 Rents 15%. \u201cNot Really What a GPU Glut Looks Like,\u201d Says SemiAnalysis. Good News for Nvidia",
           "url": "https://finance.yahoo.com/markets/stocks/articles/crusoe-raises-h100-rents-15-213540884.html",
           "source": "TIKR",
           "published": "2026-12-08T21:35:40Z"
+        },
+        {
+          "headline": "Dear IREN Stock Fans, Citi Just Initiated Coverage With a Buy Rating",
+          "url": "https://finance.yahoo.com/technology/ai/articles/dear-iren-stock-fans-citi-191946525.html",
+          "source": "Barchart",
+          "published": "2026-12-08T19:19:46Z"
         },
         {
           "headline": "IREN (IREN) After The Auditor Vote Is This Sell Off A Buying Opportunity",
@@ -9364,33 +9367,21 @@
           "published": "2026-12-08T11:32:07Z"
         },
         {
-          "headline": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-coreweave-not-microsoft-takes-030300493.html",
-          "source": "TheStreet",
-          "published": "2026-12-08T03:03:00Z"
+          "headline": "IREN Stock Plunges 67% QTD: Is It a Bargain Buy or a Value Trap? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVURNWC01RmxXVU1pbE5oYUlDUE9mM3MzM29NQ3NnVDZQLWh6RzhhWUtnSDlwMmZfSVV5Q1NvQ2FpNjhoSzBOc2NDRkViNngyc1lFRmdIOFk3Rkgxd0FxMGQ4WTQ2cnpWWFRnZFduZk1sdE1xM3pZbGs1Sm14SlRIc1IxZWpXWDZkTjRaTmNIME5rWFNG?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Tue, 08 Dec 2026 15:37:00 GMT"
         },
         {
-          "headline": "Wall Street is sorting the AI trade by who can pay for it",
-          "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
-          "source": "Yahoo Finance Video",
-          "published": "2026-12-07T22:22:10Z"
-        },
-        {
-          "headline": "IREN Stock Plunges 67% QTD: Is It a Bargain Buy or a Value Trap? - Zacks Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWjJRSGRDTUlWSkRUTFptWG9TRW5venlrUFAwdWZTVi1hTUd0cXAzU01FcTJQVDVfRzg3eHdKcTROUldiSjN1ek5fTWh2NWJ3dHd5cVFPQWlaX0xrb3VSeFk4eGdxUVZLNTR2dmxUODZQMUVBckV5bU5IUDgwYW9PWEpnOE4weTlmcGJLbTBXZnE5cDlXQmYxbFA2Q1AteGRWVjR4UQ?oc=5",
-          "source": "Zacks Investment Research",
-          "published": "Tue, 08 Dec 2026 16:16:10 GMT"
-        },
-        {
-          "headline": "IREN Limited: The $6 Billion Question Behind The 70% Crash - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNWR6Z2RmVlZVS2d5V19ISWVyai1YcXRvXzUxQzZaM0tGSnB0eFc1SU5QSmpLX0ZpYmJrSXFMWnFoOGt5QWZzQnYwLWgxV1V5S2V6N3JiX056UUQ0b28wdnN2STU2SUpWUjVEN0ZJWDNhYnJmOXY5T3NzSk5SUEJnTlZ6b1FhUjRYSmJfc3FzcTVpdGdVcU1xTE1qa2g?oc=5",
-          "source": "Seeking Alpha",
-          "published": "Tue, 08 Dec 2026 09:59:50 GMT"
+          "headline": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONmt0QzhUVDI1blJaaU14Mm1URlY0MENweV82QTBGdk9sdU5jOGpyNVpxRzFzbHFWekpZV1lYLXEzb2JOM2hMYmJyREhubUY1clR1SWdGNmZ6S2JkT2lpX3lUMW5abnhUYWZGaEhiN0xLVTdsYlpEUm44NXZudXNobDVaZUE5SEY1akdCWVFxeUNyTXVpakdCSU04T1A3ZVZwc2lsUkU2aF9tQmQyZlVMODlZeWJ6Z0I2WGpOSlUwUGszekhDNkZLOWt0WW1rNEFRWjY0?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Mon, 07 Dec 2026 15:50:17 GMT"
         }
       ],
       "earnings": {
         "date": "2027-02-04",
-        "days_away": 58
+        "days_away": 57
       },
       "consensus": {
         "target_mean": 49.71714,
@@ -9521,7 +9512,7 @@
       "key_risks": [],
       "suggested_action_detail": "Maintain current size; review on next earnings or 10%+ move",
       "source": "rules",
-      "rec_id": "6ba1c37e",
+      "rec_id": "5f2232bd",
       "ticker": "FBL",
       "quote": {
         "ticker": "FBL",
@@ -10572,10 +10563,22 @@
         "bb_pct": 0.865647154869572,
         "atr14": 1.8246431350708008,
         "atr_pct": 7.295654211804773,
-        "vol_ratio_20d": 1.0570839772351748,
+        "vol_ratio_20d": 1.0637537486209736,
         "breakout_20d": true
       },
       "news": [
+        {
+          "headline": "FBL Jun 2027 26.000 call (FBL270617C00026000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Rc1d6UDdKSEZxRVRoczFzZVYtMFJmR3dzd25ubzFlSnRBbWlNdThMLVBETERhWHZTWDNqc3o5dkZvaG1tMU1VNVlZUDQ0NUo3OElZZVZHR3FpdWVNNUZZSzlpUTNvMklHWldIZ3pyRQ?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Tue, 08 Dec 2026 18:59:31 GMT"
+        },
+        {
+          "headline": "FBL Jun 2027 40.000 call (FBL270617C00040000) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MSUxFZlJWblpOQkdaRHctRmo3MldXZVgzcjZ4aFNlR3ZmRkt6LVVQWVhVemxLNHJlMHlhRlFWd01Fd1lnQnhjLU5hWmVmekhXd3ZtU1hVckJFSkN3aWRfYVdHN0I?oc=5",
+          "source": "Yahoo Finance UK",
+          "published": "Tue, 08 Dec 2026 19:46:32 GMT"
+        },
         {
           "headline": "FBL Mar 2027 11.000 put (FBL270319P00011000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iTUZyaU4zSnFHYmJmMjY2dGQzdV9DOE1uaGxGY3p5T3pZOHowV1cxV2hzVWRua25rbjJ0OW9ZajRFUzBOZDNUUy1tdkhHTzhtV2hYaldzbW00QVVpMmlsa2t3T05CcHpOVjRKdg?oc=5",
@@ -10583,10 +10586,22 @@
           "published": "Tue, 08 Dec 2026 14:08:27 GMT"
         },
         {
-          "headline": "FBL Jun 2027 39.000 put (FBL270617P00039000) interactive stock chart \u2013 Yahoo Finance - Yahoo Finance Singapore",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4TTJQRGl3MkE2bFlSYWg3X08teEJsVDlIekxjS1JFUGFCZXFlWllwUldjeUZrRHdXVi0xUGl5NnFvdzdGTUdScHlnWGk4RGJTdFczbXQ0Y25US3EwUzlfSFN0NzN6ckNDS28ySg?oc=5",
-          "source": "Yahoo Finance Singapore",
-          "published": "Tue, 08 Dec 2026 19:25:26 GMT"
+          "headline": "FBL Jun 2027 24.000 put (FBL270617P00024000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XdU4yUEJ1bjNzcWJuN0dCTkpjVTBPY2FVM1hoSXZxQm0zMmZyTl80amZrTEZXZmdpWWU5VEx5TGZjT1R6Q05LTUs2QzNtLXFkRUZwdHNDUXNOUFZGc0xWOG5HWnkxQnRlSWlTNQ?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Tue, 08 Dec 2026 12:47:57 GMT"
+        },
+        {
+          "headline": "FBL Mar 2027 11.000 put (FBL270319P00011000) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PZmN3elhwaEVhRHp2dzVZUUR3Q3l2MnlVZDN4dHRfWUc2Q2VwOF9HNWxCc2M0TlA1NS03bDNjZERUU05jR3ZCTmpkMXdxM21tMkNoTWJDNkJobU9XcWdSSVRfTGk?oc=5",
+          "source": "Yahoo Finance UK",
+          "published": "Tue, 08 Dec 2026 11:48:40 GMT"
+        },
+        {
+          "headline": "FBL Jun 2027 40.000 call (FBL270617C00040000) stock price, news, quote and history - Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwaE50V2xQLVExWktWY0t4bE14Rm9fU0lBdWJlUUxpSXNCTm5zMjJBYy1yVlZlclAtNWQta3g0djhPS2VHT1FPN0ViVEUzUl9RZkRKZ1JCclU2clFNcl9BYm1xNUM?oc=5",
+          "source": "Yahoo Finance Australia",
+          "published": "Tue, 08 Dec 2026 18:15:32 GMT"
         },
         {
           "headline": "FBL Jan 2027 15.000 put (FBL270115P00015000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -10601,22 +10616,10 @@
           "published": "Mon, 07 Dec 2026 23:46:23 GMT"
         },
         {
-          "headline": "FBL Jun 2027 32.000 call (FBL270617C00032000) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PMGJxWHZhZUotZUc5QU5MWVVOYTY5NUwtZnRPSmY2SXhUNERBVGgxNDlxaDVGdWNNY1NDYjkyWnMxZXVGcFROVnpKVS13QXAwdGVrbTlqS25NNjB3SGtWMzhpbFA?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Tue, 08 Dec 2026 03:11:19 GMT"
-        },
-        {
-          "headline": "FBL270617P00035000 Interactive Stock Chart | FBL Jun 2027 35.000 put Stock - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OUmIzVFlwVWp3UVAwWjRSaWtWZWhVbG9UakQ3UGVHMnR5dmt1S1d5NnhXSkF0aTVDWVhzVzhJMWxhczBjd0JtWUhSbTZBbGc4NWtQUU9qbjhnRHNubEJF?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Tue, 08 Dec 2026 00:26:28 GMT"
-        },
-        {
-          "headline": "FBL270617C00020000 Interactive Stock Chart | FBL Jun 2027 20.000 call Stock - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2NS01WktRVlVSTk11MVM3V2RvOFlzREtDZk1Ca1ZOQ3hEU2t5WlRkdU1TeENPalUxQzh6Tm5kUmM4akFMNkRaZHlvU2pOSS1yeDRGQmdPYlpPOXVTRGhz?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Tue, 08 Dec 2026 00:26:14 GMT"
+          "headline": "FBL Jun 2027 35.000 put (FBL270617P00035000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10RkRXVzBVbFFYNWxqcmJBS2FUMFJBUmMtejRTQVlpSGpXdzQycnZxWVFxNEctRkJTeTZkNlpnMU5KenNWWVBKS08xR3d5RU1VdDVLWFlBZkRyM3M3eXJ4OEoyNFlrRmZmeHlWUkZLMA?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Tue, 08 Dec 2026 03:44:31 GMT"
         },
         {
           "headline": "FBL Jun 2027 35.000 put (FBL270617P00035000) stock price, news, quote and history - Yahoo Finance UK",
@@ -10625,28 +10628,16 @@
           "published": "Mon, 07 Dec 2026 23:39:43 GMT"
         },
         {
+          "headline": "FBL270617P00035000 Interactive Stock Chart | FBL Jun 2027 35.000 put Stock - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OUmIzVFlwVWp3UVAwWjRSaWtWZWhVbG9UakQ3UGVHMnR5dmt1S1d5NnhXSkF0aTVDWVhzVzhJMWxhczBjd0JtWUhSbTZBbGc4NWtQUU9qbjhnRHNubEJF?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Tue, 08 Dec 2026 00:26:28 GMT"
+        },
+        {
           "headline": "FBL270115P00015000 Interactive Stock Chart | FBL Jan 2027 15.000 put Stock - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OYmtoMUtBM2NyN3ViUnpoNmhUdFRRU2tzSWtoSTNTQnMyUldVcFRrRHp6aWJYZ3JKSTF6REtuZkdrSGEyMkMweld0Q2dCbm1YNXlBQTZ4Tm1zM1c2VzAw?oc=5",
           "source": "Yahoo Finance",
           "published": "Mon, 07 Dec 2026 23:45:48 GMT"
-        },
-        {
-          "headline": "FBL Jun 2027 28.000 put (FBL270617P00028000) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vczFILXpHcndVdU5XQXItR3lpRDBPV29ueGJMV0RCdkRYVVBnUG8zaEp5SjEtRUFzckZMRFhBazJKQmZKYThURlZOUll5LWxqQlB3Y3F5WXFSSTBLeThvZXZTQkY?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Tue, 08 Dec 2026 00:17:23 GMT"
-        },
-        {
-          "headline": "FBL Jan 2027 15.000 put (FBL270115P00015000) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MRGs2LTRJLU9Bc25tb1ZYbFdpdDFvUF93N3ZJRUd1ekdvYnBXZWhEMlZkYzlsc0Q3b3diR1ZDclhnaG9nVElmMU02LXl5dEt1LWI3M1ZVTzA1VHdrV2l3SHhjaFg?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Tue, 08 Dec 2026 00:16:41 GMT"
-        },
-        {
-          "headline": "FBL Jun 2027 28.000 put (FBL270617P00028000) interactive stock chart - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VQ1lzVjROMkNPdFlRal9CTDgxaTVoSXZCMlE3dGM4ZklvQjJDdGpsNFd0OFo0WGdhMVdWNkxhTlgxY2pqN1AzU2FHUXd3VzFDenZqdG4wN0M2ZHZGT21xeUp2bnhKbEc2dEt6cw?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Tue, 08 Dec 2026 00:27:12 GMT"
         }
       ],
       "earnings": null,
@@ -10739,7 +10730,7 @@
       "key_risks": [],
       "suggested_action_detail": "Trim immediately to bring weight under 25%",
       "source": "rules",
-      "rec_id": "82bde913",
+      "rec_id": "c59c60e6",
       "ticker": "META",
       "quote": {
         "ticker": "META",
@@ -10747,7 +10738,7 @@
         "prev_close": 650.5999755859375,
         "day_change_pct": 1.540119875077748,
         "market_cap": 1688703991808,
-        "pe_ratio": 22.539066,
+        "pe_ratio": 21.795446,
         "high_52w": 777.5900268554688,
         "low_52w": 525.719970703125,
         "sector": "Communication Services",
@@ -11788,9 +11779,9 @@
         "bb_upper": 671.3161067034301,
         "bb_lower": 575.945886704773,
         "bb_pct": 0.8878464201257663,
-        "atr14": 26.515699114118302,
-        "atr_pct": 4.013759696966889,
-        "vol_ratio_20d": 1.1413644531476947,
+        "atr14": 26.515703473772323,
+        "atr_pct": 4.013760356900596,
+        "vol_ratio_20d": 1.1425256373329566,
         "breakout_20d": true
       },
       "news": [
@@ -11831,28 +11822,28 @@
           "published": "2026-12-08T15:00:54Z"
         },
         {
-          "headline": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",
-          "url": "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html",
-          "source": "Yahoo Finance",
-          "published": "2026-12-08T12:26:08Z"
+          "headline": "Cathie Wood\u2019s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-loads-055855703.html",
+          "source": "Stocktwits",
+          "published": "2026-12-09T05:58:55Z"
         },
         {
-          "headline": "Nebius Eyes Q4 2027 Breakeven, Luxor Estimates 25% Haircut to BTC Hashrate, and ERCOT OKs Batch Zero\u2019s First 5 GW",
-          "url": "https://finance.yahoo.com/video/nebius-eyes-q4-2027-breakeven-214357241.html",
-          "source": "Blockspace",
-          "published": "2026-12-08T21:43:57Z"
-        },
-        {
-          "headline": "\u201cDo You Really Need an iPhone Anymore?\u201d Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
-          "url": "https://finance.yahoo.com/technology/articles/really-iphone-anymore-asks-m-210537272.html",
-          "source": "TIKR",
-          "published": "2026-12-08T21:05:37Z"
-        },
-        {
-          "headline": "Billionaires Are Quietly Buying These 5 AI Stocks With a Little-Known Options Trick",
-          "url": "https://finance.yahoo.com/markets/options/articles/billionaires-quietly-buying-5-ai-204633499.html",
+          "headline": "AppLovin Corp. (APP) Gets Double Boost From Investors, Analyst",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-corp-app-gets-double-051618216.html",
           "source": "Insider Monkey",
-          "published": "2026-12-08T20:46:33Z"
+          "published": "2026-12-09T05:36:18Z"
+        },
+        {
+          "headline": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
+          "url": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html",
+          "source": "Yahoo Finance",
+          "published": "2026-12-08T20:00:51Z"
+        },
+        {
+          "headline": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
+          "url": "https://www.barrons.com/articles/synopsys-earnings-stock-price-3ad86693?siteid=yhoof2&yptr=yahoo",
+          "source": "Barrons.com",
+          "published": "2026-12-08T23:12:00Z"
         },
         {
           "headline": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade - Yahoo Finance",
@@ -11869,7 +11860,7 @@
       ],
       "earnings": {
         "date": "2027-01-27",
-        "days_away": 50
+        "days_away": 49
       },
       "consensus": {
         "target_mean": 842.9173,
@@ -12114,7 +12105,7 @@
       ],
       "suggested_action_detail": "Exit fully on bounce toward SMA200",
       "source": "rules",
-      "rec_id": "685b7854",
+      "rec_id": "6c55907e",
       "ticker": "INTC",
       "quote": {
         "ticker": "INTC",
@@ -13163,12 +13154,18 @@
         "bb_upper": 64.24195128607889,
         "bb_lower": 51.2510487444387,
         "bb_pct": 0.31552463091335575,
-        "atr14": 4.43542834690639,
-        "atr_pct": 8.013420901863576,
-        "vol_ratio_20d": 0.590762589554691,
+        "atr14": 4.435714176722935,
+        "atr_pct": 8.013937306243747,
+        "vol_ratio_20d": 0.599810649180329,
         "breakout_20d": false
       },
       "news": [
+        {
+          "headline": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intc-stock-slides-overnight-intel-042108643.html",
+          "source": "Stocktwits",
+          "published": "2026-12-09T04:21:08Z"
+        },
         {
           "headline": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
           "url": "https://finance.yahoo.com/technology/articles/intel-sees-pc-weakness-2027-211216412.html",
@@ -13224,27 +13221,21 @@
           "published": "2026-12-08T16:23:45Z"
         },
         {
-          "headline": "Don\u2019t Stop Buying TSMC as It Rewrites the Economics of Leading-Edge Chipmaking",
-          "url": "https://finance.yahoo.com/technology/articles/don-t-stop-buying-tsmc-154558390.html",
-          "source": "24/7 Wall St.",
-          "published": "2026-12-08T15:45:58Z"
-        },
-        {
           "headline": "Intel Stock (NASDAQ:INTC) Slides as it Beats Nvidia to the Naming Punch - TipRanks",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTTNyY3R2VzBSTWtQWjFNNWJWZ0FvQ0NRYWpFRGdyRWFqU2xndmVrWW4xOGVraUhHODBfQmxlOEtJVkN4Z0stT0RmZlBKLXpQRlhpVWNRUXNoS2hDVEozQmRkNWY4OWUtb0VEcERGVUdSejkzcHpTZnZFVF9Ca0toUGVZSnNUVDk4QlFoNE9sR2RpWWhDcjBwSTIzeUZGY2c?oc=5",
           "source": "TipRanks",
           "published": "Mon, 07 Dec 2026 19:41:10 GMT"
         },
         {
-          "headline": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy? - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc29mSnp3bXZEdXdOaEw0dm5fYU91ZlYxWXlHT2ctNnc3cmhMRUsxYWdZbU10ZUN3aVE2ZU93VEgzUDQ0dWtYek5NZU96TXV2MFhpNFQ4dzMyMkpxWk16c18zNTVTTEFMT3BMbmtWeENRMlQyU3RydkxvZkdoV29QTFR2NXExNlFDbzFXT01jMUg3TnJOVXlYQ2dRdw?oc=5",
-          "source": "The Motley Fool",
-          "published": "Mon, 07 Dec 2026 20:33:02 GMT"
+          "headline": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSTNDQkpRcEJibVNnQWMtajhNc3Q5WHgxQW5YR2xTWlpwUjlMYzBrRkQ2djhwZHl1MkNZeXNRS2pOQ2o2Q25fWkRIT2ZLUHV2bnliQm1KT09mWlJyYVpHaEV0VklXeUdja1pkSjRGV0VWOVNIbTB6SFRBMjVOenhPNW1fVkwtQ2MxSE1fd0RUX3FaLWhDYlhaWVhNdWRDZFE?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Wed, 09 Dec 2026 04:21:00 GMT"
         }
       ],
       "earnings": {
         "date": "2027-01-28",
-        "days_away": 51
+        "days_away": 50
       },
       "consensus": {
         "target_mean": 89.2093,
@@ -13373,7 +13364,7 @@
       ],
       "suggested_action_detail": "Exit fully on any bounce toward SMA50",
       "source": "rules",
-      "rec_id": "9f550655",
+      "rec_id": "680066f0",
       "ticker": "FPS",
       "quote": {
         "ticker": "FPS",
@@ -13381,7 +13372,7 @@
         "prev_close": 20.329999923706055,
         "day_change_pct": 1.8691547574650933,
         "market_cap": 6304721920,
-        "pe_ratio": 47.06818,
+        "pe_ratio": 43.145832,
         "high_52w": 64.58999633789062,
         "low_52w": 18.0,
         "sector": "Industrials",
@@ -14118,9 +14109,9 @@
         "bb_upper": 24.615276236978296,
         "bb_lower": 17.767723373922585,
         "bb_pct": 0.4296828033886962,
-        "atr14": 1.9757069178989954,
-        "atr_pct": 9.53986965349643,
-        "vol_ratio_20d": 0.8426349680391949,
+        "atr14": 1.9757140023367745,
+        "atr_pct": 9.539903861309526,
+        "vol_ratio_20d": 0.8428209122798599,
         "breakout_20d": false
       },
       "news": [
@@ -14185,21 +14176,21 @@
           "published": "2026-11-26T16:14:43Z"
         },
         {
-          "headline": "FPS Dec 2026 17.500 put (FPS261211P00017500) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNlZYOXV2TV9wQ0JpN0E0REd5QzFjcWZtczJGVFJZNWVMNXhYWXNreksweXhPUTRkYVhQeWYtY3p6d0tMekdpNXRnZ1VpN01aM3p3SUUtUHg2TG45al93TFJiajlSNk9KbjVMZTU3QQ?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "published": "Tue, 08 Dec 2026 04:40:53 GMT"
-        },
-        {
           "headline": "FPS Stock Price and Chart \u2014 NYSE:FPS - TradingView",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9namh6SzJDaDFubWVTVDMzbnAySzduZUlXcVVjd0dybzFBQ3pmRm1zUHBoQU9wYmZSWGxMRlp5X1B1OVd0UEJrU0hHaGZ2S2lqT05OdXd2YWQ?oc=5",
           "source": "TradingView",
           "published": "Mon, 05 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "headline": "Forgent Power Solutions (FPS) Stock Price Falls After Q1 Earnings Recovery - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFE2eXN2RXZEbzE4MHhFbHVraVpZYzRkRXBrdlNNZ1BWVWZlTmtDYWpUTVJKMWRhUnpDelVFLWZZa2RnVUktWmtTLWZsT1NxU0xaM2hnVmJ4b0x5YUk5OXptSlNyVTVvY0JkbE5Ga1ZHaWZfb09rTXJKdWJUb3ZLbWUzTW9SY2R3eWVnbV9sWlhkcGtmSC0zUVhOWmxDTnM?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Thu, 12 Nov 2026 08:00:00 GMT"
         }
       ],
       "earnings": {
         "date": "2027-02-15",
-        "days_away": 69
+        "days_away": 68
       },
       "consensus": {
         "target_mean": 38.76923,
@@ -14367,7 +14358,7 @@
       ],
       "suggested_action_detail": "Exit fully on bounce toward SMA200",
       "source": "rules",
-      "rec_id": "fe2c0e42",
+      "rec_id": "4f4ef680",
       "ticker": "AMAT",
       "quote": {
         "ticker": "AMAT",
@@ -14375,7 +14366,7 @@
         "prev_close": 312.05999755859375,
         "day_change_pct": 1.3843515215075288,
         "market_cap": 251078361088,
-        "pe_ratio": 25.06973,
+        "pe_ratio": 24.736513,
         "high_52w": 723.0,
         "low_52w": 248.27000427246094,
         "sector": "Technology",
@@ -15418,10 +15409,22 @@
         "bb_pct": 0.2531697569056095,
         "atr14": 24.590711321149552,
         "atr_pct": 7.772523845259431,
-        "vol_ratio_20d": 0.6180613508908174,
+        "vol_ratio_20d": 0.6189367397927229,
         "breakout_20d": false
       },
       "news": [
+        {
+          "headline": "Applied Materials Sees Chip Equipment Demand Through 2027, Hires 1,000 Workers a Quarter",
+          "url": "https://finance.yahoo.com/technology/articles/applied-materials-sees-chip-equipment-031213969.html",
+          "source": "MarketBeat",
+          "published": "2026-12-09T03:12:13Z"
+        },
+        {
+          "headline": "Applied Materials CEO Addresses $250 Million Export-Control Fine",
+          "url": "https://finance.yahoo.com/video/applied-materials-ceo-addresses-250-221900958.html",
+          "source": "WSJ",
+          "published": "2026-12-08T22:19:00Z"
+        },
         {
           "headline": "46% Upside for Applied Materials? New Street Thinks So, and Here\u2019s How",
           "url": "https://finance.yahoo.com/markets/stocks/articles/46-upside-applied-materials-street-214057012.html",
@@ -15471,22 +15474,10 @@
           "published": "2026-12-08T13:00:04Z"
         },
         {
-          "headline": "What Is Going On With Applied Materials Stock On Tuesday?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/going-applied-materials-stock-tuesday-114144626.html",
-          "source": "Benzinga",
-          "published": "2026-12-08T11:41:44Z"
-        },
-        {
-          "headline": "Why Are Chip Equipment Stocks LRCX, AMAT, KLAC Rising Overnight?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-chip-equipment-stocks-lrcx-085659771.html",
-          "source": "Stocktwits",
-          "published": "2026-12-08T08:56:59Z"
-        },
-        {
-          "headline": "Applied Materials, Inc. (AMAT) Is a Trending Stock: Facts to Know Before Betting on It - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0RyTFNVb1dlSmExRUk2U2VGMGlvWm9OSEh1RU5tS1ZRbWN1Z3dyUWpFdUZQaVV4YVVmWDBBa3Z3Ukc1WGZGdnlpb1NDSlk5bVZOTXpnR2N3c2NVMFc3M09QY21SUFR4QlQ0ajFvSEdwTVQ2am9OYmhZNURHQ2twdGxibHRPT1RlaUVIWmlpVGNVRnRZbFpHYnVBS2F2ajRWeEE?oc=5",
+          "headline": "Applied Materials (AMAT) Stock Looks Fairly Valued At Current Cash Flow Levels - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWHprZU50R2VjMm94MEhQbU0xdVVuX3d5REotY2hjSUVuWU1jOFY2WFdUVG03OXhSMTBNS0M5ajNZa1FmSkVNbXlsZEc0amFWLUcyWlNXOFAwSExfeDhVTE9ydGFUSk1kdVdYMndKeDRqQ3A2cW9odjBKZlRBVk1VSE1ydFM0MnhWS19zc19zZ3RjZ1ZXQzZOenY0RFdtV2J2?oc=5",
           "source": "Yahoo Finance",
-          "published": "Tue, 08 Dec 2026 13:00:04 GMT"
+          "published": "Mon, 07 Dec 2026 15:09:09 GMT"
         },
         {
           "headline": "What Is Going On With Applied Materials Stock On Tuesday? - Benzinga",
@@ -15497,7 +15488,7 @@
       ],
       "earnings": {
         "date": "2027-02-11",
-        "days_away": 65
+        "days_away": 64
       },
       "consensus": {
         "target_mean": 557.4286,
@@ -15623,12 +15614,12 @@
       "conviction": 2,
       "thesis": "At/near 52-week high.",
       "key_catalysts": [
-        "12 recent news items - watch for narrative shifts"
+        "10 recent news items - watch for narrative shifts"
       ],
       "key_risks": [],
       "suggested_action_detail": "Maintain current size; review on next earnings or 10%+ move",
       "source": "rules",
-      "rec_id": "2590ad41",
+      "rec_id": "81e66779",
       "ticker": "GD",
       "quote": {
         "ticker": "GD",
@@ -16677,9 +16668,9 @@
         "bb_upper": 382.8915783423926,
         "bb_lower": 341.2034167747949,
         "bb_pct": 0.8569957167109754,
-        "atr14": 7.141076224190848,
-        "atr_pct": 1.8945364823576911,
-        "vol_ratio_20d": 0.814639673691244,
+        "atr14": 7.1414337158203125,
+        "atr_pct": 1.8946313253355411,
+        "vol_ratio_20d": 0.8147511966232706,
         "breakout_20d": false
       },
       "news": [
@@ -16742,23 +16733,11 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-pay-reliable-153255850.html",
           "source": "24/7 Wall St.",
           "published": "2026-12-03T15:32:55Z"
-        },
-        {
-          "headline": "General Dynamics Corporation (GD)\u2019s Financial Performance Reflects Reasons Behind Hedge Funds\u2019 Interest - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0k3WlZFTWh1NHlzd0VIYk1uSktBUzQ1bFpSQWdVZ2dRQm5oY0hQajBfSmRZX20tLVlsX3RUQ2lJLXI5VjhIMWdweTFtY1JXWjlNajBjZmo5R0N0T0JFSmJJSjcwY2V6OGw0SGhHQzBUVzhMeU94ZTZCM1FUbHFjQnM0V3VCNEk0LXNtS3JCd0g4ZjZEWWNVZmtDNkpYdDdsQkhCWnJYVjktZw?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Tue, 08 Dec 2026 18:19:28 GMT"
-        },
-        {
-          "headline": "General Dynamics Stock Price Forecast. Should You Buy GD? - StockInvest.us",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE51U00tZHhzdE1QemNTakFRUk1HZy1mTXFoX0c5ZnRVa3hsLWlVWHZSLVZCcVhKVk9CTDZZc0J4NVlwenF1Wnc?oc=5",
-          "source": "StockInvest.us",
-          "published": "Fri, 04 Dec 2026 22:46:34 GMT"
         }
       ],
       "earnings": {
         "date": "2027-01-27",
-        "days_away": 50
+        "days_away": 49
       },
       "consensus": {
         "target_mean": 417.96274,
@@ -16899,7 +16878,7 @@
       ],
       "suggested_action_detail": "Exit fully on bounce toward SMA200",
       "source": "rules",
-      "rec_id": "b49d7ca2",
+      "rec_id": "3ffaa2d9",
       "ticker": "RUN",
       "quote": {
         "ticker": "RUN",
@@ -16907,7 +16886,7 @@
         "prev_close": 7.070000171661377,
         "day_change_pct": -2.828858292025995,
         "market_cap": 1662269696,
-        "pe_ratio": 3.4696968,
+        "pe_ratio": 3.578125,
         "high_52w": 21.40999984741211,
         "low_52w": 6.599999904632568,
         "sector": "Technology",
@@ -17950,7 +17929,7 @@
         "bb_pct": 0.3086815873302304,
         "atr14": 0.4913572243281773,
         "atr_pct": 7.152215902667232,
-        "vol_ratio_20d": 0.7578292807843282,
+        "vol_ratio_20d": 0.7994207390169757,
         "breakout_20d": false
       },
       "news": [
@@ -18015,21 +17994,21 @@
           "published": "2026-11-14T15:24:01Z"
         },
         {
-          "headline": "SailPoint (SAIL) Stock Could Be Pricey Following Its 24% Run - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYTBYQlpMLUxwZ0xRM3N3VmQ5dDZoZlZjVFZfeGZMMmQ2RmprSGZ3Q0RBc3dvMVJ1M3A3MF9CeHJPSHVNRkNxRFdiWks1dzRDUnBZMXRLc3dfdFk5MWh1SnNZRHcwZEhMNkxCdzNta2lqRzZtT0RTd19pc2FzOVVyc1gzclludzVWV3p5dlJudlBFRGc5MFIweC12VzNRN28?oc=5",
+          "headline": "Myers Industries (MYE) Stock Looks About Right As Its 65% Run Continues - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRzJZUHRWbkgyTXNwbFNtTXpvUThEaUp6bVZyMWpuVHZZc2ZfQmRBTGQxSndfRVZKSFhkUXo0WUFYenNvdnEtaXNTWV9CU2hOblJaUkNHR2JVWk5NNXVKV0Jfbk5ObHE1UHdkSTIxSW9SWFhFSjJPaXVKZlp3ZEQ5OGxwMEp3MGdlRVd5N2ZoSmdWTXBycGUxTTVEZUpSQQ?oc=5",
           "source": "Yahoo Finance",
-          "published": "Tue, 08 Dec 2026 17:18:54 GMT"
+          "published": "Wed, 09 Dec 2026 04:27:00 GMT"
         },
         {
-          "headline": "Does Roblox Stock\u2019s Run Make Any Sense? - Trefis",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY1g2RXJIMHFEWktvejg1RkRqUGc2TzZiVmFMc2xVSWo1SGtWR0tmXy0xNlBaTGM2S3hHT2p4MUtfdUIzVWZ0RWtGOVNCeDdvZ0dZbWt3c2J0MTFhdnlpaEhzNi1tcWNuTkhSb2FYYVdmRXU4N2J6YW45aGdKRWNWbW9yUW1hVHdLenMyb1RCaFlaTERJNXJXSGxWdmFmU01Q?oc=5",
-          "source": "Trefis",
-          "published": "Tue, 08 Dec 2026 14:41:49 GMT"
+          "headline": "Congressional Republicans race to pass stock trading ban before Democrats take power - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUOTlCbzBmb194M3hCV21zbmdDTUVmT0o4c20tUzg2X3RoeDhCV3VMMmJBUGhlM3B4UVkxeVRiZF94SlBPQ0dfcHU1bk1fR25reDVmcWhjVWtMUmQwRXRteFQ5bWhJMmZHdlhLcEVYOUZ2aHVXX2RR0gF8QVVfeXFMUDZHeHZWNS1UMTRDU1p0THlOV0xVMjZlOEY1OTU5d2pvcHJBdlUyRTVSOFgxLUxxRnJpSjNLZl92b0xqa3RJUFl3NzA2MUtpRU9rNHd4Y0dkQWtudXVuT3pPSXBSTGVuQVhabjBrcFdVY0JsQ3hiVjdSR0ctYQ?oc=5",
+          "source": "CNBC",
+          "published": "Tue, 08 Dec 2026 19:01:06 GMT"
         }
       ],
       "earnings": {
         "date": "2027-02-25",
-        "days_away": 79
+        "days_away": 78
       },
       "consensus": {
         "target_mean": 13.58824,
@@ -18305,15 +18284,15 @@
       {
         "ticker": "FTNT",
         "theme": "Cybersecurity",
-        "price": 184.55499267578125,
-        "day_change_pct": 9.599734749524877,
+        "price": 184.55999755859375,
+        "day_change_pct": 9.602706946704426,
         "score": 7.02,
         "source_count": 2,
         "sources": [
           {
             "source": "momentum",
             "label": "Momentum",
-            "detail": "20-day breakout on 1.7x volume",
+            "detail": "20-day breakout on 1.8x volume",
             "points": 3.0
           },
           {
@@ -18325,12 +18304,12 @@
         ],
         "why": "Momentum & News / social -- 2 signals aligned",
         "swing_plan": {
-          "entry_low": 181.53,
-          "entry_high": 189.59,
-          "entry_zone": "$181.53 - $189.59",
-          "stop": 166.42,
+          "entry_low": 181.54,
+          "entry_high": 189.6,
+          "entry_zone": "$181.54 - $189.60",
+          "stop": 166.43,
           "stop_pct": -10.3,
-          "target": 223.84,
+          "target": 223.85,
           "target_pct": 20.6,
           "reward_risk": 2.0,
           "hold_window": "2-3 weeks"
@@ -18400,9 +18379,9 @@
           "entry_low": 1111.5,
           "entry_high": 1153.0,
           "entry_zone": "$1111.50 - $1153.00",
-          "stop": 1033.69,
+          "stop": 1033.68,
           "stop_pct": -8.7,
-          "target": 1329.37,
+          "target": 1329.39,
           "target_pct": 17.4,
           "reward_risk": 2.0,
           "hold_window": "2-3 weeks"
@@ -18505,13 +18484,13 @@
         ],
         "why": "Momentum & Theme fit -- 2 signals aligned",
         "swing_plan": {
-          "entry_low": 251.74,
-          "entry_high": 264.92,
-          "entry_zone": "$251.74 - $264.92",
-          "stop": 227.03,
-          "stop_pct": -12.1,
-          "target": 320.93,
-          "target_pct": 24.2,
+          "entry_low": 251.71,
+          "entry_high": 264.97,
+          "entry_zone": "$251.71 - $264.97",
+          "stop": 226.85,
+          "stop_pct": -12.2,
+          "target": 321.32,
+          "target_pct": 24.4,
           "reward_risk": 2.0,
           "hold_window": "2-3 weeks"
         },
@@ -18580,10 +18559,10 @@
           "entry_low": 115.57,
           "entry_high": 124.01,
           "entry_zone": "$115.57 - $124.01",
-          "stop": 99.76,
+          "stop": 99.75,
           "stop_pct": -16.7,
-          "target": 159.85,
-          "target_pct": 33.4,
+          "target": 159.87,
+          "target_pct": 33.5,
           "reward_risk": 2.0,
           "hold_window": "2-3 weeks"
         },
@@ -18616,9 +18595,9 @@
           "entry_low": 55.66,
           "entry_high": 57.47,
           "entry_zone": "$55.66 - $57.47",
-          "stop": 52.95,
+          "stop": 52.94,
           "stop_pct": -6.4,
-          "target": 63.79,
+          "target": 63.81,
           "target_pct": 12.8,
           "reward_risk": 2.0,
           "hold_window": "2-3 weeks"
@@ -18847,7 +18826,7 @@
           {
             "source": "momentum",
             "label": "Momentum",
-            "detail": "20-day breakout on 1.6x volume",
+            "detail": "20-day breakout on 2.0x volume",
             "points": 3.0
           }
         ],
@@ -18914,12 +18893,12 @@
         "why": "Momentum signal",
         "swing_plan": {
           "entry_low": 184.05,
-          "entry_high": 188.61,
-          "entry_zone": "$184.05 - $188.61",
-          "stop": 175.49,
+          "entry_high": 188.62,
+          "entry_zone": "$184.05 - $188.62",
+          "stop": 175.48,
           "stop_pct": -5.8,
-          "target": 208.01,
-          "target_pct": 11.6,
+          "target": 208.05,
+          "target_pct": 11.7,
           "reward_risk": 2.0,
           "hold_window": "2-3 weeks"
         },
@@ -19140,7 +19119,7 @@
         "ticker": "ROKU",
         "theme": "Consumer growth",
         "price": 160.52000427246094,
-        "day_change_pct": null,
+        "day_change_pct": 0.0,
         "score": 2.0,
         "source_count": 1,
         "sources": [
@@ -19340,15 +19319,15 @@
       {
         "ticker": "FTNT",
         "theme": "Cybersecurity",
-        "price": 184.55499267578125,
-        "day_change_pct": 9.599734749524877,
+        "price": 184.55999755859375,
+        "day_change_pct": 9.602706946704426,
         "score": 7.02,
         "source_count": 2,
         "sources": [
           {
             "source": "momentum",
             "label": "Momentum",
-            "detail": "20-day breakout on 1.7x volume",
+            "detail": "20-day breakout on 1.8x volume",
             "points": 3.0
           },
           {
@@ -19360,12 +19339,12 @@
         ],
         "why": "Momentum & News / social -- 2 signals aligned",
         "swing_plan": {
-          "entry_low": 181.53,
-          "entry_high": 189.59,
-          "entry_zone": "$181.53 - $189.59",
-          "stop": 166.42,
+          "entry_low": 181.54,
+          "entry_high": 189.6,
+          "entry_zone": "$181.54 - $189.60",
+          "stop": 166.43,
           "stop_pct": -10.3,
-          "target": 223.84,
+          "target": 223.85,
           "target_pct": 20.6,
           "reward_risk": 2.0,
           "hold_window": "2-3 weeks"
@@ -19435,9 +19414,9 @@
           "entry_low": 1111.5,
           "entry_high": 1153.0,
           "entry_zone": "$1111.50 - $1153.00",
-          "stop": 1033.69,
+          "stop": 1033.68,
           "stop_pct": -8.7,
-          "target": 1329.37,
+          "target": 1329.39,
           "target_pct": 17.4,
           "reward_risk": 2.0,
           "hold_window": "2-3 weeks"
@@ -19540,13 +19519,13 @@
         ],
         "why": "Momentum & Theme fit -- 2 signals aligned",
         "swing_plan": {
-          "entry_low": 251.74,
-          "entry_high": 264.92,
-          "entry_zone": "$251.74 - $264.92",
-          "stop": 227.03,
-          "stop_pct": -12.1,
-          "target": 320.93,
-          "target_pct": 24.2,
+          "entry_low": 251.71,
+          "entry_high": 264.97,
+          "entry_zone": "$251.71 - $264.97",
+          "stop": 226.85,
+          "stop_pct": -12.2,
+          "target": 321.32,
+          "target_pct": 24.4,
           "reward_risk": 2.0,
           "hold_window": "2-3 weeks"
         },
@@ -19615,10 +19594,10 @@
           "entry_low": 115.57,
           "entry_high": 124.01,
           "entry_zone": "$115.57 - $124.01",
-          "stop": 99.76,
+          "stop": 99.75,
           "stop_pct": -16.7,
-          "target": 159.85,
-          "target_pct": 33.4,
+          "target": 159.87,
+          "target_pct": 33.5,
           "reward_risk": 2.0,
           "hold_window": "2-3 weeks"
         },
@@ -19651,9 +19630,9 @@
           "entry_low": 55.66,
           "entry_high": 57.47,
           "entry_zone": "$55.66 - $57.47",
-          "stop": 52.95,
+          "stop": 52.94,
           "stop_pct": -6.4,
-          "target": 63.79,
+          "target": 63.81,
           "target_pct": 12.8,
           "reward_risk": 2.0,
           "hold_window": "2-3 weeks"
@@ -19850,7 +19829,7 @@
   },
   "idea_queue": {
     "prune_stats": {
-      "dropped_open": 0,
+      "dropped_open": 2,
       "expired_pass": 0
     }
   }
