@@ -1194,12 +1194,12 @@
     outage: 0
     unknown: 4
 - date: '2026-12-10'
-  candidates_evaluated: 9
+  candidates_evaluated: 10
   cleared_primary: 0
   cleared_insider_promotion: 0
   blocked_by:
     technical: 4
-    sector_momentum: 5
+    sector_momentum: 6
     news: 0
     trump: 0
     earnings_window: 0
@@ -1209,23 +1209,7 @@
     soft_veto: 0
     trump_block: 0
   near_miss:
-  - ticker: FTNT
-    passed:
-    - technical
-    - news
-    failed: sector_momentum
-    insider_score: 0
-    insider_status: zero
-    news_status: ok
-  - ticker: LDOS
-    passed:
-    - technical
-    - news
-    failed: sector_momentum
-    insider_score: 0
-    insider_status: zero
-    news_status: ok
-  - ticker: S
+  - ticker: MARA
     passed:
     - technical
     - news
@@ -1242,11 +1226,11 @@
     firings: []
   insider:
     scored: 0
-    zero: 3
+    zero: 1
     unavailable: 0
-    not_evaluated: 6
+    not_evaluated: 9
   news:
-    ok: 5
+    ok: 6
     empty: 0
     outage: 0
     unknown: 4

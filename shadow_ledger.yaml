@@ -16889,14 +16889,14 @@
       excess_return: -0.2923944524715109
       hit: false
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-09'
+      exit_price: 14.289999961853027
+      benchmark_exit_price: 724.75
+      forward_return: -0.26092574923735645
+      benchmark_forward_return: -0.02984423082972176
+      excess_return: -0.2310815184076347
+      hit: false
   last_updated: '2026-12-10'
 - ticker: LLY
   miss_date: '2026-11-10'
@@ -16931,14 +16931,14 @@
       excess_return: 0.02690910133909206
       hit: true
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-09'
+      exit_price: 1407.68994140625
+      benchmark_exit_price: 724.75
+      forward_return: -0.010856326913135232
+      benchmark_forward_return: -0.02984423082972176
+      excess_return: 0.01898790391658653
+      hit: true
   last_updated: '2026-12-10'
 - ticker: NNE
   miss_date: '2026-11-10'
@@ -16973,14 +16973,14 @@
       excess_return: -0.19368915609652834
       hit: false
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-09'
+      exit_price: 7.679999828338623
+      benchmark_exit_price: 724.75
+      forward_return: -0.33236549339235244
+      benchmark_forward_return: -0.02984423082972176
+      excess_return: -0.3025212625626307
+      hit: false
   last_updated: '2026-12-10'
 - ticker: TEM
   miss_date: '2026-11-10'
@@ -17015,14 +17015,14 @@
       excess_return: -0.2694289992712171
       hit: false
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-09'
+      exit_price: 62.25
+      benchmark_exit_price: 724.75
+      forward_return: -0.2135186506642489
+      benchmark_forward_return: -0.02984423082972176
+      excess_return: -0.18367441983452715
+      hit: false
   last_updated: '2026-12-10'
 - ticker: ACHR
   miss_date: '2026-11-11'
@@ -18379,8 +18379,8 @@
   - news
   insider_score: 0
   source: null
-  entry_price: null
-  benchmark_entry_price: null
+  entry_price: 175.80999755859375
+  benchmark_entry_price: 724.75
   horizons:
     '5':
       status: pending
@@ -18453,6 +18453,48 @@
       hit: null
   last_updated: '2026-12-10'
 - ticker: LDOS
+  miss_date: '2026-12-10'
+  direction: long
+  kind: near_miss
+  valence: null
+  failed_signal: sector_momentum
+  passed_signals:
+  - technical
+  - news
+  insider_score: 0
+  source: null
+  entry_price: null
+  benchmark_entry_price: null
+  horizons:
+    '5':
+      status: pending
+      exit_date: null
+      exit_price: null
+      benchmark_exit_price: null
+      forward_return: null
+      benchmark_forward_return: null
+      excess_return: null
+      hit: null
+    '10':
+      status: pending
+      exit_date: null
+      exit_price: null
+      benchmark_exit_price: null
+      forward_return: null
+      benchmark_forward_return: null
+      excess_return: null
+      hit: null
+    '20':
+      status: pending
+      exit_date: null
+      exit_price: null
+      benchmark_exit_price: null
+      forward_return: null
+      benchmark_forward_return: null
+      excess_return: null
+      hit: null
+  last_updated: '2026-12-10'
+- ticker: MARA
   miss_date: '2026-12-10'
   direction: long
   kind: near_miss
