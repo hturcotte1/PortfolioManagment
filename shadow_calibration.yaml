@@ -1,11 +1,11 @@
-generated_at: '2026-12-09'
+generated_at: '2026-12-10'
 horizons:
 - 5
 - 10
 - 20
 benchmark: SPY
 direction: long
-total_records: 439
+total_records: 442
 by_failed_signal:
   news:
     count: 138
@@ -29,23 +29,23 @@ by_failed_signal:
         avg_excess_return: -0.05676628295800945
         avg_forward_return: -0.05962614799238286
   sector_momentum:
-    count: 283
+    count: 286
     horizons:
       '5':
         n_realized: 267
-        n_pending: 16
+        n_pending: 19
         hit_rate: 0.49812734082397003
         avg_excess_return: -0.013231007513223158
         avg_forward_return: -0.011404271836396414
       '10':
         n_realized: 262
-        n_pending: 21
+        n_pending: 24
         hit_rate: 0.42748091603053434
         avg_excess_return: -0.023156308879216297
         avg_forward_return: -0.022218751483405828
       '20':
         n_realized: 252
-        n_pending: 31
+        n_pending: 34
         hit_rate: 0.4087301587301587
         avg_excess_return: -0.035684969570284074
         avg_forward_return: -0.03868901186662774
@@ -92,23 +92,23 @@ by_failed_signal:
         avg_excess_return: -0.13324094682175797
         avg_forward_return: -0.1299453647237883
 overall:
-  count: 439
+  count: 442
   horizons:
     '5':
       n_realized: 423
-      n_pending: 16
+      n_pending: 19
       hit_rate: 0.4515366430260047
       avg_excess_return: -0.01831843430144761
       avg_forward_return: -0.017986808049244872
     '10':
       n_realized: 418
-      n_pending: 21
+      n_pending: 24
       hit_rate: 0.42822966507177035
       avg_excess_return: -0.03015967047598552
       avg_forward_return: -0.030299795501915746
     '20':
       n_realized: 402
-      n_pending: 37
+      n_pending: 40
       hit_rate: 0.39303482587064675
       avg_excess_return: -0.04621034502112042
       avg_forward_return: -0.048668064799694405
