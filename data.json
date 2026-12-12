@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 04:25 UTC",
+  "generated_at": "2026-12-12 12:10 UTC",
   "diagnostics": {
     "stooq": "no data",
     "yahoo_chart": "ok (251 rows, last close $687.34)",
@@ -53,19 +53,19 @@
       },
       "NDX": {
         "ticker": "^NDX",
-        "price": 26312.845703125,
-        "day_change_pct": 1.280696830907588,
+        "price": 26312.849609375,
+        "day_change_pct": 1.280711866442948,
         "high_52w": 31224.470703125,
         "low_52w": 22953.380859375,
-        "pct_off_52w_high": -15.730050468104286
+        "pct_off_52w_high": -15.73003795788422
       },
       "RUT": {
         "ticker": "^RUT",
-        "price": 2646.1591796875,
-        "day_change_pct": -0.25898122273406615,
+        "price": 2646.159912109375,
+        "day_change_pct": -0.25895361573878484,
         "high_52w": 3068.419921875,
         "low_52w": 2414.010009765625,
-        "pct_off_52w_high": -13.761504387882862
+        "pct_off_52w_high": -13.76148051820747
       },
       "VIX": {
         "ticker": "^VIX",
@@ -77,19 +77,19 @@
       },
       "DXY": {
         "ticker": "DX-Y.NYB",
-        "price": 105.49299621582031,
-        "day_change_pct": -0.16750445366906233,
+        "price": 105.51000213623047,
+        "day_change_pct": -0.15141103008163387,
         "high_52w": 105.66999816894531,
         "low_52w": 96.22000122070312,
-        "pct_off_52w_high": -0.16750445366906233
+        "pct_off_52w_high": -0.15141103008163387
       },
       "TNX": {
         "ticker": "^TNX",
-        "price": 4.883000373840332,
-        "day_change_pct": -0.9332426030259473,
+        "price": 4.882999897003174,
+        "day_change_pct": -0.9332522771417476,
         "high_52w": 5.310999870300293,
         "low_52w": 3.9619998931884766,
-        "pct_off_52w_high": -8.058736714594593
+        "pct_off_52w_high": -8.058745692888133
       }
     },
     "sectors": {
@@ -313,6 +313,13 @@
     },
     {
       "source": "CNBC",
+      "title": "From sports combos to election contracts, here\u2019s where Kalshi\u2019s big block trades happen",
+      "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "published": "Sat, 12 Dec 2026 11:05:01 GMT",
+      "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks."
+    },
+    {
+      "source": "CNBC",
       "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
       "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
       "published": "Fri, 11 Dec 2026 21:41:41 GMT",
@@ -320,24 +327,17 @@
     },
     {
       "source": "CNBC",
-      "title": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
-      "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-      "published": "Fri, 11 Dec 2026 21:42:31 GMT",
-      "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know."
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "published": "Sat, 12 Dec 2026 06:00:01 GMT",
+      "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow."
     },
     {
       "source": "CNBC",
-      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-      "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-      "published": "Fri, 11 Dec 2026 21:43:24 GMT",
-      "summary": "The agency first cleared Foundayo for weight management in April."
-    },
-    {
-      "source": "CNBC",
-      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-      "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-      "published": "Sat, 12 Dec 2026 00:45:12 GMT",
-      "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices."
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "published": "Fri, 11 Dec 2026 12:59:15 GMT",
+      "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people."
     },
     {
       "source": "CNBC markets",
@@ -5157,6 +5157,42 @@
       },
       "news": [
         {
+          "headline": "IBM's quantum pitch now comes with a number",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ibms-quantum-pitch-now-comes-120300431.html",
+          "source": "TheStreet",
+          "published": "2026-12-12T12:03:00Z"
+        },
+        {
+          "headline": "MarketBeat Week in Review - 12/7 - 12/11",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-12-7-120000018.html",
+          "source": "MarketBeat",
+          "published": "2026-12-12T12:00:00Z"
+        },
+        {
+          "headline": "Opinion: OpenAI, Anthropic and Google Have \u201ca Data Network Effect,\u201d per Nilay Patel. Alphabet\u2019s Lead Gets Harder to Catch",
+          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-openai-anthropic-google-data-112241723.html",
+          "source": "TIKR",
+          "published": "2026-12-12T11:22:41Z"
+        },
+        {
+          "headline": "Opinion: \u201cThe Best Days of the AI Trade Are Now in the Rearview Mirror.\u201d Nvidia Holders, Brace Yourselves",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-best-days-ai-trade-083609367.html",
+          "source": "TIKR",
+          "published": "2026-12-12T08:36:09Z"
+        },
+        {
+          "headline": "Amazon-backed X-energy is eager to build its first next-gen nuclear plant\u2014and it would go next to a Texas petrochemical complex",
+          "url": "https://finance.yahoo.com/energy/articles/amazon-backed-x-energy-eager-080700712.html",
+          "source": "Fortune",
+          "published": "2026-12-12T08:07:00Z"
+        },
+        {
+          "headline": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-stock-picks-2027-055757165.html",
+          "source": "Stocktwits",
+          "published": "2026-12-12T05:57:57Z"
+        },
+        {
           "headline": "MacKenzie Scott Vowed to Give \u2018Until the Safe Is Empty\u2019 as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here\u2019s What Her Pace Would Have Done to a 67-Year-Old\u2019s $1 Million",
           "url": "https://finance.yahoo.com/markets/stocks/articles/mackenzie-scott-vowed-until-safe-024700497.html",
           "source": "24/7 Wall St.",
@@ -5181,52 +5217,16 @@
           "published": "2026-12-12T00:29:43Z"
         },
         {
-          "headline": "Should Same Day Grocery Expansion Require Action From Amazon (AMZN) Investors?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/same-day-grocery-expansion-require-231031023.html",
-          "source": "Simply Wall St.",
-          "published": "2026-12-11T23:10:31Z"
-        },
-        {
-          "headline": "Stock Market Today, Dec. 11: Netflix Rises After Winning World Cup Streaming Rights",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222622229.html",
-          "source": "Motley Fool",
-          "published": "2026-12-11T22:26:22Z"
-        },
-        {
-          "headline": "Anthropic is winning as cracks emerge in the AI boom",
-          "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html",
-          "source": "Yahoo Finance Video",
-          "published": "2026-12-11T22:13:10Z"
-        },
-        {
-          "headline": "Amazon (AMZN) Exceeds Market Returns: Some Facts to Consider",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-exceeds-market-returns-214502557.html",
-          "source": "Zacks",
-          "published": "2026-12-11T21:45:02Z"
-        },
-        {
-          "headline": "The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",
-          "url": "https://www.barrons.com/articles/berkshire-hathaway-ai-alphabet-stock-greg-abel-c0381b36?siteid=yhoof2&yptr=yahoo",
-          "source": "Barrons.com",
-          "published": "2026-12-11T21:38:00Z"
-        },
-        {
-          "headline": "Shopify Soars 10% on JPMorgan\u2019s Top 2027 Pick as Meta\u2019s Muse Tops EU App Charts",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-soars-10-jpmorgan-top-213539388.html",
-          "source": "TIKR",
-          "published": "2026-12-11T21:35:39Z"
-        },
-        {
           "headline": "Is Amazon Stock Down On AI Or New York? - Trefis",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOem45RV96UzVJa0Z3QVhxaTNqajVoTDdlTkN6NV93bmtJbTZ4TjRsd2tnbXdQTEg2Mm92eDNJV0J3VWVEcjNZbDZ4ZGRhWWN0WXVGbzhtYjFsZ0R3Y1E0TFNxYjFJVTJwdW4ySWRnOVZINXJ1WWdQRUdvZUJrTFpZa2JKZmZiVjBjdzlFaGFfdFFNRWplSnlYYWdMdTNtOVhB?oc=5",
           "source": "Trefis",
           "published": "Fri, 11 Dec 2026 13:10:24 GMT"
         },
         {
-          "headline": "Should Same Day Grocery Expansion Require Action From Amazon (AMZN) Investors? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFNWd3hhS2x0SDV2RkhoVnphNEVQUEUxQU1kTVI2SmFFU3BRZ0I3azBhc0xXTVc5UHFBS2QwTHA1YThoUjhybURpaE1IcW05UmE0MWd2eFBfWjRXb1RaTEhLYnJoZURXN3VEOVE1OG1YdV9ocHJsS0NtZG5lNnJKWjhPbk5ZY2Q5LV9rYzV0bTJtcU4zaE5pNkRNX2tTZ0Vz?oc=5",
+          "headline": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZjlycV9DZzEtM2tNUUdLRnZWRTNpc3g2QXIxdE1GOXpQeFY2Y0lOamZnUDA3MzVSRTl2SnlYMVNVRTZ6YkZnUjN2dDRMYndaMWlnSDhObkNxZGJURUdIMEhUNU4zd09qWXR2V0NUX1RBNWpGM19ieVNZV0xSR2VaeUNfaVhJaXZSLU9HZC1lTEh2U3M?oc=5",
           "source": "Yahoo Finance",
-          "published": "Fri, 11 Dec 2026 23:10:31 GMT"
+          "published": "Sat, 12 Dec 2026 05:57:00 GMT"
         }
       ],
       "earnings": {
@@ -6632,8 +6632,14 @@
         }
       ],
       "insider_form4": {
-        "count": 18,
+        "count": 19,
         "filings": [
+          {
+            "form": "4",
+            "filed": "2026-12-11",
+            "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001849056&type=4&dateb=&owner=include&count=10",
+            "accession": "0002146790-26-000039"
+          },
           {
             "form": "4",
             "filed": "2026-12-09",
@@ -6830,7 +6836,7 @@
         "prev_close": 59.9900016784668,
         "day_change_pct": 3.167190628473741,
         "market_cap": 254140514304,
-        "pe_ratio": 17.336134,
+        "pe_ratio": 17.887283,
         "high_52w": 107.79000091552734,
         "low_52w": 56.72999954223633,
         "sector": "Communication Services",
@@ -7878,6 +7884,12 @@
       },
       "news": [
         {
+          "headline": "Why Netflix Could Be a Big Winner in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-netflix-could-big-winner-111101879.html",
+          "source": "Motley Fool",
+          "published": "2026-12-12T11:11:01Z"
+        },
+        {
           "headline": "Netflix Reportedly Wins U.S. Rights To Men's 2030, 2034 World Cup",
           "url": "https://finance.yahoo.com/media-advertising/articles/netflix-wins-u-rights-mens-010558420.html",
           "source": "MediaPost",
@@ -7932,22 +7944,16 @@
           "published": "2026-12-11T18:36:36Z"
         },
         {
-          "headline": "Veteran Analyst Flags Growing Problem for Netflix Stock",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/veteran-analyst-flags-growing-problem-173526888.html",
-          "source": "GuruFocus.com",
-          "published": "2026-12-11T17:35:26Z"
+          "headline": "Netflix Stock Downgraded As Viewer Engagement Wanes - Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWmpHM01SZEs0bzZpQ3BWUGVCR3p4bkxiQmxjRFpPbV9NSVZJdzlQdmo3SkZBTmo3dnotazJWMDZzUG5UXzBRR3dPZzFKUF9DVVIwWVRJMDJhbG5LOTg0cWV1UnlLQXlsNnE1eS1rY3RRNklpbUhjSllFd0JaYmdZRmx1OWtvbjdwX01EaGRqdlNQbGRYYXc?oc=5",
+          "source": "Investor's Business Daily",
+          "published": "Fri, 11 Dec 2026 21:21:00 GMT"
         },
         {
-          "headline": "Netflix Stock Is Down 36%. Here Are 5 Reasons 2027 Could Be Better. - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUFloOFAtV0hER1dSS0hlWVI5SDRmREN4RUh5Y2pBVGhRemVvNTVEd3M3Qmx5SndhaFJyU0NNX2lBbmVScHZYQmhzVmljVHJ1WUh4MFkzbXFpYWp1eDZQWFd0d3lQUWRYTGdXQV8zVmFHS0JKV0RIUElPUG9lN01UUGNFZzMtaUNJRXlndW9IU2IxZw?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Fri, 11 Dec 2026 17:08:02 GMT"
-        },
-        {
-          "headline": "Netflix Stock Falls After Downgrade Ahead of Tyson Fury vs. Anthony Joshua Fight - Barron's",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOME5mS0dCOEotMWg0SDRhZGJoTTNvMGdEcVY2dEtGLW1TRGZCQjJNTUZLVFhwMFRPeFFHbDdYSGhTT0tJMkVFa0tSbFdJMUFMNG9Ycm93NHN6S2hhYnR5cGRaYXN1eDJJYV9IMTdKM204c3lQQWdzRkFvN3ItZV9xaUptdnhjZW9BREU0SXZnTzFTNjY1akZHWlVaaUI4UQ?oc=5",
-          "source": "Barron's",
-          "published": "Fri, 11 Dec 2026 18:19:00 GMT"
+          "headline": "Netflix Stock (NFLX) Rises Despite Piper Sandler\u2019s Downgrade to \u201cHold.\u201d Here\u2019s Why - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnRpeFJ0ako2Y2JXMXN2N2Frdk1RaXpJOWxVcm94Sk90b2tHRWt5S2dab3c0MzhZSE5lX3Q2WTBpbVFJeV9aYk9ZTmxhMDkyYW43R2phRjNGYkZyNWRyUDlmbGlGQkRXN205b1EzU25oYmJma2Z1b1loTEN6cjNSTlZVSklsV2lBblpTUE5UV0dZd21hN0tZZFo2SlJZamozQkctdzR5eXI?oc=5",
+          "source": "TipRanks",
+          "published": "Fri, 11 Dec 2026 20:13:05 GMT"
         }
       ],
       "earnings": {
@@ -7955,7 +7961,7 @@
         "days_away": 38
       },
       "consensus": {
-        "target_mean": 83.99091,
+        "target_mean": 83.80909,
         "target_high": 126.0,
         "target_low": 57.0,
         "recommendation": "buy",
@@ -9262,10 +9268,10 @@
           "published": "Fri, 11 Dec 2026 19:50:01 GMT"
         },
         {
-          "headline": "CoreWeave, Nebius and Iren Shares Fall as Nvidia Flags Neocloud Risks - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSzFlc1RzRlZNYTc4N1czcGZZUVF0M0o4YmYzNE5VWkhjMldqX3UyVElmdTFLYWcwb3A2aktCaXJjWDJNNVFYcDRRNGZ6NzhNdWpNVGNfeTBhYnNUc2hyU29nTkhWc05HRHduQ0pDdlpOVEx4OGRSV0lZSTM5bHVHZ1RTTFZIeE00RE9SRF94NTJjZmRpZm43ZG9UWk5LUQ?oc=5",
+          "headline": "IREN Sinks 8% as Broadcom Snubs Neoclouds: \u201cWe Are Not Interested\u201d - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdC1QSFgtQjRZNWo3M1dBbHRjdE1CSjNpM09NVGxOb2FLYk1IdjcwcmZ3Nk4ydGxHYW5zQ05sNk5BV3VCcC1PNWhrVkx4emFaR1p5Si00N190RTJQVUs3WUdwZ2pBQVY3ZUdjbDBheXdDeGdVYjVFOFVqYlZRZXB6ZTkxZ0Y4bjRnX3pfdlpaSEtMWmg4dmhj?oc=5",
           "source": "Yahoo Finance",
-          "published": "Thu, 10 Dec 2026 20:35:27 GMT"
+          "published": "Fri, 11 Dec 2026 16:24:14 GMT"
         }
       ],
       "earnings": {
@@ -10455,16 +10461,22 @@
       },
       "news": [
         {
+          "headline": "FBL Jun 2027 23.000 put (FBL270617P00023000) stock price, news, quote and history - Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XS0dWXzJJWEw1RnJWMkZ3c3RiakhMcktVV1FOcjAyd1czRjV2OFoyQlA5WE4zcFpEVFpyRXZNZ1VHajJ0Z1JtQVpTWTdObjRuaVEzekVYbUhCemw4WXlhTlQxYjE?oc=5",
+          "source": "Yahoo Finance Singapore",
+          "published": "Fri, 11 Dec 2026 20:47:14 GMT"
+        },
+        {
+          "headline": "FBL270617C00040000 Interactive Stock Chart | FBL Jun 2027 40.000 call Stock - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GcmVXUUNBVmtpcTJDSGNPTE9aNU9mZ1lPU3kxcWZQeXFUV0RJVzZjYWVDdnFYeXFBSVFUclhHaDJwWl9WdW1ZcnFYR0ViT2xyWXFqbktxdEJudm5USmhr?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Fri, 11 Dec 2026 15:20:39 GMT"
+        },
+        {
           "headline": "FBL Jun 2027 28.000 put (FBL270617P00028000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPYUxIcFhBYzJqOXFBaUZsSXdVcndjcThEaEtsWGpJWXpHbmh3a3pQZ0hNNDVVYThlRkR5Q0dmbk1XRG5PcEtLOWw0TUJFczdYSllueVctU0g2REZGTTdhTHdQQlo?oc=5",
           "source": "Yahoo! Finance Canada",
           "published": "Thu, 10 Dec 2026 12:55:15 GMT"
-        },
-        {
-          "headline": "FBL Jun 2027 34.000 call (FBL270617C00034000) stock historical prices and data - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pXzZ1R3RUdVBXVTBycy1YZEhlMEp1X2FFVzNrQzRHdmdYdTh0TkM4VmxnNzVGX25VX3NUVkNUTVpjNWpwR0pFdTk2Wm84c2U0VkxpdENadFdIUFMtc1VqamxFM3VObWNPUkotV2Rocw?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Fri, 11 Dec 2026 09:40:36 GMT"
         },
         {
           "headline": "FBL Jan 2027 27.000 call (FBL270115C00027000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
@@ -10473,40 +10485,22 @@
           "published": "Thu, 10 Dec 2026 18:19:22 GMT"
         },
         {
-          "headline": "FBL Jun 2027 16.000 put (FBL270617P00016000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uNC03UWQzbGlZTi1lYlhEUEdpOHdMNEtFR3RMM2ZBcXFOa2czZWJOcW0yYmo4R0hCTkM4c29MSjhEMFhETi1HelBYUHVGcFhHdjBPV0tyNF9jWmgtdmZEUWMwWlI?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "published": "Tue, 08 Dec 2026 23:26:39 GMT"
-        },
-        {
           "headline": "FBL Dec 2026 30.000 call (FBL261218C00030000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40YWhyT2NqZm1XUExWTS1sN3BHeHZ3UzBhWDU4RGdzZkRmYTZmd3VYV3lIb21EQWUyamx3M0NCLU9aSnJjTm9DcEt3SWJxR1BTQmdnV1ZOeFZfbDQ0UzM1WVM5Mk4?oc=5",
           "source": "Yahoo! Finance Canada",
           "published": "Wed, 09 Dec 2026 10:17:31 GMT"
         },
         {
-          "headline": "FBL Jan 2027 19.000 put (FBL270115P00019000) stock historical prices and data - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NcWY3R0hxNGlDcHNnYTBqWDJJV3g0bWdGcGRIZkhxWkhtSW54Z3NSWWo0NkhqNmlFUUtacmtMSFF5SVFsVEJIRk5XNDFSZVl4Ykxoa3hSSm1oR1Azb3BvTmhRUm9WUXVsQ0s1Uy1nZw?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Fri, 11 Dec 2026 09:39:33 GMT"
-        },
-        {
-          "headline": "FBL Jun 2027 37.000 call (FBL270617C00037000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYbk16aURhenJxdDlISkhWc1lZaFozT3d2eHNlb0wwOFg1T0FoekNwbUtwV0lReGZIZlpkMWFKWHpxV3pZVFhnb0lHbmVTUDY0SmI0YmVLQnlJNU05V1FvbHNZY2c?oc=5",
+          "headline": "FBL Jun 2027 16.000 put (FBL270617P00016000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uNC03UWQzbGlZTi1lYlhEUEdpOHdMNEtFR3RMM2ZBcXFOa2czZWJOcW0yYmo4R0hCTkM4c29MSjhEMFhETi1HelBYUHVGcFhHdjBPV0tyNF9jWmgtdmZEUWMwWlI?oc=5",
           "source": "Yahoo! Finance Canada",
-          "published": "Tue, 08 Dec 2026 22:18:44 GMT"
+          "published": "Tue, 08 Dec 2026 23:26:39 GMT"
         },
         {
           "headline": "FBL Jan 2027 26.000 call (FBL270115C00026000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95ZE9aOUlOR2ZBdHg5bXFyUXJheEdPQ1VESnJvWE53bnZ0ZWxkaUtPZ194WUdDMkVMenhXc0dVaHBidXNYRDVtWXNwWk5HMGc0VmxVRFo1enR6RWV2OGRlVTUyZHhOOWlnM2Y1Xw?oc=5",
           "source": "Yahoo! Finance Canada",
           "published": "Fri, 11 Dec 2026 02:53:35 GMT"
-        },
-        {
-          "headline": "FBL Jan 2027 15.000 put (FBL270115P00015000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BbFkyYjRRUmtMNUgweUZXRFgwNDZrSlBEaTRHdk5FeXRiQXhYdE85VjBXX1JscU1STmFMMDg0OTVKa3cyNzc1cFpPX090c2pjb0E1UF83NmlsNF9QTjhJaWVpWVdjR2R1R2pmcQ?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "published": "Wed, 09 Dec 2026 14:32:13 GMT"
         },
         {
           "headline": "FBL Jun 2027 40.000 call (FBL270617C00040000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -10521,10 +10515,22 @@
           "published": "Wed, 09 Dec 2026 13:33:10 GMT"
         },
         {
+          "headline": "FBL Jan 2027 15.000 put (FBL270115P00015000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BbFkyYjRRUmtMNUgweUZXRFgwNDZrSlBEaTRHdk5FeXRiQXhYdE85VjBXX1JscU1STmFMMDg0OTVKa3cyNzc1cFpPX090c2pjb0E1UF83NmlsNF9QTjhJaWVpWVdjR2R1R2pmcQ?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Wed, 09 Dec 2026 14:32:13 GMT"
+        },
+        {
           "headline": "FBL Jun 2027 42.000 call (FBL270617C00042000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4UF9UWDBfV291dUh6SmJZTWJkdmF0NEFLellLcjdJeTlsRTk0c25MdVNmT0lnVHJmVE9JMlFxZEl5Z2dSd1AtOE5MWTZxOFVuUjRtZGlEYi1JdC1YMWxBSDZQMTA?oc=5",
           "source": "Yahoo! Finance Canada",
           "published": "Tue, 08 Dec 2026 18:58:26 GMT"
+        },
+        {
+          "headline": "FBL Jun 2027 26.000 put (FBL270617P00026000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PYWpfT3ZUZ2x6dmdZT2FmZWpOV2dmYTZySFJqUVJmSEVsVFNCWUJHcDl4UG5DRktrbkhxSXZQT2l1ZkN6Z2NqWGt4LTR2cWctR0ltX3RjSmI1OExBV0dVNlozS29wMVd2b0pnVA?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Wed, 09 Dec 2026 10:22:59 GMT"
         }
       ],
       "earnings": null,
@@ -11673,16 +11679,28 @@
       },
       "news": [
         {
-          "headline": "Google puts AI on your face with new smart glasses",
-          "url": "https://finance.yahoo.com/technology/article/google-puts-ai-on-your-face-with-new-smart-glasses-161345647.html",
-          "source": "Yahoo Finance",
-          "published": "2026-12-11T16:13:45Z"
+          "headline": "Opinion: OpenAI, Anthropic and Google Have \u201ca Data Network Effect,\u201d per Nilay Patel. Alphabet\u2019s Lead Gets Harder to Catch",
+          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-openai-anthropic-google-data-112241723.html",
+          "source": "TIKR",
+          "published": "2026-12-12T11:22:41Z"
         },
         {
-          "headline": "3 reasons Meta Muse is uniquely advantaged to win the AI agent race",
-          "url": "https://finance.yahoo.com/video/3-reasons-meta-muse-is-uniquely-advantaged-to-win-the-ai-agent-race-155948623.html",
-          "source": "Yahoo Finance Video",
-          "published": "2026-12-11T15:59:48Z"
+          "headline": "Google\u2019s AI Glasses Start at $395. Snap\u2019s $2,195 Specs Have a Big Problem",
+          "url": "https://finance.yahoo.com/technology/articles/google-ai-glasses-start-395-110542264.html",
+          "source": "TIKR",
+          "published": "2026-12-12T11:05:42Z"
+        },
+        {
+          "headline": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/2-no-brainer-ai-stocks-110502926.html",
+          "source": "Motley Fool",
+          "published": "2026-12-12T11:05:02Z"
+        },
+        {
+          "headline": "Opinion: \u201cThe Best Days of the AI Trade Are Now in the Rearview Mirror.\u201d Nvidia Holders, Brace Yourselves",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-best-days-ai-trade-083609367.html",
+          "source": "TIKR",
+          "published": "2026-12-12T08:36:09Z"
         },
         {
           "headline": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
@@ -11721,28 +11739,16 @@
           "published": "2026-12-11T21:38:00Z"
         },
         {
-          "headline": "Shopify Soars 10% on JPMorgan\u2019s Top 2027 Pick as Meta\u2019s Muse Tops EU App Charts",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-soars-10-jpmorgan-top-213539388.html",
-          "source": "TIKR",
-          "published": "2026-12-11T21:35:39Z"
-        },
-        {
-          "headline": "Meta Unveils AI That Decodes Brain Scans. Is This Neuroscience\u2019s ChatGPT Moment?",
-          "url": "https://www.barrons.com/articles/meta-ai-brain-scans-neuroscience-video-293fd2c6?siteid=yhoof2&yptr=yahoo",
-          "source": "Barrons.com",
-          "published": "2026-12-11T21:16:00Z"
-        },
-        {
           "headline": "Meta Stock Jumps As JPMorgan Names It Among Top Internet Picks For 2027, Muse Tops EU App Store Charts - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMGxWbDQtcFJtd1JVbE1JQTdsM0I1c29iOHFZeDJlTUxGaDR3RmxST3lyOFpEZzQ1WDF1Q3VES1l4TmRSdkdaRlNKSVJxbXEyaEVQZTNMczQzZTdHTUt4Qmc2X0NEN2JIbnNGWmM0NUJLdExLX011ZVNLajRnelBTUFpKV0pfS3owWHR1M1VRSF9ETjRya0w4YUJSNHc?oc=5",
           "source": "Yahoo Finance",
           "published": "Fri, 11 Dec 2026 17:30:50 GMT"
         },
         {
-          "headline": "2 Beaten-Down Magnificent Seven Stocks to Buy Ahead of 2027 and Hold for 10 Years - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQVctT3J2dFBIeWk4d2hiQzE0a19nWWFwWEJJWlcxYW5JUjVmaWxYLWF0VDNILVpGcW8tOU50R1NTd0FKQ0djSGhNRnM0OUxPb2l6WDFfNWs0ZWxLLWpxeUdlVmFoaUVjWkh3T0NDcUVIQXVoMlF3cThTYUJ1OEZ4RlNtNDc5RGJEMWE1NndacDNYQUhoQWw3QXdtZ0s5cDFmc2FGOEpwQ3lWQmFLNDFodFctd3o1bGRNTElfaWNkOFNIZw?oc=5",
+          "headline": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over? - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXFnQVhRb0p1bGRRYnFwcDRENVR2bC1UQTE5WEx4QkhqeGNwU1c3QUlVZDRvWGw0eVlHeDd1cXhOMHplcjhTeS1ucUFqejRxdWVyNzRVS3ZpTE1vYTc4ZDFYc0piVVdPaWdsN3BxLWpnSTNKYm80WVo1WFN4OE13VmtoZGl2X0pVajhFeW9rczRMSmczYV9wbHFnVDFienRVN1VzMzBSRkd4YVIteHJjLWN3VTNKRUxNNU1VOQ?oc=5",
           "source": "The Motley Fool",
-          "published": "Fri, 11 Dec 2026 15:25:02 GMT"
+          "published": "Thu, 10 Dec 2026 21:30:01 GMT"
         }
       ],
       "earnings": {
@@ -13054,6 +13060,18 @@
       },
       "news": [
         {
+          "headline": "MarketBeat Week in Review - 12/7 - 12/11",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-12-7-120000018.html",
+          "source": "MarketBeat",
+          "published": "2026-12-12T12:00:00Z"
+        },
+        {
+          "headline": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-moved-7-more-090102170.html",
+          "source": "Motley Fool",
+          "published": "2026-12-12T09:01:02Z"
+        },
+        {
           "headline": "Intel (INTC) Stock Gets Fair Value Trim As Analysts Split On AI And PC Risks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-gets-fair-001546226.html",
           "source": "Simply Wall St.",
@@ -13102,28 +13120,16 @@
           "published": "2026-12-11T15:16:11Z"
         },
         {
-          "headline": "Bill Gates Criticizes \u2018Unusual\u2019 Trump Push to Reinstate Huang",
-          "url": "https://finance.yahoo.com/technology/articles/bill-gates-criticizes-unusual-trump-150703256.html",
-          "source": "Bloomberg",
-          "published": "2026-12-11T15:07:03Z"
+          "headline": "Prediction: This Will Be Intel\u2019s Stock Price by the End of 2027 - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjdfNkJFcFBQeWVFUjFscDJNeTJfLTJ3a2JpZFNHeHVvOVU5RlpXa0hWbHNUY25RVHZqaTVKaVd0YXkwY3pZQUp5WUhyeERHX0hSVlExeFlIbG5HWUhfQTZ3VXRqTFRsNHVKMklJTDhIOWUteGVjMXM5bVR6dWJIQzRqQVFkb3dwTTZHVEdLVnNNYVlhVjJwLTdpVkhmNUZ0cmV0MDFrT3M?oc=5",
+          "source": "The Motley Fool",
+          "published": "Thu, 10 Dec 2026 12:44:01 GMT"
         },
         {
-          "headline": "\u201cNationalizing 41 American Companies,\u201d Including a Cut of Nvidia\u2019s Profits, Worries Mike Pence. Nvidia Holders Should Too",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nationalizing-41-american-companies-including-145941333.html",
-          "source": "TIKR",
-          "published": "2026-12-11T14:59:41Z"
-        },
-        {
-          "headline": "Intel Stock (NASDAQ:INTC) Down 6.5% as Supply-Side Challenges Will Exist Through 2027 - TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFBEZUlEUFR1eDI3Nm51MkM2VThqWVNlaVJNS1JDT0VIcGZmMXMwMjJ0dGY3dmJGdTQyMDN5UXdkOUlMVURlaXBQS1pDRm9oWVFJZnc2QlI2U2F3T2RhU1JSc3V2eXpzZjlDS2J1V2tHc2ljcFJpbldkQWwtY0Nva0JjdWpDM3hQSHVoTUpRMDczUzRkem5MMHAtV1o4QnVPTnBaVXE5QUdPdmhUb3RBdw?oc=5",
-          "source": "TipRanks",
-          "published": "Thu, 10 Dec 2026 19:41:24 GMT"
-        },
-        {
-          "headline": "Jim Cramer Calls Intel His \u201cBiggest Investing Mistake of 2026\u201d - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlo2VkZrNnM3bmlFNlQ3X2VtU1Q4dml3Ml9IVzhaRTVpcHFrTjhOejAtUG9nczlIbEs4S1JtVTZoeEhJQUkyaEJTZTlFOHlzbVpMcDYtU0Q0TlBEdWstS1l2bFFxX3dnTnprMzlMaGpOMXZtalhrSzMzRUN4ZENEME9PTEQtYW1BLTNUSjNfelJkZzREQXFSbE5Ddw?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Fri, 11 Dec 2026 18:33:10 GMT"
+          "headline": "Intel vs. Marvell Technology: Which Technology Stock Is a Better Buy for 2027? - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1I3TzYyci1sVmxtNHRDX2lXbnJhX1NTSV80TWVsRmhtN0JqcFV1WjZzLTI1MDNhN2xmXzZTNGxqU1ZlaXQ5RGtnaHRlWHRfWVhhYldFY2NGdGZfLWU3VmhHVzg1eEZjS1JqdWFkWkRLZVZiVlotcEs2RWlsVlJDamhuaDFmdW00N196eUREcFdheDV6NVFjUWhaV1FGMHdnUHMta19raExPZFRyWGhqOUdjc3FTNlhBbldXU1VHeVV5cWFoUW9J?oc=5",
+          "source": "The Motley Fool",
+          "published": "Fri, 11 Dec 2026 16:45:02 GMT"
         }
       ],
       "earnings": {
@@ -14094,16 +14100,16 @@
           "published": "2026-11-27T14:31:00Z"
         },
         {
+          "headline": "FPS Dec 2026 9.000 call (FPS261211C00009000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhLUljZkgzUjlPUmFOTjlRV0tTOUx4YUhLZE45cGhKZ1g2Skg2Q1E1VllnRFRRWWhOTmZ4TllUZ0FRN1pTajg1R0hSeGZad3FNTmdmVWJnaXF6bWZUSDBaTmp3M2s?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Sat, 12 Dec 2026 03:10:10 GMT"
+        },
+        {
           "headline": "FPS Plunges 26.6% in 3 Months: Time to Buy, Sell or Hold the Stock? - TradingView",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUkQzcnh0NkE1QlBGY3ZJSS00NU1pakQ5NGdLeG1JelhENGJGbzBzcDRZX1BGZzV4azJ3LTBXQUVtaktSbGYwTVZWZXdhdGlHRXhEb1ByRlBXNE1wYW40VnRfelZoTWdCcGFTcjJhaE1FVlIwa01MX3owb1ZPVHczQU0zNEpDUE1ERm81czJLRi1nUmd4VVI5RjFQU3dWcHYxUmItNGxRTWlxS2trN1RpbjFfaGN0VHIzeUpV?oc=5",
           "source": "TradingView",
           "published": "Fri, 11 Dec 2026 13:56:00 GMT"
-        },
-        {
-          "headline": "FPS Dec 2026 18.500 call (FPS261218C00018500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rcGVnSzh1Mk00ZXRTREFGSjZjZGZuUHZQNWdFQ3N0TUdTaUNNUEVGU21jbEdCWHR4elZUNGpkVU5La3RmUGZSN3ktX0VKYmtoR1UzbWVGbDlxTW9ZQ05vZmp2blZCRk1SX1N5Zw?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "published": "Fri, 11 Dec 2026 20:24:43 GMT"
         }
       ],
       "earnings": {
@@ -14283,7 +14289,7 @@
         "prev_close": 296.8999938964844,
         "day_change_pct": 4.368474734703154,
         "market_cap": 245912027136,
-        "pe_ratio": 23.528473,
+        "pe_ratio": 24.553883,
         "high_52w": 723.0,
         "low_52w": 248.27000427246094,
         "sector": "Technology",
@@ -16597,6 +16603,18 @@
       },
       "news": [
         {
+          "headline": "How Investors May Respond To General Dynamics Stock $5.354 Billion Abrams Contract",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-general-dynamics-081238253.html",
+          "source": "Simply Wall St.",
+          "published": "2026-12-12T08:12:38Z"
+        },
+        {
+          "headline": "What Does General Dynamics (GD) $5.35 Billion Abrams Contract Mean For Investors?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/does-general-dynamics-gd-5-071215056.html",
+          "source": "Simply Wall St.",
+          "published": "2026-12-12T07:12:15Z"
+        },
+        {
           "headline": "ACHR Underperforms Industry in the Past 6 Months: Should You Buy?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/achr-underperforms-industry-past-6-131800026.html",
           "source": "Zacks",
@@ -16645,28 +16663,16 @@
           "published": "2026-12-08T12:56:00Z"
         },
         {
-          "headline": "Analysis-US defense tech boom heads for shakeout as startups fight for Pentagon dollars",
-          "url": "https://finance.yahoo.com/news/analysis-us-defense-tech-boom-200306207.html",
-          "source": "Reuters",
-          "published": "2026-12-07T20:07:09Z"
+          "headline": "General Dynamics Stock Price Forecast. Should You Buy GD? - StockInvest.us",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE51U00tZHhzdE1QemNTakFRUk1HZy1mTXFoX0c5ZnRVa3hsLWlVWHZSLVZCcVhKVk9CTDZZc0J4NVlwenF1Wnc?oc=5",
+          "source": "StockInvest.us",
+          "published": "Wed, 09 Dec 2026 08:00:00 GMT"
         },
         {
-          "headline": "Can Submarine Imaging Systems Support Lockheed Martin's Growth?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/submarine-imaging-systems-support-lockheed-152100254.html",
-          "source": "Zacks",
-          "published": "2026-12-07T15:21:00Z"
-        },
-        {
-          "headline": "General Dynamics Corporation (GD) Stock Forecasts - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSjNoUkxmcm1uWjFiUnVlSmdnX2dyUUtZR3R0MWl4OUY2b2Z2OUlnTGY5SVNHLUtKWHdYOWtkdXNkSmY1S2trZThaS1NnQUxnVV90Z2NEYkpNdENUSjVHUC1JT2lXbVBVZzB0dnBfUWFycWFXX2tSWnEza1NHeVR6TlpVcTRRRDFW?oc=5",
+          "headline": "What Does General Dynamics (GD) $5.35 Billion Abrams Contract Mean For Investors? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZllQOUVvZ0kwakhEdXMteFBwZkRvSjFuQkdKdnEwRVBtMDZ5bXdzNDBpZDBEcFVUa1NsMEZ1TUFHSng4LS1QZ0tkTGNRWkR0SU92T1liS2V1NFIxc005ZXhMYkk4SVF4Um05UmFQSzVYZ0RxTjZJMXUtLVJpVXVpcnFzTGl2bUFHMFBLVG02ajB6aGI5X2c?oc=5",
           "source": "Yahoo Finance",
-          "published": "Fri, 11 Dec 2026 13:31:39 GMT"
-        },
-        {
-          "headline": "Can a New Abrams Tank Contract Strengthen General Dynamics' Growth? - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFhUMjNhMkFVYlRzU3FiMW9mT2JNcHJNWHVUVmVoZzVSal90ME1aVmdkSVRDNmpZbjhmc2lJVlB2dkJJM0x2UmRlWUp0WFJnQ1drYXdKTVdfaDNVZGkxcGU0eG9rUUhucU01NVU1WVVNSW4wckRFaTZzSnFQRkRGQnc4NFBBT0gtWlBDR2YzU3Y3NkpOWmctaUp2Yw?oc=5",
-          "source": "Nasdaq",
-          "published": "Thu, 10 Dec 2026 13:11:00 GMT"
+          "published": "Sat, 12 Dec 2026 07:12:00 GMT"
         }
       ],
       "earnings": {
@@ -16807,7 +16813,7 @@
         "prev_close": 7.119999885559082,
         "day_change_pct": -0.6320235536129055,
         "market_cap": 1711871616,
-        "pe_ratio": 3.5913703,
+        "pe_ratio": 3.5732322,
         "high_52w": 21.40999984741211,
         "low_52w": 6.599999904632568,
         "sector": "Technology",
@@ -17915,16 +17921,16 @@
           "published": "2026-11-17T14:13:40Z"
         },
         {
-          "headline": "Bank of America (BAC) Stock Still Looks Reasonable Following Its 43% Run - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR05YYmpMcEZOZzNCYllNNWlLaTRxbVQxdE1zVERjWFljMjBaTVlSMmpRd3hlMGNNSlYtRVNHVVZUTV9CaHJIQU1qV3hOQWdQOVFsSkE4MDZQMFU1TVNQcGpBdEs3ZGxvVkZvMkdnTDhnOGNIM3VtdW9ieURGT2ZHZTU0aW8yd0lNWEdHVDVidEJ6TzQ2QzhGeQ?oc=5",
+          "headline": "Vor Biopharma (VOR) Stock Looks Cheap After Its 106% Run - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVXBDcGZRT3pUY19mRVNtSTg2U29waUg5SnN2TnpNRnFtSU1xeFR0ek5PZF9reUQ0SVhmUVNZTnJ0amttS3hMUl9tczJxZ2hUbFZrRnV1bmZJN09HT295TFpYdnpxVEpPaERIQVFxdzZJcGNNS0Q0UnB3SDFmRDdVV1hGZi04MU0tTXowSlRRa3pJTmU5VVRkTUNB?oc=5",
           "source": "Yahoo Finance",
-          "published": "Fri, 11 Dec 2026 18:23:17 GMT"
+          "published": "Sat, 12 Dec 2026 10:13:06 GMT"
         },
         {
-          "headline": "Was Micron\u2019s Big Stock Run Hiding In Plain Sight? - Trefis",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWGREeG9BYUdvZWVWZzdaeGRkZUJzVXI1MFd1NGxQenJWdlFGWjUybWxhVy1iNVFON3NfTmNEMmlXMlo5aURlTlZIYWp3a0l1cnVITXBFSVJFbDJPYTdZYzNrX3hqbXdTUksxM2ZWaXMyYmtGSy1zSVA0ZWNLZEhQaDVmLVExbm1FUElGMjdUNEwwb1lLY1QzUW80VnEwQVdxU1diNnVhVnRXekE?oc=5",
-          "source": "Trefis",
-          "published": "Fri, 11 Dec 2026 13:40:53 GMT"
+          "headline": "Cloudflare\u2019s Upgrade Signals More Room to Run for Cybersecurity Stocks - Barron's",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSjhyOWtTSTR4NEhtNl9DTWQyY1B6N3lxRmZ3Y3VzWGd6LTQ3b3VUT0tiQkE4T01xZURjdnNKSDhlam41SV9XdlQxcG9tZzUtQUl1eUJaRlVLckxGcFBVcjZ3U1RBMGZXeV8zaHAxMEpiSlh2MTB4aDVDcFczS0lBWGFiWVJxSm04UjJR?oc=5",
+          "source": "Barron's",
+          "published": "Fri, 11 Dec 2026 20:08:00 GMT"
         }
       ],
       "earnings": {
@@ -19638,7 +19644,7 @@
   },
   "idea_queue": {
     "prune_stats": {
-      "dropped_open": 6,
+      "dropped_open": 0,
       "expired_pass": 0
     }
   }
