@@ -17519,14 +17519,14 @@
       excess_return: -0.02567076547910068
       hit: false
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-15'
+      exit_price: 9.095000267028809
+      benchmark_exit_price: 694.0106201171875
+      forward_return: -0.22463762813627153
+      benchmark_forward_return: -0.06165325798393599
+      excess_return: -0.16298437015233552
+      hit: false
   last_updated: '2026-12-15'
 - ticker: CRWD
   miss_date: '2026-12-01'
@@ -17552,14 +17552,14 @@
       excess_return: 0.12401049338828009
       hit: true
     '10':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-15'
+      exit_price: 231.0
+      benchmark_exit_price: 694.0106201171875
+      forward_return: -0.008456029576257988
+      benchmark_forward_return: -0.06094224804777103
+      excess_return: 0.05248621847151304
+      hit: true
     '20':
       status: pending
       exit_date: null
@@ -17594,14 +17594,14 @@
       excess_return: -0.06786573195919103
       hit: false
     '10':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-15'
+      exit_price: 174.30999755859375
+      benchmark_exit_price: 694.0106201171875
+      forward_return: -0.15849185057347898
+      benchmark_forward_return: -0.06094224804777103
+      excess_return: -0.09754960252570795
+      hit: false
     '20':
       status: pending
       exit_date: null
@@ -17636,14 +17636,14 @@
       excess_return: 0.1507039402543077
       hit: true
     '10':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-15'
+      exit_price: 330.4800109863281
+      benchmark_exit_price: 694.0106201171875
+      forward_return: -0.006075154928336466
+      benchmark_forward_return: -0.06094224804777103
+      excess_return: 0.054867093119434565
+      hit: true
     '20':
       status: pending
       exit_date: null
@@ -17678,14 +17678,14 @@
       excess_return: 0.2048505292306468
       hit: true
     '10':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-15'
+      exit_price: 440.07000732421875
+      benchmark_exit_price: 694.0106201171875
+      forward_return: 0.10689941197033308
+      benchmark_forward_return: -0.06094224804777103
+      excess_return: 0.1678416600181041
+      hit: true
     '20':
       status: pending
       exit_date: null
@@ -17720,14 +17720,14 @@
       excess_return: 0.1341502799650182
       hit: true
     '10':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-15'
+      exit_price: 257.42999267578125
+      benchmark_exit_price: 694.0106201171875
+      forward_return: -0.0017837913316782123
+      benchmark_forward_return: -0.06094224804777103
+      excess_return: 0.059158456716092815
+      hit: true
     '20':
       status: pending
       exit_date: null
@@ -18341,14 +18341,14 @@
   benchmark_entry_price: 724.3599853515625
   horizons:
     '5':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-15'
+      exit_price: 171.3699951171875
+      benchmark_exit_price: 694.0106201171875
+      forward_return: -0.07144210713256953
+      benchmark_forward_return: -0.041898180253075644
+      excess_return: -0.029543926879493886
+      hit: false
     '10':
       status: pending
       exit_date: null
