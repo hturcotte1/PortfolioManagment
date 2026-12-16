@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 06:19 UTC",
+  "generated_at": "2026-12-16 10:10 UTC",
   "diagnostics": {
     "stooq": "no data",
     "yahoo_chart": "ok (250 rows, last close $659.14)",
@@ -45,11 +45,11 @@
     "indices": {
       "SPX": {
         "ticker": "^GSPC",
-        "price": 6893.4599609375,
-        "day_change_pct": -1.3045897701549591,
+        "price": 6984.580078125,
+        "day_change_pct": -1.1546544259772094,
         "high_52w": 7818.93017578125,
         "low_52w": 6343.72021484375,
-        "pct_off_52w_high": -11.836276754463778
+        "pct_off_52w_high": -10.670898433657948
       },
       "NDX": {
         "ticker": "^NDX",
@@ -69,27 +69,27 @@
       },
       "VIX": {
         "ticker": "^VIX",
-        "price": 25.399999618530273,
-        "day_change_pct": 3.2100730946199905,
+        "price": 24.260000228881836,
+        "day_change_pct": -1.4221876179983024,
         "high_52w": 35.88999938964844,
         "low_52w": 13.470000267028809,
-        "pct_off_52w_high": -29.228197128762666
+        "pct_off_52w_high": -32.40456773070044
       },
       "DXY": {
         "ticker": "DX-Y.NYB",
-        "price": 105.91999816894531,
-        "day_change_pct": 0.3885849913882786,
-        "high_52w": 105.91999816894531,
+        "price": 106.24299621582031,
+        "day_change_pct": 0.3049452912185754,
+        "high_52w": 106.24299621582031,
         "low_52w": 96.22000122070312,
         "pct_off_52w_high": 0.0
       },
       "TNX": {
         "ticker": "^TNX",
-        "price": 4.8389997482299805,
-        "day_change_pct": -0.41161673010429184,
+        "price": 4.859000205993652,
+        "day_change_pct": -0.4914948088418091,
         "high_52w": 5.310999870300293,
         "low_52w": 3.9619998931884766,
-        "pct_off_52w_high": -8.887217729184858
+        "pct_off_52w_high": -8.510632184991634
       }
     },
     "sectors": {
@@ -288,35 +288,42 @@
       "spy_above_sma50": false,
       "spy_above_sma200": false,
       "spy_stacked_up": false,
-      "vix_level": 25.399999618530273,
-      "vix_change_5d_pct": 16.35364043656004,
+      "vix_level": 24.260000228881836,
+      "vix_change_5d_pct": 11.131471890372975,
       "hyg_ief_trend": "falling",
       "breadth_pct": 30.0,
       "spy_range_bound_10d": false
     },
-    "summary": "Breakdown - below the 200-day, defense only (VIX 25.4, breadth 30%) [confidence 2/3]"
+    "summary": "Breakdown - below the 200-day, defense only (VIX 24.3, breadth 30%) [confidence 2/3]"
   },
   "headlines": [
     {
       "source": "CNBC",
       "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
       "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-      "published": "Wed, 16 Dec 2026 04:13:32 GMT",
+      "published": "Wed, 16 Dec 2026 07:25:17 GMT",
       "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said."
     },
     {
       "source": "CNBC",
-      "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "published": "Wed, 16 Dec 2026 07:58:06 GMT",
+      "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua."
+    },
+    {
+      "source": "CNBC",
+      "title": "\u2018Putin wants to make a deal,\u2019 Trump says, but Zelenskyy likely does not",
       "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-      "published": "Wed, 16 Dec 2026 05:00:22 GMT",
+      "published": "Wed, 16 Dec 2026 07:26:47 GMT",
       "summary": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong."
     },
     {
       "source": "CNBC",
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-      "published": "Wed, 16 Dec 2026 02:54:29 GMT",
-      "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy."
+      "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+      "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+      "published": "Wed, 16 Dec 2026 07:34:44 GMT",
+      "summary": "Bond yields were flat Wednesday after yields fell for two straight sessions."
     },
     {
       "source": "CNBC",
@@ -331,13 +338,6 @@
       "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
       "published": "Wed, 16 Dec 2026 01:16:48 GMT",
       "summary": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota."
-    },
-    {
-      "source": "CNBC",
-      "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-      "url": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
-      "published": "Tue, 15 Dec 2026 21:46:32 GMT",
-      "summary": "H&amp;R Block will pay $5 million in a multi-state settlement for sending eligible customers away from free tax filing services. Here's what to know."
     },
     {
       "source": "CNBC markets",
@@ -383,6 +383,13 @@
     },
     {
       "source": "MarketWatch",
+      "title": "Did New York Fed President John Williams just tip the central bank\u2019s hand? Goldman Sachs thinks so.",
+      "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+      "published": "Wed, 16 Dec 2026 09:23:00 GMT",
+      "summary": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank\u2019s own members projected two or possibly three more increases next year."
+    },
+    {
+      "source": "MarketWatch",
       "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?",
       "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
       "published": "Wed, 16 Dec 2026 02:30:00 GMT",
@@ -417,52 +424,45 @@
       "summary": "\u201cShe makes $40,000 a year, and I make close to $150,000.\u201d"
     },
     {
-      "source": "MarketWatch",
-      "title": "Warren Buffett\u2019s will: Radical transparency or TMI?",
-      "url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-      "published": "Tue, 15 Dec 2026 22:48:00 GMT",
-      "summary": "When you\u2019re planning for yourself, you might choose a trust instead to protect your heirs."
-    },
-    {
       "source": "Seeking Alpha",
-      "title": "First Farmers & Merchants declares $0.32 dividend",
-      "url": "https://seekingalpha.com/news/4683110-first-farmers-and-merchants-declares-0_32-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "published": "Wed, 16 Dec 2026 00:37:38 -0500",
+      "title": "TotalEnergies, Sembcorp form 50:50 Singapore LNG bunkering JV",
+      "url": "https://seekingalpha.com/news/4683171-totalenergies-sembcorp-form-50-50-singapore-lng-bunkering-jv?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "published": "Wed, 16 Dec 2026 04:43:56 -0500",
       "summary": ""
     },
     {
       "source": "Seeking Alpha",
-      "title": "Japan\u2019s trade gap widens as imports outpace exports",
-      "url": "https://seekingalpha.com/news/4683107-japans-trade-gap-widens-as-imports-outpace-exports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "published": "Wed, 16 Dec 2026 00:37:25 -0500",
+      "title": "UK flash composite PMI signals sharp slowdown in private sector growth in December",
+      "url": "https://seekingalpha.com/news/4683135-uk-flash-composite-pmi-signals-sharp-slowdown-in-private-sector-growth-in-december?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "published": "Wed, 16 Dec 2026 04:36:11 -0500",
       "summary": ""
     },
     {
       "source": "Seeking Alpha",
-      "title": "Pembina Pipeline forecasts 2027 EBITDA of up to C$4.7B, plans C$1.27B in capital spending",
-      "url": "https://seekingalpha.com/news/4683105-pembina-pipeline-forecasts-2027-ebitda-of-up-to-c47b-plans-c127b-in-capital-spending?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "published": "Wed, 16 Dec 2026 00:36:17 -0500",
+      "title": "Eurozone Composite PMI falls to 51.3 in December, signaling slowest private sector growth since June",
+      "url": "https://seekingalpha.com/news/4683133-eurozone-composite-pmi-falls-to-513-in-december-signaling-slowest-private-sector-growth-since-june?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "published": "Wed, 16 Dec 2026 04:34:06 -0500",
       "summary": ""
     },
     {
       "source": "Seeking Alpha",
-      "title": "Farmers & Merchants Bancorp declares $0.24 dividend",
-      "url": "https://seekingalpha.com/news/4683108-farmers-and-merchants-bancorp-declares-0_24-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "published": "Wed, 16 Dec 2026 00:34:12 -0500",
+      "title": "Stock futures rise as investors eye rebound after selloff",
+      "url": "https://seekingalpha.com/news/4683169-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "published": "Wed, 16 Dec 2026 04:21:34 -0500",
       "summary": ""
     },
     {
       "source": "Seeking Alpha",
-      "title": "MSC Industrial Direct declares $0.89 dividend",
-      "url": "https://seekingalpha.com/news/4683109-msc-industrial-direct-declares-0_89-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "published": "Wed, 16 Dec 2026 00:34:10 -0500",
+      "title": "Biggest stock movers Wednesday: STM, WOR, and more",
+      "url": "https://seekingalpha.com/news/4683168-biggest-stock-movers-wednesday-stm-wor-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "published": "Wed, 16 Dec 2026 04:15:50 -0500",
       "summary": ""
     },
     {
       "source": "Seeking Alpha",
-      "title": "Taiwan Fund declares $18.2429 dividend",
-      "url": "https://seekingalpha.com/news/4683104-taiwan-fund-declares-18_2429-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "published": "Wed, 16 Dec 2026 00:10:50 -0500",
+      "title": "European indexes retreat ahead of ECB policy decision",
+      "url": "https://seekingalpha.com/news/4683134-european-stocks-retreat-ahead-of-ecb-policy-decision?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "published": "Wed, 16 Dec 2026 04:09:44 -0500",
       "summary": ""
     }
   ],
@@ -2367,7 +2367,7 @@
     "headline": "No trade today. Macro is risk-off (high VIX or broken trend). Wait.",
     "primary_action": null,
     "secondary_actions": [],
-    "market_snapshot": "SPX -1.30%, VIX 25.4, Utilities leads +0.8%.",
+    "market_snapshot": "SPX -1.15%, VIX 24.3, Utilities leads +0.8%.",
     "watching": [
       "SHOP - watching for clean breakout",
       "ABNB - watching for pullback entry",
@@ -2390,13 +2390,13 @@
         "spy_above_sma50": false,
         "spy_above_sma200": false,
         "spy_stacked_up": false,
-        "vix_level": 25.399999618530273,
-        "vix_change_5d_pct": 16.35364043656004,
+        "vix_level": 24.260000228881836,
+        "vix_change_5d_pct": 11.131471890372975,
         "hyg_ief_trend": "falling",
         "breadth_pct": 30.0,
         "spy_range_bound_10d": false
       },
-      "summary": "Breakdown - below the 200-day, defense only (VIX 25.4, breadth 30%) [confidence 2/3]"
+      "summary": "Breakdown - below the 200-day, defense only (VIX 24.3, breadth 30%) [confidence 2/3]"
     },
     "telemetry": {
       "date": "2026-12-16",
@@ -3939,7 +3939,7 @@
         "prev_close": 252.38999938964844,
         "day_change_pct": 0.3526286270457276,
         "market_cap": 2712691802112,
-        "pe_ratio": 20.280518,
+        "pe_ratio": 19.957836,
         "high_52w": 284.0199890136719,
         "low_52w": 198.7899932861328,
         "sector": "Consumer Cyclical",
@@ -4989,64 +4989,64 @@
           "published": "2026-12-15T22:17:45Z"
         },
         {
+          "headline": "Alphabet vs. Amazon: Which Is the Better AI Stock to Own for the Next 10 Years?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-vs-amazon-better-ai-093901423.html",
+          "source": "Motley Fool",
+          "published": "2026-12-16T09:39:01Z"
+        },
+        {
+          "headline": "Amazon expands 30-minute delivery service to 300 US locations",
+          "url": "https://finance.yahoo.com/news/amazon-expands-30-minute-delivery-090751590.html",
+          "source": "Retail Insight Network",
+          "published": "2026-12-16T09:07:51Z"
+        },
+        {
+          "headline": "Walmart's Myntra Wins Court Relief in $535 Million India Case",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/walmarts-myntra-wins-court-relief-090101385.html",
+          "source": "GuruFocus.com",
+          "published": "2026-12-16T09:01:01Z"
+        },
+        {
+          "headline": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
+          "url": "https://finance.yahoo.com/technology/ai/articles/amzn-googl-orcl-other-cloud-085614922.html",
+          "source": "Stocktwits",
+          "published": "2026-12-16T08:56:14Z"
+        },
+        {
+          "headline": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
+          "url": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html",
+          "source": "Zacks",
+          "published": "2026-12-16T07:50:00Z"
+        },
+        {
+          "headline": "The Zacks Analyst Blog Highlights Amazon, Morgan Stanley, Applied Materials and Alpha Pro Tech",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-amazon-073900961.html",
+          "source": "Zacks",
+          "published": "2026-12-16T07:39:00Z"
+        },
+        {
+          "headline": "AWS, STMicroelectronics Expand Multibillion-Dollar Supply Deal for AI Data Centers",
+          "url": "https://www.wsj.com/tech/aws-stmicroelectronics-expand-multibillion-dollar-supply-deal-for-ai-data-centers-737879fd?siteid=yhoof2&yptr=yahoo",
+          "source": "The Wall Street Journal",
+          "published": "2026-12-16T07:17:00Z"
+        },
+        {
+          "headline": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips. That\u2019s a Warning for Nvidia\u2019s Cash Flow",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-gives-amazon-pay-ai-031026163.html",
+          "source": "TIKR",
+          "published": "2026-12-16T03:10:26Z"
+        },
+        {
           "headline": "Amazon & Meta shares could rise before their free cash flow rebounds",
           "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-meta-shares-could-rise-025641149.html",
           "source": "TheStreet",
           "published": "2026-12-16T02:56:41Z"
         },
         {
-          "headline": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-sweetens-payment-financing-234810939.html",
-          "source": "Stocktwits",
-          "published": "2026-12-15T23:48:10Z"
-        },
-        {
-          "headline": "Amazon\u2019s 30-Minute Delivery Service Spreads to 300+ US Cities",
-          "url": "https://finance.yahoo.com/small-business/articles/amazon-30-minute-delivery-spreads-230705195.html",
-          "source": "Sourcing Journal",
-          "published": "2026-12-15T23:07:05Z"
-        },
-        {
-          "headline": "Amazon, Meta and Netflix Are Mark Mahaney\u2019s \u201cTop Three Picks in Large Cap.\u201d Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-meta-netflix-mark-mahaney-225056659.html",
-          "source": "TIKR",
-          "published": "2026-12-15T22:50:56Z"
-        },
-        {
-          "headline": "Cipher Digital Is the Real Winner in Nvidia\u2019s 364-Day Deal With Amazon",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cipher-digital-real-winner-nvidia-223913889.html",
-          "source": "TIKR",
-          "published": "2026-12-15T22:39:13Z"
-        },
-        {
-          "headline": "Beyond Record IPOs: IFR\u2019s US Editor Stephen Lacey, Live at NYSE",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-record-ipos-ifr-us-222844413.html",
-          "source": "IPO-Edge.com",
-          "published": "2026-12-15T22:28:44Z"
-        },
-        {
-          "headline": "Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage",
-          "url": "https://finance.yahoo.com/economy/policy/articles/democratic-senators-introduce-bill-tax-215928147.html",
-          "source": "Stocktwits",
-          "published": "2026-12-15T21:59:28Z"
-        },
-        {
-          "headline": "What Will the AI Trade Look Like in 2027? Oracle Offers Clues",
-          "url": "https://www.barrons.com/articles/what-will-the-ai-trade-look-like-in-2027-oracle-offers-clues-1a76261b?siteid=yhoof2&yptr=yahoo",
-          "source": "Barrons.com",
-          "published": "2026-12-15T21:40:00Z"
-        },
-        {
-          "headline": "Top Research Reports for Amazon, Morgan Stanley & Applied Materials",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-amazon-morgan-214000257.html",
-          "source": "Zacks",
-          "published": "2026-12-15T21:40:00Z"
-        },
-        {
-          "headline": "Jim Cramer reveals painful Amazon stock mistake and 1-in-100 rule - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMFRLb0t0Q1hTT2VTdWwzZ0pYMUdIVEhROG1rUlRZYmN3NU9YQ3EzNnRlRTJoZlF3U0Z6alZqNndfUTJFc0NEUlVmVkE5M0g0QlBqUk9uenBGdHBFSWFzUDRES0tjbWNBaXZmUmM0R2pFSmNacUNFaGRTWW9aTEVaTG1ZYVB1OWV6MlQtdG9kaVVxRE1nWUpOTzRCcF92TzA?oc=5",
+          "headline": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWmphT1QzMGZrRy1XV1JIWWVhYXctbXh2X0FDWE42WDh5VjJXZkNOT0hHRHVLWm83SkJhNUE1cG1oUzlEcXJqeVhPQ3dOdXFsb2NZc0tCSzJmOXJKdHYzbUZMXzdxYUl2ci14NElEQkMxbGZNN1VjRzVERjUzbGpzeWFzZzZsNFRSMWs3VWJaX0NMU25Rcnc?oc=5",
           "source": "Yahoo Finance",
-          "published": "Tue, 15 Dec 2026 01:03:00 GMT"
+          "published": "Wed, 16 Dec 2026 08:56:14 GMT"
         },
         {
           "headline": "Wall Street's Favorite AI Stocks for 2027, and the 1 I'd Skip - The Motley Fool",
@@ -6393,10 +6393,10 @@
           "published": "Tue, 15 Dec 2026 17:12:18 GMT"
         },
         {
-          "headline": "Oklo Inc. Stock 12\u2011Month Price Target Cut to $43.5, Implies 136% Upside - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUUlCY3o2bGJaTWVtN3VhOVBSczU3eU1GM29GeWhqN191T0NZaGtXdGpjNkhDVk9EYmszWnZxN0ZsZ2dwaFJjbEYtbnhfZF8tZXI4eFozcjJnTC10QlpNMnZtZzZCYk51bkVod2N4UTAzZWhfZV9OVzR6QkJWTHl0R2ZPbjF6SWE3RHEtYnJ6eUFORnZaczNrWWlhS3FKc2xJeVpna05WUWVUT1c3Z0J0MXgtVWtnaDBUdEZ5SWVWV1EtMEFZaDlPTA?oc=5",
-          "source": "TradingView",
-          "published": "Tue, 15 Dec 2026 22:20:00 GMT"
+          "headline": "Oklo, Nvidia, and Los Alamos Are Teaming Up on Nuclear Fuel. Here's What It Means for Oklo Stock. - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU00zcmZzbm5oZXNSamVFVzNZb0RIVkJfal9SQVA1akFiZ05DU2tySWZReTZVZ0FoYUl4V2M4TE10Nk5PUWU3QUtzMFBGTVppdDR3VEljcjU0U2ljQWRtM1pYZksxdk1Kdlk4UTVtZWhSbk1uMG1lODhzaUo1aV9XMHN6dlRlb2wySmhZU1ItRGFab2JXUHlVcUxtRnlteWpJS1NOOW5lVWVuUmpLWkpXVURDcy1ROUhzMDVkRUtGZmNMLUlMMkdmX0dBUk1nMDJh?oc=5",
+          "source": "The Motley Fool",
+          "published": "Fri, 11 Dec 2026 16:00:01 GMT"
         }
       ],
       "earnings": {
@@ -6658,7 +6658,7 @@
         "prev_close": 61.88999938964844,
         "day_change_pct": -4.007108687500046,
         "market_cap": 240507518976,
-        "pe_ratio": 16.927746,
+        "pe_ratio": 17.175953,
         "high_52w": 107.79000091552734,
         "low_52w": 56.72999954223633,
         "sector": "Communication Services",
@@ -9212,9 +9212,7 @@
       "horizon": "swing",
       "conviction": 3,
       "thesis": "Downtrend (price < SMA50 < SMA200). -38% off 52w high.",
-      "key_catalysts": [
-        "12 recent news items - watch for narrative shifts"
-      ],
+      "key_catalysts": [],
       "key_risks": [
         "Below long-term trend - capital preservation risk"
       ],
@@ -10270,80 +10268,7 @@
         "vol_ratio_20d": 0.9702530806943156,
         "breakout_20d": false
       },
-      "news": [
-        {
-          "headline": "FBL270617P00016000 Interactive Stock Chart | FBL Jun 2027 16.000 put Stock - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XSm91bWhKNzI5NmJYQS1kZURaazBpMjFzcEhJb1BvMERyUGN3RXE1cHBULTVHNTVLZHZiUHdEX2d6cldhdUlwTnRXTmxUZW9SRk01eFhBdVUzbGp5Z2FUNEphdw?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "published": "Tue, 15 Dec 2026 14:37:06 GMT"
-        },
-        {
-          "headline": "FBL Jan 2027 27.000 put (FBL270115P00027000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QSjRTczhhRFN0MGhUYTZZSmVuNUtIbThTZUdCdkFwajNHWnRfcmREMTI5UXFnVlBfSUFHWG1pVFBiVWgtV0xERy1lSkh6dThHdmJMeGg1TUJzak1TTGwydFZzcm83OUl5T0ttTg?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "published": "Mon, 14 Dec 2026 19:52:27 GMT"
-        },
-        {
-          "headline": "FBL Jun 2027 26.000 call (FBL270617C00026000) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHX2VBRnRNeDV1azJ2VVJxaFYtTzRHYk5adU1GZEIzME9hRlJzaDRwd1hTVnBhcm5VT3otZ0xJemIyTWdELUtwZlRQUnRPUUhEUmdHYjBHTXBrLWhHOUFhSm1lUUg?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Tue, 15 Dec 2026 01:26:02 GMT"
-        },
-        {
-          "headline": "FBL Jun 2027 24.000 put (FBL270617P00024000) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pVXY4WFE3UW53eTlWZG0zM05jNGJHX1ZqVG4yb1pGTXcwNE02SS11RmlBUFlKaFI4aWZ5eTJuMmVBdVJGNmtHcjFFdjNnZkdDZUxKT19ZQ2VHRmxyTng1cHVCR1A?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Tue, 15 Dec 2026 05:11:46 GMT"
-        },
-        {
-          "headline": "FBL Jan 2027 27.000 put (FBL270115P00027000) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByUjI0SXhmZkRwc2NDaWhOY2xwTVpxQUlYNDMwa0RVTGZrTFlJU3F5dzdlSVVySnEzLW1uUVVYMnUxMV9ZZ29JekJEaVpqcF9Eak5YTDJWcFcyekJEOGtHZTJ5NVI?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Mon, 14 Dec 2026 19:49:16 GMT"
-        },
-        {
-          "headline": "FBL270617P00015000 interactive stock chart | FBL Jun 2027 15.000 put stock - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JSndoTmF3cUd5RU1jcHdVaXhma3psZU14UDJ3dWhtTGZwUHJPc21BQmhuTGNrUThDcFU0S0RlYXZwa0xwOFhUWHZaOGdKcGx3bF9QNTFzcnlLOFlMRHliTk5kYw?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Tue, 15 Dec 2026 12:36:14 GMT"
-        },
-        {
-          "headline": "FBL Mar 2027 42.000 put (FBL270319P00042000) interactive stock chart \u2013 Yahoo Finance - Yahoo Finance Singapore",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zWVVENVJjVmdwN3hNM0Jma2NSdTZzNkZPdVZnYm5VUW9ob2R0WlVBT1kyQWpxS0dWWHhvSEpDUlZZY3E5bDZRcHcxSUFyWnZrdGxRc2lGZjFlTEc0RE93M0ttX01oLUh4TTVqeQ?oc=5",
-          "source": "Yahoo Finance Singapore",
-          "published": "Tue, 15 Dec 2026 00:49:05 GMT"
-        },
-        {
-          "headline": "FBL270115P00027000 Interactive Stock Chart | FBL Jan 2027 27.000 put Stock - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiZWtFdVdxSkt3S2FrcUxzV2l6R09JRnhnMTctREhmbXhLb3dFUHE5OU9sUkM3cFdtYkhyTUVoMjBUS3UzTmwwSDh1YmpkREluaFlza1EtamJyTkNURmM4?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Mon, 14 Dec 2026 19:20:33 GMT"
-        },
-        {
-          "headline": "FBL270115C00023000 Interactive Stock Chart | FBL Jan 2027 23.000 call Stock - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0eU52V2Z2U3JFLXRiSGZhNmdkZEJuemJBeXFGaGNWVFVrd2FUcGNXaTh4ZHk5SUtDZjVSVVhiT1VyVkZEcTYydG8zSjJNYnQ1bDBEdDhoX0luRjF6R053?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Mon, 14 Dec 2026 14:14:04 GMT"
-        },
-        {
-          "headline": "FBL Jan 2027 27.000 put (FBL270115P00027000) stock historical prices and data - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kcTBlaGdoWGU2NGtUX2dfWlBiU1g4VkdSbHNmc2FFYlRjR1pVSUN1em1MR1FRSF9LcjVGSldCZnpRQWRwWUc4Mk9LcF9Nbm9HMHZrVXZ4LWdqdmlESjU2djFXUWJWYzRuX3NYeU81QQ?oc=5",
-          "source": "Yahoo Finance UK",
-          "published": "Mon, 14 Dec 2026 18:45:34 GMT"
-        },
-        {
-          "headline": "FBL270617C00030000 Interactive Stock Chart | FBL Jun 2027 30.000 call Stock - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90OGRpaHl4SWZwU3FRZ1JMeHM1eDB3Z1diOEJKRGg1YW84SVV1T01kQVotMm1OOWlXTmNuUy14SlZ5MERHUWlwTkdTUlNfNm5GMVJXYWNaNnFoVVRJUVJ3?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Sun, 13 Dec 2026 23:26:06 GMT"
-        },
-        {
-          "headline": "FBL Jun 2027 24.000 call (FBL270617C00024000) interactive stock chart - Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXbEItUlgyR3d3akcwX0VLQjU4SG93bExCSktMZ1EyNjhON0ptODE1RDk5MGhtbVl1WjVRRHVNRjlvQ3NmMmxWVHFtbm9fUmk2enhIczBZRjdlS0FlbU5wQWp6S1I5MTB5UHFoNA?oc=5",
-          "source": "Yahoo Finance Australia",
-          "published": "Sun, 13 Dec 2026 15:12:45 GMT"
-        }
-      ],
+      "news": [],
       "earnings": null,
       "consensus": {
         "target_mean": null,
@@ -11486,16 +11411,28 @@
       },
       "news": [
         {
-          "headline": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
-          "url": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html",
-          "source": "Yahoo Finance",
-          "published": "2026-12-14T19:31:24Z"
+          "headline": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
+          "url": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html",
+          "source": "Zacks",
+          "published": "2026-12-16T07:50:00Z"
         },
         {
           "headline": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
           "url": "https://finance.yahoo.com/news/meta-launches-muse-ai-agent-053501151.html",
           "source": "Reuters",
           "published": "2026-12-16T05:40:08Z"
+        },
+        {
+          "headline": "Anthropic Leads AI Stock Rebound as Chip Demand Fears Ease",
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-leads-ai-stock-rebound-050453640.html",
+          "source": "Bloomberg",
+          "published": "2026-12-16T05:04:53Z"
+        },
+        {
+          "headline": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips. That\u2019s a Warning for Nvidia\u2019s Cash Flow",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-gives-amazon-pay-ai-031026163.html",
+          "source": "TIKR",
+          "published": "2026-12-16T03:10:26Z"
         },
         {
           "headline": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
@@ -11534,28 +11471,16 @@
           "published": "2026-12-15T21:59:28Z"
         },
         {
-          "headline": "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
-          "url": "https://finance.yahoo.com/video/is-oracle-proving-that-the-ai-buildout-is-still-alive-pieces-are-coming-together-214723842.html",
-          "source": "Yahoo Finance Video",
-          "published": "2026-12-15T21:47:23Z"
-        },
-        {
-          "headline": "Elon Musk Says the AI Debt Crisis Is \u2018Already Here.\u2019 Here\u2019s Why META Stock Is Rising Anyway.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-ai-debt-214134217.html",
-          "source": "Barchart",
-          "published": "2026-12-15T21:41:34Z"
-        },
-        {
           "headline": "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying. - The Motley Fool",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbF96WWdKYmdnWlFTM1R2YlBJTEFSWVc5VVhZOV83NjRRUkNWSFIyb2dDWDR5akpIY25MSzdMZ2xKZ3JVU2NOWEV6V3AySDd4MW5HVEtsQkM2bW90UnBzc1lOa0hES2xoaGFHYjRiZEk1bHhYRUpDakJGd2hvZ2tycjl3RVRnaldFUEV5QVFUVjhoai1VaFk3V0FwX01NRGROVkRQRUJBcjNVeF9SbENWWDl2WEJ1eDl4MlE?oc=5",
           "source": "The Motley Fool",
           "published": "Sun, 13 Dec 2026 22:37:02 GMT"
         },
         {
-          "headline": "Meta Platforms Stock (META) Drops as Company Says Outages Are \u2018Not a Cyber Attack\u2019 - TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzQySVF4OVVRN1dDbW9DOThfRnJEYmJ0eWNmRDkzQUFBQXlFTmhqNTd5YVlSNndPU0xoN2NqRlZ1X2VMSU82MnhTbnVHbWVWSWVVSEF2WEJsYzZFVjE3SHV5X1cyRGF4S2MxSmlvQkFUU2tzWHZFaDF0SG1JZWx6RWJwakdZNGhnejFkTzlmQUtvcDdpS014NjFqaUpWTzBYMm5wdzN3OFplVDV0?oc=5",
-          "source": "TipRanks",
-          "published": "Mon, 14 Dec 2026 18:53:45 GMT"
+          "headline": "What's Going On With Meta Platforms Stock Tuesday? - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa1p0QjVSMHJGRzJIQVQ1Tndaa2l4YWFLQkZuSjRDQ3ZtMHg3SVJUbjVSQU0yQUR1VVhvdnluRzg5cHBUaFpTcExBZTAxR2FxVURVTVg3SEItTktmNW5uYmdCOEpGekpBdmFtazJDaGFSUkZ2QWNoN3lRTVJqMGxreExnWDRxek55d1ZFbWRPdndyY0V2X0F3N1psVVU5LV9FOTkxeWhn?oc=5",
+          "source": "Benzinga",
+          "published": "Tue, 15 Dec 2026 15:48:41 GMT"
         }
       ],
       "earnings": {
@@ -12851,6 +12776,18 @@
       },
       "news": [
         {
+          "headline": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports \u2014 Nvidia Misses BofA\u2019s Top 5 For 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-avgo-mu-amd-jump-074436172.html",
+          "source": "Stocktwits",
+          "published": "2026-12-16T07:44:36Z"
+        },
+        {
+          "headline": "What Intel Doubters Overlooked",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-doubters-overlooked-071017838.html",
+          "source": "Simply Wall St.",
+          "published": "2026-12-16T07:10:17Z"
+        },
+        {
           "headline": "He Finds Hedge Funds Buried in the Default Fund of His $1.1 Million 401(k) and Takes His Employer to Court Over Missed Returns. The Supreme Court Decides by June Whether Cases Like His Even Get Heard",
           "url": "https://finance.yahoo.com/markets/options/articles/finds-hedge-funds-buried-default-201110757.html",
           "source": "24/7 Wall St.",
@@ -12897,18 +12834,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/arm-soars-6-oracle-beats-165106223.html",
           "source": "TIKR",
           "published": "2026-12-15T16:51:06Z"
-        },
-        {
-          "headline": "The S&P 500 Fell 1.1% Monday. Here\u2019s What That Cost a Retiree With $500,000 in an Index Fund",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-fell-1-1-164334192.html",
-          "source": "24/7 Wall St.",
-          "published": "2026-12-15T16:43:34Z"
-        },
-        {
-          "headline": "BC-Most Active Stocks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153020362.html",
-          "source": "Associated Press",
-          "published": "2026-12-15T15:30:20Z"
         },
         {
           "headline": "Intel Stock (NASDAQ:INTC) Ticks Up amid Plans for New Partnership Effort - TipRanks",
@@ -13899,16 +13824,16 @@
           "published": "2026-11-27T16:20:35Z"
         },
         {
+          "headline": "FPS Dec 2026 24.500 call (FPS261224C00024500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tY0pWNVFUZ0dBZkYyQ1I5Nk5majdWMlVEVUJPM1BxdkxKR21OV2kyay1fZ1FCeVljM0ZFTjduaHFPalhCN3dHR0xaNkp5V21DTTdPcHNfcFpJdVpONGk3SnVFMHhUQ1hsOWQ0TQ?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Tue, 15 Dec 2026 23:58:05 GMT"
+        },
+        {
           "headline": "How Much Upside is Left in Forgent Power (FPS)? Wall Street Analysts Think 84.58% - Nasdaq",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGxBSVZRM1B0am5TYWRhREF1MXlkX05PZ2MzSVZiSFNZUHQ3ZEIycTNZQkVpWjFPSzVlaVFNRVpWU25UWFl1UlVES25EdDlXMW16Y1UwWi1GRkFteEJmQThndXo4azlia0lOREM4dE41RDE2WHVoN1FJSFFBdW5kc3pOUVRlQ25KOFBwUXRxa2hOZ3MwWlZQMnNGMHJYcWUwa2hKRg?oc=5",
           "source": "Nasdaq",
           "published": "Thu, 03 Dec 2026 13:55:00 GMT"
-        },
-        {
-          "headline": "FPS Plunges 26.6% in 3 Months: Time to Buy, Sell or Hold the Stock? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObFFOclItenp4ZnJrdlFiekRtUnpucW1Vd0pDLXdGOFJzUGwtdy1VV25TTkttbHpyRUVxbjJnTjJKejZraXBjcDVGWEJGem85dU41Zl80SFZkOUFOUFNLaEUxZWdlQkZXSWo3cVhsUVN0YmZrS194WDlJZkVBMjlydW12THRnd0FZNk5B?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Fri, 11 Dec 2026 13:56:00 GMT"
         }
       ],
       "earnings": {
@@ -15132,6 +15057,12 @@
       },
       "news": [
         {
+          "headline": "The Zacks Analyst Blog Highlights Amazon, Morgan Stanley, Applied Materials and Alpha Pro Tech",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-amazon-073900961.html",
+          "source": "Zacks",
+          "published": "2026-12-16T07:39:00Z"
+        },
+        {
           "headline": "Top Research Reports for Amazon, Morgan Stanley & Applied Materials",
           "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-amazon-morgan-214000257.html",
           "source": "Zacks",
@@ -15184,12 +15115,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/terrible-day-never-comes-asks-145105281.html",
           "source": "TIKR",
           "published": "2026-12-14T14:51:05Z"
-        },
-        {
-          "headline": "Micron Built 1-Beta DRAM \u201cWithout EUV,\u201d Says Its CEO. By His Own Words, Its Next Nodes Can\u2019t Skip It",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-built-1-beta-dram-145102425.html",
-          "source": "TIKR",
-          "published": "2026-12-14T14:51:02Z"
         },
         {
           "headline": "Applied Materials (AMAT) Reports Q4 Earnings: What Key Metrics Have to Say - Yahoo Finance",
@@ -16496,16 +16421,16 @@
           "published": "2026-12-10T22:40:00Z"
         },
         {
-          "headline": "General Dynamics Stock Price Forecast. Should You Buy GD? - StockInvest.us",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE51U00tZHhzdE1QemNTakFRUk1HZy1mTXFoX0c5ZnRVa3hsLWlVWHZSLVZCcVhKVk9CTDZZc0J4NVlwenF1Wnc?oc=5",
-          "source": "StockInvest.us",
-          "published": "Fri, 11 Dec 2026 22:47:47 GMT"
-        },
-        {
           "headline": "General Dynamics Corp (GD) Stock Price, Quote, News & History - Benzinga",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wQmdXckNWODBaeWJMbTA4bXFVNC1SUFgtZVRneG9MVTJGZ1BIUXhSSmdiZFVxdlZQcHFJaWFLTmltbzRpc2FYMQ?oc=5",
           "source": "Benzinga",
           "published": "Fri, 11 Dec 2026 21:10:00 GMT"
+        },
+        {
+          "headline": "General Dynamics (GD) Stock Could Trade At A Discount To Fair Value - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEI0TlFXU3N0SVRPMlFLNThkS2szWGs4MnM4dXFrdnBCTE44d1NvWjBvLWtaY3c1NWVEalFjRmRRT2pzSTFVMTZJaU56OEhNUmNxLUt3b0RqM0tySmo5cnBMckoyNEU4TU4wRUpjSlk2blhENk5FM3lVU0VVbUtMRGd0VmZIZEkzcmVGZ29UWjZKQktubzNIaVN3elA?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Wed, 02 Dec 2026 08:00:00 GMT"
         }
       ],
       "earnings": {
@@ -16513,8 +16438,8 @@
         "days_away": 42
       },
       "consensus": {
-        "target_mean": 418.87183,
-        "target_high": 480.0,
+        "target_mean": 415.23544,
+        "target_high": 457.0,
         "target_low": 320.0,
         "recommendation": "buy",
         "num_analysts": 22
@@ -17750,10 +17675,10 @@
           "published": "2026-11-17T14:13:40Z"
         },
         {
-          "headline": "Rush Street Interactive (RSI) Stock Looks Above Fair Value As 197% Run Cools - Yahoo Finance Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVmZkUk1zaXlpZWZacF9jelBreFFmX3Y3SDgtbVI4UmVkN0t0NExaZ2x6N3hfT3NmSURGTDhXVVVnRGpwSFNyeXo4RTk5dGtYNzZVY21zN1NJbU9hRVVrNlpHY3NrV1ZMbkM1cDM0cFloYlNoLVFwcFdIejMwNGt6amJETklIZXJzRFE?oc=5",
-          "source": "Yahoo Finance Singapore",
-          "published": "Wed, 16 Dec 2026 01:13:00 GMT"
+          "headline": "TotalEnergies (ENXTPA:TTE) Stock Still Looks Cheap Despite Its 120% Run - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1ZkTXV2QjdhaHVRNENQMmp4d2gxTlRBSFl2Zl9lNUFLeG94a0NKMW54UlRNd0lWcHFieDJ5RHFTaVI0WlpOTTMwUld1cGdiOGwtX0pvXzhqYUpfVHBqRFpMX0JWR0Rmd1NaeHZscXBZR1BySkZYakVyWHlCZG5JUUVoWC1hdjdpWE9HNHJRWlYyYjczZmpRVUljT29IbjNGb0RR?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Wed, 16 Dec 2026 09:09:42 GMT"
         },
         {
           "headline": "History says this year\u2019s run-up in stocks warrants a 30% plunge in the Nasdaq - Business Insider",
@@ -19273,7 +19198,7 @@
   },
   "idea_queue": {
     "prune_stats": {
-      "dropped_open": 6,
+      "dropped_open": 0,
       "expired_pass": 0
     }
   }
