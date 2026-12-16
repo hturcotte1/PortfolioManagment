@@ -32,11 +32,11 @@ by_failed_signal:
     count: 287
     horizons:
       '5':
-        n_realized: 282
-        n_pending: 5
-        hit_rate: 0.48936170212765956
-        avg_excess_return: -0.013101189006914886
-        avg_forward_return: -0.013439051067267836
+        n_realized: 283
+        n_pending: 4
+        hit_rate: 0.4911660777385159
+        avg_excess_return: -0.01294527671190838
+        avg_forward_return: -0.013415681745639698
       '10':
         n_realized: 267
         n_pending: 20
@@ -95,11 +95,11 @@ overall:
   count: 443
   horizons:
     '5':
-      n_realized: 438
-      n_pending: 5
-      hit_rate: 0.4474885844748858
-      avg_excess_return: -0.018060625578611305
-      avg_forward_return: -0.01907144206731111
+      n_realized: 439
+      n_pending: 4
+      hit_rate: 0.44874715261959
+      avg_excess_return: -0.017948820075061107
+      avg_forward_return: -0.0190435470581521
     '10':
       n_realized: 423
       n_pending: 20

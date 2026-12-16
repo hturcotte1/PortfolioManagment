@@ -18383,14 +18383,14 @@
   benchmark_entry_price: 724.75
   horizons:
     '5':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-16'
+      exit_price: 174.61000061035156
+      benchmark_exit_price: 697.3200073242188
+      forward_return: -0.0068255330465052414
+      benchmark_forward_return: -0.03784752352643153
+      excess_return: 0.03102199047992629
+      hit: true
     '10':
       status: pending
       exit_date: null
