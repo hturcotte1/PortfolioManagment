@@ -32,17 +32,17 @@ by_failed_signal:
     count: 287
     horizons:
       '5':
-        n_realized: 283
-        n_pending: 4
-        hit_rate: 0.4911660777385159
-        avg_excess_return: -0.01294527671190838
-        avg_forward_return: -0.013415681745639698
+        n_realized: 287
+        n_pending: 0
+        hit_rate: 0.4878048780487805
+        avg_excess_return: -0.013309926999872894
+        avg_forward_return: -0.013518803933766569
       '10':
-        n_realized: 267
-        n_pending: 20
-        hit_rate: 0.4344569288389513
-        avg_excess_return: -0.021835764421555184
-        avg_forward_return: -0.02205700488049343
+        n_realized: 272
+        n_pending: 15
+        hit_rate: 0.4375
+        avg_excess_return: -0.020424617975520296
+        avg_forward_return: -0.021211213132907414
       '20':
         n_realized: 262
         n_pending: 25
@@ -95,17 +95,17 @@ overall:
   count: 443
   horizons:
     '5':
-      n_realized: 439
-      n_pending: 4
-      hit_rate: 0.44874715261959
-      avg_excess_return: -0.017948820075061107
-      avg_forward_return: -0.0190435470581521
+      n_realized: 443
+      n_pending: 0
+      hit_rate: 0.4469525959367946
+      avg_excess_return: -0.01813988205969588
+      avg_forward_return: -0.01905953939842831
     '10':
-      n_realized: 423
-      n_pending: 20
-      hit_rate: 0.4326241134751773
-      avg_excess_return: -0.029243353269887737
-      avg_forward_return: -0.030102179513570217
+      n_realized: 428
+      n_pending: 15
+      hit_rate: 0.43457943925233644
+      avg_excess_return: -0.028260012668104677
+      avg_forward_return: -0.029470681316119796
     '20':
       n_realized: 418
       n_pending: 25
