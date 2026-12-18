@@ -17972,14 +17972,14 @@
       excess_return: -0.09730320650951246
       hit: false
     '10':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-18'
+      exit_price: 256.0950012207031
+      benchmark_exit_price: 725.4500122070312
+      forward_return: -0.03796021984577962
+      benchmark_forward_return: -0.005797035017005746
+      excess_return: -0.03216318482877388
+      hit: false
     '20':
       status: pending
       exit_date: null
@@ -18014,14 +18014,14 @@
       excess_return: 0.014635764078688236
       hit: true
     '10':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-18'
+      exit_price: 189.97500610351562
+      benchmark_exit_price: 725.4500122070312
+      forward_return: 0.07680319012256243
+      benchmark_forward_return: -0.005797035017005746
+      excess_return: 0.08260022513956818
+      hit: true
     '20':
       status: pending
       exit_date: null
@@ -18056,14 +18056,14 @@
       excess_return: -0.017633148636453003
       hit: false
     '10':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-18'
+      exit_price: 488.5660095214844
+      benchmark_exit_price: 725.4500122070312
+      forward_return: 0.054113994978494125
+      benchmark_forward_return: -0.005797035017005746
+      excess_return: 0.05991102999549987
+      hit: true
     '20':
       status: pending
       exit_date: null
@@ -18098,14 +18098,14 @@
       excess_return: -0.013463133338789901
       hit: false
     '10':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-18'
+      exit_price: 241.1699981689453
+      benchmark_exit_price: 725.4500122070312
+      forward_return: -0.011091755329798822
+      benchmark_forward_return: -0.005797035017005746
+      excess_return: -0.005294720312793076
+      hit: false
     '20':
       status: pending
       exit_date: null
@@ -18140,14 +18140,14 @@
       excess_return: -0.09865610791148263
       hit: false
     '10':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-18'
+      exit_price: 126.01200103759766
+      benchmark_exit_price: 725.4500122070312
+      forward_return: 0.04909464495446532
+      benchmark_forward_return: -0.005797035017005746
+      excess_return: 0.05489167997147106
+      hit: true
     '20':
       status: pending
       exit_date: null
@@ -18182,14 +18182,14 @@
       excess_return: 0.004062857313012334
       hit: true
     '10':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-18'
+      exit_price: 34.029998779296875
+      benchmark_exit_price: 725.4500122070312
+      forward_return: 0.06310859122345151
+      benchmark_forward_return: -0.005797035017005746
+      excess_return: 0.06890562624045726
+      hit: true
     '20':
       status: pending
       exit_date: null

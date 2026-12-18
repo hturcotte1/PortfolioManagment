@@ -1148,18 +1148,18 @@
     outage: 0
     unknown: 3
 - date: '2026-12-18'
-  candidates_evaluated: 4
+  candidates_evaluated: 3
   cleared_primary: 0
   cleared_insider_promotion: 0
   blocked_by:
-    technical: 3
+    technical: 1
     sector_momentum: 0
     news: 0
     trump: 0
     earnings_window: 0
     correlation_block: 0
-    valuation_block: 0
-    regime: 1
+    valuation_block: 2
+    regime: 0
     soft_veto: 0
     trump_block: 0
   near_miss: []
@@ -1176,7 +1176,7 @@
     unavailable: 0
     not_evaluated: 3
   news:
-    ok: 0
+    ok: 2
     empty: 0
     outage: 0
-    unknown: 3
+    unknown: 1
