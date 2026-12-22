@@ -18350,14 +18350,14 @@
       excess_return: -0.029543926879493886
       hit: false
     '10':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-22'
+      exit_price: 196.09500122070312
+      benchmark_exit_price: 726.0999755859375
+      forward_return: 0.06252883423855618
+      benchmark_forward_return: 0.002402107059420889
+      excess_return: 0.060126727179135295
+      hit: true
     '20':
       status: pending
       exit_date: null
