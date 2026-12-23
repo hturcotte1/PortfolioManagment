@@ -1,40 +1,40 @@
 {
-  "checked_at": "2026-12-22T20:28:40Z",
+  "checked_at": "2026-12-23T00:51:32Z",
   "alerts": [
     {
       "severity": "high",
       "kind": "position_break",
-      "text": "NBIS gapped down -6.0% today"
+      "text": "NBIS gapped down -6.4% today"
     },
     {
       "severity": "high",
       "kind": "position_break",
-      "text": "OKLO gapped down -6.5% today"
+      "text": "OKLO gapped down -6.8% today"
     },
     {
       "severity": "high",
       "kind": "position_break",
-      "text": "IREN gapped down -9.0% today"
+      "text": "IREN gapped down -8.6% today"
     },
     {
       "severity": "high",
       "kind": "position_break",
-      "text": "FPS gapped down -7.2% today"
+      "text": "FPS gapped down -7.8% today"
     },
     {
       "severity": "high",
       "kind": "position_break",
-      "text": "AMAT gapped down -5.7% today"
+      "text": "AMAT gapped down -5.6% today"
     },
     {
       "severity": "low",
       "kind": "watchlist_entry",
-      "text": "XLC at $116.04 - within buy zone of yesterday's breakout setup ($115.78)"
+      "text": "XLC at $116.23 - within buy zone of yesterday's breakout setup ($115.78)"
     },
     {
       "severity": "low",
       "kind": "watchlist_entry",
-      "text": "SHOP at $174.31 - within buy zone of yesterday's breakout setup ($174.38)"
+      "text": "SHOP at $176.01 - within buy zone of yesterday's breakout setup ($174.38)"
     },
     {
       "severity": "med",
@@ -69,11 +69,6 @@
     {
       "severity": "med",
       "kind": "watchlist_entry",
-      "text": "DXCM in entry zone $76.59-$80.23 (plan: stop $71.14, target $92.95, hold 2-3 weeks)"
-    },
-    {
-      "severity": "med",
-      "kind": "watchlist_entry",
       "text": "OKTA in entry zone $219.76-$232.31 (plan: stop $196.23, target $285.64, hold 2-3 weeks)"
     },
     {
@@ -94,17 +89,17 @@
     {
       "severity": "med",
       "kind": "watchlist_entry",
+      "text": "ESTC in entry zone $78.19-$81.03 (plan: stop $72.87, target $93.09, hold 2-3 weeks)"
+    },
+    {
+      "severity": "med",
+      "kind": "watchlist_entry",
       "text": "MSFT in entry zone $452.74-$464.78 (plan: stop $430.17, target $515.94, hold 2-3 weeks)"
     },
     {
       "severity": "med",
       "kind": "watchlist_entry",
       "text": "ZS in entry zone $276.66-$290.69 (plan: stop $250.34, target $350.35, hold 2-3 weeks)"
-    },
-    {
-      "severity": "med",
-      "kind": "watchlist_entry",
-      "text": "XLF in entry zone $54.35-$55.23 (plan: stop $53.04, target $58.29, hold 2-3 weeks)"
     },
     {
       "severity": "med",
@@ -130,11 +125,6 @@
       "severity": "med",
       "kind": "watchlist_entry",
       "text": "VRTX in entry zone $505.68-$519.17 (plan: stop $485.45, target $566.37, hold 2-3 weeks)"
-    },
-    {
-      "severity": "med",
-      "kind": "watchlist_entry",
-      "text": "PYPL in entry zone $54.02-$55.60 (plan: stop $51.65, target $61.13, hold 2-3 weeks)"
     },
     {
       "severity": "med",
@@ -179,6 +169,11 @@
     {
       "severity": "med",
       "kind": "watchlist_entry",
+      "text": "BTBT in entry zone $0.52-$0.58 (plan: stop $0.40, target $0.85, hold 2-3 weeks)"
+    },
+    {
+      "severity": "med",
+      "kind": "watchlist_entry",
       "text": "AVGO in entry zone $388.35-$402.54 (plan: stop $361.75, target $462.84, hold 2-3 weeks)"
     },
     {
@@ -195,11 +190,6 @@
       "severity": "med",
       "kind": "watchlist_entry",
       "text": "SHOP in entry zone $171.69-$178.86 (plan: stop $158.25, target $209.33, hold 2-3 weeks)"
-    },
-    {
-      "severity": "med",
-      "kind": "watchlist_entry",
-      "text": "MSTR in entry zone $56.19-$60.83 (plan: stop $47.49, target $80.55, hold 2-3 weeks)"
     },
     {
       "severity": "med",
@@ -269,62 +259,54 @@
     {
       "severity": "med",
       "kind": "watchlist_entry",
-      "text": "ACHR in entry zone $2.91-$3.07 (plan: stop $2.60, target $3.77, hold 1-3 weeks)"
-    },
-    {
-      "severity": "med",
-      "kind": "watchlist_entry",
       "text": "IWM in entry zone $263.43-$266.99 (plan: stop $256.74, target $282.15, hold 2-3 weeks)"
     }
   ],
   "fired_plans": {
-    "ABNB|205.31": "2026-12-22",
-    "CRWD|314.74": "2026-12-22",
-    "NET|495.17": "2026-12-22",
-    "AAPL|367.1": "2026-12-22",
-    "FTNT|241.52": "2026-12-22",
-    "QLYS|294.7": "2026-12-22",
-    "DXCM|92.95": "2026-12-22",
-    "OKTA|285.64": "2026-12-22",
-    "V|468.99": "2026-12-22",
-    "S|41.96": "2026-12-22",
-    "RBRK|177.64": "2026-12-22",
-    "MSFT|515.94": "2026-12-22",
-    "ZS|350.35": "2026-12-22",
-    "XLF|58.29": "2026-12-22",
-    "LLY|1440.14": "2026-12-22",
-    "DIA|523.46": "2026-12-22",
-    "BRK-B|616.49": "2026-12-22",
-    "TOST|38.3": "2026-12-22",
-    "VRTX|566.37": "2026-12-22",
-    "PYPL|61.13": "2026-12-22",
-    "COST|1118.68": "2026-12-22",
-    "HUT|77.71": "2026-12-22",
-    "JOBY|4.73": "2026-12-22",
-    "SPGI|509.07": "2026-12-22",
-    "NU|15.15": "2026-12-22",
-    "PANW|598.77": "2026-12-22",
-    "XLE|66.1": "2026-12-22",
-    "WULF|14.36": "2026-12-22",
-    "AVGO|462.84": "2026-12-22",
-    "ORCL|143.97": "2026-12-22",
-    "CEG|325.97": "2026-12-22",
-    "SHOP|209.33": "2026-12-22",
-    "MSTR|80.55": "2026-12-22",
-    "GE|385.52": "2026-12-22",
-    "AFRM|79.29": "2026-12-22",
-    "UEC|6.95": "2026-12-22",
-    "WDAY|185.75": "2026-12-22",
-    "KLAC|171.99": "2026-12-22",
-    "NVDA|167.29": "2026-12-22",
-    "RXRX|3.95": "2026-12-22",
-    "RDDT|132.26": "2026-12-22",
-    "KTOS|40.87": "2026-12-22",
-    "BWXT|156.32": "2026-12-22",
-    "XLV|189.12": "2026-12-22",
-    "VST|172.45": "2026-12-22",
-    "XLC|124.98": "2026-12-22",
-    "ACHR|3.77": "2026-12-22",
-    "IWM|282.15": "2026-12-22"
+    "ABNB|205.31": "2026-12-23",
+    "CRWD|314.74": "2026-12-23",
+    "NET|495.17": "2026-12-23",
+    "AAPL|367.1": "2026-12-23",
+    "FTNT|241.52": "2026-12-23",
+    "QLYS|294.7": "2026-12-23",
+    "OKTA|285.64": "2026-12-23",
+    "V|468.99": "2026-12-23",
+    "S|41.96": "2026-12-23",
+    "RBRK|177.64": "2026-12-23",
+    "ESTC|93.09": "2026-12-23",
+    "MSFT|515.94": "2026-12-23",
+    "ZS|350.35": "2026-12-23",
+    "LLY|1440.14": "2026-12-23",
+    "DIA|523.46": "2026-12-23",
+    "BRK-B|616.49": "2026-12-23",
+    "TOST|38.3": "2026-12-23",
+    "VRTX|566.37": "2026-12-23",
+    "COST|1118.68": "2026-12-23",
+    "HUT|77.71": "2026-12-23",
+    "JOBY|4.73": "2026-12-23",
+    "SPGI|509.07": "2026-12-23",
+    "NU|15.15": "2026-12-23",
+    "PANW|598.77": "2026-12-23",
+    "XLE|66.1": "2026-12-23",
+    "WULF|14.36": "2026-12-23",
+    "BTBT|0.85": "2026-12-23",
+    "AVGO|462.84": "2026-12-23",
+    "ORCL|143.97": "2026-12-23",
+    "CEG|325.97": "2026-12-23",
+    "SHOP|209.33": "2026-12-23",
+    "GE|385.52": "2026-12-23",
+    "AFRM|79.29": "2026-12-23",
+    "UEC|6.95": "2026-12-23",
+    "WDAY|185.75": "2026-12-23",
+    "KLAC|171.99": "2026-12-23",
+    "NVDA|167.29": "2026-12-23",
+    "RXRX|3.95": "2026-12-23",
+    "RDDT|132.26": "2026-12-23",
+    "KTOS|40.87": "2026-12-23",
+    "BWXT|156.32": "2026-12-23",
+    "XLV|189.12": "2026-12-23",
+    "VST|172.45": "2026-12-23",
+    "XLC|124.98": "2026-12-23",
+    "IWM|282.15": "2026-12-23"
   }
 }
