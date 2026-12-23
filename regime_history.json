@@ -1,11 +1,5 @@
 [
 {
-"date": "2026-09-02",
-"regime": "risk_on",
-"confidence": 1,
-"breadth_pct": 60.0
-},
-{
 "date": "2026-09-03",
 "regime": "risk_on",
 "confidence": 2,
@@ -538,5 +532,11 @@
 "regime": "chop",
 "confidence": 1,
 "breadth_pct": 40.0
+},
+{
+"date": "2026-12-23",
+"regime": "chop",
+"confidence": 1,
+"breadth_pct": 38.0
 }
 ]
