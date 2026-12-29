@@ -18593,14 +18593,14 @@
   benchmark_entry_price: 730.6599731445312
   horizons:
     '5':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-29'
+      exit_price: 150.30999755859375
+      benchmark_exit_price: 734.8599853515625
+      forward_return: 0.07950295625328142
+      benchmark_forward_return: 0.0057482445479471326
+      excess_return: 0.07375471170533429
+      hit: true
     '10':
       status: pending
       exit_date: null
@@ -18635,14 +18635,14 @@
   benchmark_entry_price: 730.6599731445312
   horizons:
     '5':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-29'
+      exit_price: 383.8349914550781
+      benchmark_exit_price: 734.8599853515625
+      forward_return: -0.026898593396112114
+      benchmark_forward_return: 0.0057482445479471326
+      excess_return: -0.032646837944059245
+      hit: false
     '10':
       status: pending
       exit_date: null
