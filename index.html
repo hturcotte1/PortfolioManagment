@@ -19,7 +19,7 @@
 <body class="min-h-screen">
   <nav class="px-6 py-3 border-b border-[#1f2a44] flex items-center gap-4">
     <a href="index.html" class="text-sm font-semibold text-slate-200">Portfolio Advisor</a>
-    <div class="ml-auto text-[10px] text-slate-500">2026-12-30 02:54 UTC</div>
+    <div class="ml-auto text-[10px] text-slate-500">2026-12-30 18:47 UTC</div>
   </nav>
   <main class="p-6 max-w-7xl mx-auto">
     
@@ -42,38 +42,38 @@
 
 
 
-<div class="card rounded-lg p-3 mb-3 border-l-4 border-l-emerald-500">
+<div class="card rounded-lg p-3 mb-3 border-l-4 border-l-slate-500">
   <div class="flex items-baseline justify-between">
     <div class="text-sm">
       <span class="text-slate-400 uppercase tracking-widest text-xs">Market Regime</span>
-      <span class="font-bold text-emerald-300 ml-2">RISK-ON</span>
+      <span class="font-bold text-slate-300 ml-2">CHOP</span>
       <span class="text-xs text-slate-500 ml-1">confidence 1/3</span>
     </div>
   </div>
-  <div class="text-xs text-slate-400 mt-1">Risk-on - trend up, participation broad (VIX 15.6, breadth 46%) [confidence 1/3]</div>
+  <div class="text-xs text-slate-400 mt-1">Chop - range-bound, mixed signals (VIX 16.7, breadth 36%) [confidence 1/3]</div>
   
   <details class="mt-2 text-xs">
     <summary class="cursor-pointer text-slate-500 hover:text-slate-300 select-none">Regime factors</summary>
     <ul class="mt-1 space-y-0.5 text-slate-400">
       
-      <li>spy above sma50: <span class="text-slate-300">True</span></li>
+      <li>spy above sma50: <span class="text-slate-300">False</span></li>
       
-      <li>spy above sma200: <span class="text-slate-300">True</span></li>
+      <li>spy above sma200: <span class="text-slate-300">False</span></li>
       
-      <li>spy stacked up: <span class="text-slate-300">True</span></li>
+      <li>spy stacked up: <span class="text-slate-300">False</span></li>
       
-      <li>vix level: <span class="text-slate-300">15.550000190734863</span></li>
+      <li>vix level: <span class="text-slate-300">16.709999084472656</span></li>
       
-      <li>vix change 5d pct: <span class="text-slate-300">-8.5294106427361</span></li>
+      <li>vix change 5d pct: <span class="text-slate-300">-3.6887682012999212</span></li>
       
       <li>hyg ief trend: <span class="text-slate-300">flat</span></li>
       
-      <li>breadth pct: <span class="text-slate-300">46.0</span></li>
+      <li>breadth pct: <span class="text-slate-300">36.0</span></li>
       
       <li>spy range bound 10d: <span class="text-slate-300">False</span></li>
       
       
-      <li>regime scores: <span class="text-slate-300">{&#39;risk_on&#39;: 0.5, &#39;risk_off&#39;: 0.33, &#39;chop&#39;: 0.5, &#39;breakdown&#39;: 0.0}</span></li>
+      <li>regime scores: <span class="text-slate-300">{&#39;risk_on&#39;: 0.25, &#39;risk_off&#39;: 0.0, &#39;chop&#39;: 0.0, &#39;breakdown&#39;: 0.25}</span></li>
       
     </ul>
   </details>
@@ -81,6 +81,10 @@
 </div>
 
 
+
+<div class="px-4 py-2 mb-3 rounded bg-rose-950/50 border border-rose-700 text-rose-100 text-sm font-semibold">
+  Chop regime - gate tightened, insider promotion disabled.
+</div>
 
 
 
@@ -94,21 +98,21 @@
   <div class="text-xs text-slate-500 text-center mb-4 space-y-0.5">
     <div class="uppercase tracking-widest text-[10px] text-slate-600">Gate status</div>
     
-    <div>Evaluated 1 candidate. None reached 2-of-3.</div>
+    <div>Evaluated 4 candidates. None reached 2-of-3.</div>
     
     
     
     
     
     
-    <div>30-day: 1 cleared, 22 reached 2-of-3, top blocker = sector momentum (45.5%).</div>
+    <div>30-day: 1 cleared, 22 reached 2-of-3, top blocker = sector momentum (44.3%).</div>
     
   </div>
   
 
 
 
-<div class="text-center text-xs text-slate-400 mb-4">SPX -0.34%, VIX 15.6, Energy leads +0.4%.</div>
+<div class="text-center text-xs text-slate-400 mb-4">SPX -0.88%, VIX 16.7, Healthcare leads -0.4%.</div>
 
 
 
@@ -119,13 +123,13 @@
   <div class="text-xs text-slate-400 uppercase tracking-widest mb-2">Watching</div>
   <ul class="text-sm space-y-1">
   
-    <li class="text-slate-300">- XLY - watching for pullback entry</li>
+    <li class="text-slate-300">- SPGI - watching for pullback entry</li>
   
     <li class="text-slate-300">- URI - watching for pullback entry</li>
   
-    <li class="text-slate-300">- LYFT - watching SMA50 hold</li>
+    <li class="text-slate-300">- AAPL - watching SMA50 hold</li>
   
-    <li class="text-slate-300">- LLY - watching SMA50 hold</li>
+    <li class="text-slate-300">- PYPL - watching SMA50 hold</li>
   
     <li class="text-slate-300">- TENB - fresh 52w high, waiting for retest</li>
   
@@ -155,56 +159,56 @@
   
     <div class="border-l-2 border-l-slate-700 pl-3">
       <div class="flex items-baseline gap-2 flex-wrap">
-        <a href="ticker/MRNA.html" class="text-sm font-semibold text-slate-300 tlink">MRNA</a>
-        <span class="text-[11px] text-slate-500">Momentum + theme fit + news -- 3 independent signals</span>
+        <a href="ticker/RBRK.html" class="text-sm font-semibold text-slate-300 tlink">RBRK</a>
+        <span class="text-[11px] text-slate-500">Momentum + news -- 2 independent signals</span>
       </div>
       
       
       <div class="grid grid-cols-4 gap-1 text-[11px] mt-1 mb-1">
-        <div><div class="text-slate-600">Entry</div><div class="text-slate-400">$245.12 - $260.80</div></div>
-        <div><div class="text-slate-600">Stop</div><div class="text-slate-400">$215.71</div></div>
-        <div><div class="text-slate-600">Target</div><div class="text-slate-400">$327.46</div></div>
+        <div><div class="text-slate-600">Entry</div><div class="text-slate-400">$163.63 - $169.99</div></div>
+        <div><div class="text-slate-600">Stop</div><div class="text-slate-400">$151.71</div></div>
+        <div><div class="text-slate-600">Target</div><div class="text-slate-400">$197.01</div></div>
         <div><div class="text-slate-600">Hold</div><div class="text-slate-400">2-3 weeks</div></div>
       </div>
       
       <a class="text-[11px] text-sky-500/70 hover:underline" target="_blank" rel="noopener"
-         href="https://github.com/hturcotte1/PortfolioManagment/issues/new?template=idea-action.yml&amp;title=Idea+MRNA&amp;ticker=MRNA">Give a verdict &rarr;</a>
+         href="https://github.com/hturcotte1/PortfolioManagment/issues/new?template=idea-action.yml&amp;title=Idea+RBRK&amp;ticker=RBRK">Give a verdict &rarr;</a>
     </div>
   
     <div class="border-l-2 border-l-slate-700 pl-3">
       <div class="flex items-baseline gap-2 flex-wrap">
-        <a href="ticker/XLY.html" class="text-sm font-semibold text-slate-300 tlink">XLY</a>
-        <span class="text-[11px] text-slate-500">Momentum + theme fit -- 2 independent signals</span>
+        <a href="ticker/S.html" class="text-sm font-semibold text-slate-300 tlink">S</a>
+        <span class="text-[11px] text-slate-500">Momentum + news -- 2 independent signals</span>
       </div>
       
       
       <div class="grid grid-cols-4 gap-1 text-[11px] mt-1 mb-1">
-        <div><div class="text-slate-600">Entry</div><div class="text-slate-400">$117.98 - $119.39</div></div>
-        <div><div class="text-slate-600">Stop</div><div class="text-slate-400">$115.35</div></div>
-        <div><div class="text-slate-600">Target</div><div class="text-slate-400">$125.36</div></div>
+        <div><div class="text-slate-600">Entry</div><div class="text-slate-400">$39.88 - $41.29</div></div>
+        <div><div class="text-slate-600">Stop</div><div class="text-slate-400">$37.25</div></div>
+        <div><div class="text-slate-600">Target</div><div class="text-slate-400">$47.26</div></div>
         <div><div class="text-slate-600">Hold</div><div class="text-slate-400">2-3 weeks</div></div>
       </div>
       
       <a class="text-[11px] text-sky-500/70 hover:underline" target="_blank" rel="noopener"
-         href="https://github.com/hturcotte1/PortfolioManagment/issues/new?template=idea-action.yml&amp;title=Idea+XLY&amp;ticker=XLY">Give a verdict &rarr;</a>
+         href="https://github.com/hturcotte1/PortfolioManagment/issues/new?template=idea-action.yml&amp;title=Idea+S&amp;ticker=S">Give a verdict &rarr;</a>
     </div>
   
     <div class="border-l-2 border-l-slate-700 pl-3">
       <div class="flex items-baseline gap-2 flex-wrap">
-        <a href="ticker/URI.html" class="text-sm font-semibold text-slate-300 tlink">URI</a>
-        <span class="text-[11px] text-slate-500">Momentum + theme fit -- 2 independent signals</span>
+        <a href="ticker/ABNB.html" class="text-sm font-semibold text-slate-300 tlink">ABNB</a>
+        <span class="text-[11px] text-slate-500">Pullback + theme fit -- 2 independent signals</span>
       </div>
       
       
       <div class="grid grid-cols-4 gap-1 text-[11px] mt-1 mb-1">
-        <div><div class="text-slate-600">Entry</div><div class="text-slate-400">$1120.99 - $1149.57</div></div>
-        <div><div class="text-slate-600">Stop</div><div class="text-slate-400">$1067.40</div></div>
-        <div><div class="text-slate-600">Target</div><div class="text-slate-400">$1271.04</div></div>
+        <div><div class="text-slate-600">Entry</div><div class="text-slate-400">$177.32 - $181.84</div></div>
+        <div><div class="text-slate-600">Stop</div><div class="text-slate-400">$170.53</div></div>
+        <div><div class="text-slate-600">Target</div><div class="text-slate-400">$197.68</div></div>
         <div><div class="text-slate-600">Hold</div><div class="text-slate-400">2-3 weeks</div></div>
       </div>
       
       <a class="text-[11px] text-sky-500/70 hover:underline" target="_blank" rel="noopener"
-         href="https://github.com/hturcotte1/PortfolioManagment/issues/new?template=idea-action.yml&amp;title=Idea+URI&amp;ticker=URI">Give a verdict &rarr;</a>
+         href="https://github.com/hturcotte1/PortfolioManagment/issues/new?template=idea-action.yml&amp;title=Idea+ABNB&amp;ticker=ABNB">Give a verdict &rarr;</a>
     </div>
   
   </div>

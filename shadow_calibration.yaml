@@ -44,11 +44,11 @@ by_failed_signal:
         avg_excess_return: -0.01631704430715263
         avg_forward_return: -0.01627162113238731
       '20':
-        n_realized: 262
-        n_pending: 25
-        hit_rate: 0.40076335877862596
-        avg_excess_return: -0.03995530865525737
-        avg_forward_return: -0.0452744234425247
+        n_realized: 267
+        n_pending: 20
+        hit_rate: 0.40823970037453183
+        avg_excess_return: -0.03589582669388364
+        avg_forward_return: -0.041352122325826475
   trump_endorse:
     count: 14
     horizons:
@@ -107,11 +107,11 @@ overall:
       avg_excess_return: -0.02533359153218981
       avg_forward_return: -0.025990873354725986
     '20':
-      n_realized: 418
-      n_pending: 28
-      hit_rate: 0.38516746411483255
-      avg_excess_return: -0.05045395743694636
-      avg_forward_return: -0.055219849696300956
+      n_realized: 423
+      n_pending: 23
+      hit_rate: 0.3900709219858156
+      avg_excess_return: -0.04776749188707582
+      avg_forward_return: -0.052626512747300236
 trump:
   count: 14
   by_valence:

@@ -17561,14 +17561,14 @@
       excess_return: 0.05248621847151304
       hit: true
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-30'
+      exit_price: 276.0
+      benchmark_exit_price: 729.7050170898438
+      forward_return: 0.1847018867400554
+      benchmark_forward_return: -0.01264457189294051
+      excess_return: 0.1973464586329959
+      hit: true
   last_updated: '2026-12-30'
 - ticker: LRCX
   miss_date: '2026-12-01'
@@ -17603,14 +17603,14 @@
       excess_return: -0.09754960252570795
       hit: false
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-30'
+      exit_price: 175.81500244140625
+      benchmark_exit_price: 729.7050170898438
+      forward_return: -0.15122620952275437
+      benchmark_forward_return: -0.01264457189294051
+      excess_return: -0.13858163762981385
+      hit: false
   last_updated: '2026-12-30'
 - ticker: NET
   miss_date: '2026-12-01'
@@ -17645,14 +17645,14 @@
       excess_return: 0.054867093119434565
       hit: true
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-30'
+      exit_price: 420.4849853515625
+      benchmark_exit_price: 729.7050170898438
+      forward_return: 0.26461649729793235
+      benchmark_forward_return: -0.01264457189294051
+      excess_return: 0.27726106919087284
+      hit: true
   last_updated: '2026-12-30'
 - ticker: PANW
   miss_date: '2026-12-01'
@@ -17687,14 +17687,14 @@
       excess_return: 0.1678416600181041
       hit: true
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-30'
+      exit_price: 527.4500732421875
+      benchmark_exit_price: 729.7050170898438
+      forward_return: 0.3266847687835049
+      benchmark_forward_return: -0.01264457189294051
+      excess_return: 0.3393293406764454
+      hit: true
   last_updated: '2026-12-30'
 - ticker: ZS
   miss_date: '2026-12-01'
@@ -17729,14 +17729,14 @@
       excess_return: 0.059158456716092815
       hit: true
     '20':
-      status: pending
-      exit_date: null
-      exit_price: null
-      benchmark_exit_price: null
-      forward_return: null
-      benchmark_forward_return: null
-      excess_return: null
-      hit: null
+      status: realized
+      exit_date: '2026-12-30'
+      exit_price: 308.463623046875
+      benchmark_exit_price: 729.7050170898438
+      forward_return: 0.19610533764706162
+      benchmark_forward_return: -0.01264457189294051
+      excess_return: 0.20874990954000214
+      hit: true
   last_updated: '2026-12-30'
 - ticker: FTNT
   miss_date: '2026-12-03'
