@@ -1132,7 +1132,7 @@
     outage: 0
     unknown: 4
 - date: '2026-12-31'
-  candidates_evaluated: 4
+  candidates_evaluated: 5
   cleared_primary: 0
   cleared_insider_promotion: 0
   blocked_by:
@@ -1143,7 +1143,7 @@
     earnings_window: 0
     correlation_block: 0
     valuation_block: 0
-    regime: 0
+    regime: 1
     soft_veto: 0
     trump_block: 0
   near_miss: []
