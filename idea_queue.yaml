@@ -41,19 +41,28 @@
 - ticker: AMD
   idea_id: dc1b9b4b
   first_seen: '2026-05-21'
-  last_seen: '2026-12-30'
-  last_rank: 29
-  last_score: 1.8
-  last_why: Theme fit signal
+  last_seen: '2027-01-01'
+  last_rank: 16
+  last_score: 2.0
+  last_why: Momentum signal
   verdict: open
   verdict_at: null
   user_note: null
-  swing_plan: null
+  swing_plan:
+    entry_low: 445.77
+    entry_high: 471.52
+    entry_zone: $445.77 - $471.52
+    stop: 407.15
+    stop_pct: -11.2
+    target: 561.63
+    target_pct: 22.5
+    reward_risk: 2.0
+    hold_window: 2-3 weeks
 - ticker: CRWD
   idea_id: 6539c7c4
   first_seen: '2026-05-21'
   last_seen: '2027-01-01'
-  last_rank: 11
+  last_rank: 9
   last_score: 2.4
   last_why: Theme fit signal
   verdict: open
@@ -79,13 +88,13 @@
   last_score: 2.0
   last_why: Momentum signal
   swing_plan:
-    entry_low: 335.12
-    entry_high: 341.19
-    entry_zone: $335.12 - $341.19
-    stop: 326.02
-    stop_pct: -3.6
-    target: 362.42
-    target_pct: 7.2
+    entry_low: 332.83
+    entry_high: 338.45
+    entry_zone: $332.83 - $338.45
+    stop: 324.4
+    stop_pct: -3.3
+    target: 358.12
+    target_pct: 6.7
     reward_risk: 2.0
     hold_window: 2-3 weeks
   verdict: open
@@ -156,17 +165,17 @@
 - ticker: V
   idea_id: c9ee5681
   first_seen: '2026-06-26'
-  last_seen: '2026-12-31'
-  last_rank: 5
-  last_score: 5.59
-  last_why: Momentum & Theme fit -- 2 signals aligned
+  last_seen: '2027-01-01'
+  last_rank: 7
+  last_score: 2.5
+  last_why: Momentum signal
   swing_plan:
-    entry_low: 432.82
-    entry_high: 438.13
-    entry_zone: $432.82 - $438.13
-    stop: 422.85
+    entry_low: 432.25
+    entry_high: 437.56
+    entry_zone: $432.25 - $437.56
+    stop: 422.28
     stop_pct: -2.9
-    target: 460.73
+    target: 460.15
     target_pct: 5.8
     reward_risk: 2.0
     hold_window: 2-3 weeks
@@ -197,7 +206,7 @@
   idea_id: 02aa629c
   first_seen: '2026-06-29'
   last_seen: '2027-01-01'
-  last_rank: 22
+  last_rank: 23
   last_score: 2.0
   last_why: Momentum signal
   swing_plan:
@@ -217,7 +226,7 @@
   idea_id: 7f034043
   first_seen: '2026-07-10'
   last_seen: '2027-01-01'
-  last_rank: 8
+  last_rank: 6
   last_score: 3.5
   last_why: Momentum signal
   swing_plan:
@@ -277,19 +286,10 @@
   idea_id: 83125cc8
   first_seen: '2026-07-30'
   last_seen: '2027-01-01'
-  last_rank: 9
-  last_score: 2.5
-  last_why: Momentum signal
-  swing_plan:
-    entry_low: 673.33
-    entry_high: 681.83
-    entry_zone: $673.33 - $681.83
-    stop: 657.39
-    stop_pct: -3.0
-    target: 717.96
-    target_pct: 6.0
-    reward_risk: 2.0
-    hold_window: 2-3 weeks
+  last_rank: 10
+  last_score: 2.4
+  last_why: Theme fit signal
+  swing_plan: null
   verdict: open
   verdict_at: null
   user_note: null
@@ -337,7 +337,7 @@
   idea_id: a31c4739
   first_seen: '2026-09-10'
   last_seen: '2027-01-01'
-  last_rank: 24
+  last_rank: 25
   last_score: 2.0
   last_why: Momentum signal
   swing_plan: null
@@ -368,7 +368,7 @@
   idea_id: cb371c93
   first_seen: '2026-09-18'
   last_seen: '2027-01-01'
-  last_rank: 18
+  last_rank: 19
   last_score: 2.0
   last_why: Momentum signal
   swing_plan:
@@ -388,17 +388,17 @@
   idea_id: 5c78664e
   first_seen: '2026-09-24'
   last_seen: '2027-01-01'
-  last_rank: 19
+  last_rank: 21
   last_score: 2.0
   last_why: Momentum signal
   swing_plan:
-    entry_low: 54.87
-    entry_high: 55.57
-    entry_zone: $54.87 - $55.57
-    stop: 53.82
-    stop_pct: -2.5
-    target: 58.02
-    target_pct: 5.1
+    entry_low: 54.39
+    entry_high: 55.03
+    entry_zone: $54.39 - $55.03
+    stop: 53.44
+    stop_pct: -2.3
+    target: 57.25
+    target_pct: 4.6
     reward_risk: 2.0
     hold_window: 2-3 weeks
   verdict: open
@@ -468,7 +468,7 @@
   idea_id: babbb87b
   first_seen: '2026-10-07'
   last_seen: '2027-01-01'
-  last_rank: 23
+  last_rank: 24
   last_score: 2.0
   last_why: Momentum signal
   swing_plan: null
@@ -510,7 +510,7 @@
   idea_id: f3304a81
   first_seen: '2026-10-15'
   last_seen: '2027-01-01'
-  last_rank: 17
+  last_rank: 18
   last_score: 2.0
   last_why: Momentum signal
   swing_plan:
@@ -530,7 +530,7 @@
   idea_id: 5dcca286
   first_seen: '2026-10-19'
   last_seen: '2027-01-01'
-  last_rank: 6
+  last_rank: 5
   last_score: 6.37
   last_why: Momentum & Theme fit -- 2 signals aligned
   swing_plan:
@@ -590,7 +590,7 @@
   idea_id: 8a541958
   first_seen: '2026-10-26'
   last_seen: '2027-01-01'
-  last_rank: 16
+  last_rank: 17
   last_score: 2.0
   last_why: Momentum signal
   swing_plan:
@@ -610,17 +610,17 @@
   idea_id: 75fde9af
   first_seen: '2026-11-03'
   last_seen: '2027-01-01'
-  last_rank: 29
-  last_score: 1.0
+  last_rank: 20
+  last_score: 2.0
   last_why: Momentum signal
   swing_plan:
-    entry_low: 1047.4
-    entry_high: 1060.26
-    entry_zone: $1047.40 - $1060.26
-    stop: 1023.31
-    stop_pct: -2.9
-    target: 1114.87
-    target_pct: 5.8
+    entry_low: 1039.01
+    entry_high: 1054.46
+    entry_zone: $1039.01 - $1054.46
+    stop: 1015.84
+    stop_pct: -3.0
+    target: 1108.53
+    target_pct: 5.9
     reward_risk: 2.0
     hold_window: 2-3 weeks
   verdict: open
@@ -821,7 +821,7 @@
   idea_id: ebccc602
   first_seen: '2026-11-27'
   last_seen: '2027-01-01'
-  last_rank: 10
+  last_rank: 8
   last_score: 2.4
   last_why: Theme fit signal
   swing_plan: null
@@ -1014,19 +1014,10 @@
   idea_id: 73f8f26b
   first_seen: '2026-12-10'
   last_seen: '2027-01-01'
-  last_rank: 7
-  last_score: 5.72
-  last_why: Momentum & Theme fit -- 2 signals aligned
-  swing_plan:
-    entry_low: 35.72
-    entry_high: 36.95
-    entry_zone: $35.72 - $36.95
-    stop: 33.88
-    stop_pct: -6.8
-    target: 41.24
-    target_pct: 13.5
-    reward_risk: 2.0
-    hold_window: 2-3 weeks
+  last_rank: 11
+  last_score: 2.4
+  last_why: Theme fit signal
+  swing_plan: null
   verdict: open
   verdict_at: null
   user_note: null
@@ -1034,7 +1025,7 @@
   idea_id: f2e1c7fa
   first_seen: '2026-12-10'
   last_seen: '2027-01-01'
-  last_rank: 5
+  last_rank: 4
   last_score: 6.37
   last_why: Momentum & Theme fit -- 2 signals aligned
   swing_plan:
@@ -1134,19 +1125,10 @@
   idea_id: '78414175'
   first_seen: '2026-12-12'
   last_seen: '2027-01-01'
-  last_rank: 4
-  last_score: 6.37
-  last_why: Momentum & Theme fit -- 2 signals aligned
-  swing_plan:
-    entry_low: 348.79
-    entry_high: 355.83
-    entry_zone: $348.79 - $355.83
-    stop: 335.59
-    stop_pct: -4.7
-    target: 385.75
-    target_pct: 9.5
-    reward_risk: 2.0
-    hold_window: 2-3 weeks
+  last_rank: 14
+  last_score: 2.4
+  last_why: Theme fit signal
+  swing_plan: null
   verdict: open
   verdict_at: null
   user_note: null
@@ -1613,17 +1595,17 @@
 - ticker: XLV
   idea_id: 923e59b6
   first_seen: '2026-12-21'
-  last_seen: '2026-12-31'
-  last_rank: 21
+  last_seen: '2027-01-01'
+  last_rank: 22
   last_score: 2.0
   last_why: Momentum signal
   swing_plan:
-    entry_low: 177.23
-    entry_high: 179.49
-    entry_zone: $177.23 - $179.49
-    stop: 173.83
+    entry_low: 177.85
+    entry_high: 180.11
+    entry_zone: $177.85 - $180.11
+    stop: 174.45
     stop_pct: -2.5
-    target: 187.42
+    target: 188.04
     target_pct: 5.1
     reward_risk: 2.0
     hold_window: 2-3 weeks
