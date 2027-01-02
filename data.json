@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 19:13 UTC",
+  "generated_at": "2027-01-02 02:54 UTC",
   "diagnostics": {
     "stooq": "no data",
     "yahoo_chart": "ok (251 rows, last close $703.13)",
@@ -43,7 +43,7 @@
     {
       "model": "openai/gpt-4o-mini",
       "tag": "news_classify",
-      "prompt_chars": 2146,
+      "prompt_chars": 2109,
       "status": 200,
       "kind": "parse_error",
       "msg": "Expecting value: line 1 column 1 (char 0)",
@@ -52,7 +52,7 @@
     {
       "model": "openai/gpt-4o-mini",
       "tag": "news_classify",
-      "prompt_chars": 2308,
+      "prompt_chars": 2177,
       "status": 200,
       "kind": "parse_error",
       "msg": "Expecting value: line 1 column 1 (char 0)",
@@ -70,7 +70,7 @@
     {
       "model": "openai/gpt-4o-mini",
       "tag": "news_classify",
-      "prompt_chars": 2315,
+      "prompt_chars": 2325,
       "status": 200,
       "kind": "parse_error",
       "msg": "Expecting value: line 1 column 1 (char 0)",
@@ -335,17 +335,17 @@
   "headlines": [
     {
       "source": "CNBC",
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "published": "Sat, 02 Jan 2027 01:47:44 GMT",
+      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets."
+    },
+    {
+      "source": "CNBC",
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
       "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
       "published": "Fri, 01 Jan 2027 17:22:10 GMT",
       "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements."
-    },
-    {
-      "source": "CNBC",
-      "title": "Trump hikes Canada auto tariffs to 35%",
-      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-      "published": "Thu, 31 Dec 2026 23:22:08 GMT",
-      "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security."
     },
     {
       "source": "CNBC",
@@ -356,10 +356,10 @@
     },
     {
       "source": "CNBC",
-      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "published": "Fri, 01 Jan 2027 08:05:30 GMT",
-      "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027"
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "published": "Thu, 31 Dec 2026 23:22:08 GMT",
+      "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security."
     },
     {
       "source": "CNBC",
@@ -370,10 +370,10 @@
     },
     {
       "source": "CNBC",
-      "title": "Energy investing outlook for 2027: Four themes to watch",
-      "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-      "published": "Thu, 31 Dec 2026 17:02:05 GMT",
-      "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts\u2019 median price targets."
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "published": "Thu, 31 Dec 2026 06:00:01 GMT",
+      "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test."
     },
     {
       "source": "CNBC markets",
@@ -419,17 +419,24 @@
     },
     {
       "source": "MarketWatch",
-      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-      "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-      "published": "Fri, 01 Jan 2027 18:04:00 GMT",
-      "summary": "January can be a good time for investors to get healthy discounts on quality stocks"
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "published": "Sat, 02 Jan 2027 02:26:00 GMT",
+      "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year\u2019s Day holiday."
     },
     {
       "source": "MarketWatch",
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
       "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-      "published": "Fri, 01 Jan 2027 18:04:00 GMT",
+      "published": "Fri, 01 Jan 2027 20:30:00 GMT",
       "summary": "\u201cAfter we married, we both started saving for retirement.\u201d"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 18:04:00 GMT",
+      "summary": "January can be a good time for investors to get healthy discounts on quality stocks"
     },
     {
       "source": "MarketWatch",
@@ -453,11 +460,11 @@
       "summary": "\u201cThis is a luxury problem, I know.\u201d"
     },
     {
-      "source": "MarketWatch",
-      "title": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
-      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-      "published": "Fri, 01 Jan 2027 17:15:00 GMT",
-      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance."
+      "source": "Seeking Alpha",
+      "title": "U.S., Israel launch joint strikes on Iran",
+      "url": "https://seekingalpha.com/news/4687971-us-israel-launch-joint-strikes-on-iran?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "published": "Fri, 01 Jan 2027 18:52:43 -0500",
+      "summary": ""
     },
     {
       "source": "Seeking Alpha",
@@ -492,13 +499,6 @@
       "title": "Stocks are a cushion, not a spending spree, Fed economist finds",
       "url": "https://seekingalpha.com/news/4687834-stocks-are-a-cushion-not-a-spending-spree-fed-economist-finds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "published": "Fri, 01 Jan 2027 09:00:43 -0500",
-      "summary": ""
-    },
-    {
-      "source": "Seeking Alpha",
-      "title": "Geely Auto sets full-year sales target of 3.5M vehicles for FY 2027",
-      "url": "https://seekingalpha.com/news/4687949-geely-auto-sets-full-year-sales-target-of-35m-vehicles-for-fy-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "published": "Fri, 01 Jan 2027 07:31:16 -0500",
       "summary": ""
     }
   ],
@@ -2460,7 +2460,7 @@
       "AMD - watching SMA50 hold",
       "S - fresh 52w high, waiting for retest"
     ],
-    "generated_for": "2027-01-01",
+    "generated_for": "2027-01-02",
     "regime_banner": "Chop regime - gate tightened, insider promotion disabled.",
     "regime": {
       "regime": "chop",
@@ -2484,7 +2484,7 @@
       "summary": "Chop - range-bound, mixed signals (VIX 17.7, breadth 38%) [confidence 1/3]"
     },
     "telemetry": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "candidates_evaluated": 6,
       "cleared_primary": 0,
       "cleared_insider_promotion": 0,
@@ -2500,19 +2500,7 @@
         "soft_veto": 0,
         "trump_block": 0
       },
-      "near_miss": [
-        {
-          "ticker": "RBRK",
-          "passed": [
-            "technical",
-            "news"
-          ],
-          "failed": "sector_momentum",
-          "insider_score": 0,
-          "insider_status": "not_evaluated",
-          "news_status": "ok"
-        }
-      ],
+      "near_miss": [],
       "trump": {
         "mentions": 0,
         "endorsements": 0,
@@ -2540,18 +2528,18 @@
       "reached_2of3": 23,
       "mean_near_miss_per_day": 0.77,
       "top_blocker_signal": "technical",
-      "top_blocker_pct": 44.4,
+      "top_blocker_pct": 45.5,
       "insider": {
         "scored": 0,
         "zero": 21,
         "unavailable": 0,
-        "not_evaluated": 99
+        "not_evaluated": 105
       },
       "news": {
-        "ok": 64,
+        "ok": 66,
         "empty": 0,
         "outage": 0,
-        "unknown": 56
+        "unknown": 60
       },
       "insider_unavailable_days": 0,
       "news_outage_days": 0
@@ -2749,7 +2737,7 @@
       ],
       "suggested_action_detail": "Exit fully on bounce toward SMA200",
       "source": "rules",
-      "rec_id": "071d10d7",
+      "rec_id": "7b3247f3",
       "ticker": "NBIS",
       "quote": {
         "ticker": "NBIS",
@@ -3865,21 +3853,21 @@
           "published": "2026-12-30T13:50:50Z"
         },
         {
-          "headline": "Nebius Is Worth $27 Billion and Wants to Spend Up to $45 Billion Next Year. Buy or Sell? - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbnZZTDVZZ3h6STBXdThCN2ZYb2lrVzlTTThsWjYyM2JnVTRlYVlrRmdvSEVaSWg2MEstVWFGOWQ3OW1GXzJIUWd4dWxMZm45N1ZxME5FSlBQbm9MOUNjZ0IwbHAwUm1yek9CN2dnY0hPbDUyMGZlNHBBQmQtVnVLMmt1a3Jyd1B0QVprazY0VHFzWFdKb2pDenJOSWF6c1dod1otdWd0VGVWNk9SOG9DTUt5TjEtVGtYcmY0MExJU09pODlsclIw?oc=5",
-          "source": "24/7 Wall St.",
-          "published": "Wed, 30 Dec 2026 16:42:00 GMT"
+          "headline": "NBIS: Nebius Group N.V. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lSUc1WHhWX1MtZ1VIaDRHUUF6WGxXb1p2cHMtZU9xS3Y1Qmh2QkxkSzVpSXJYVTVCRmNNRDNmUk5jbFY2Z2k0RW1R?oc=5",
+          "source": "Stocktwits",
+          "published": "Wed, 30 Dec 2026 17:51:57 GMT"
         },
         {
-          "headline": "Nebius: A Low-Risk, High-Reward Neocloud Play For 2027 - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3k5b3NTaW1XRDRiUTVRa1Jyc3ZiZmNGeTA0QWFmQWx1VG5ja2cwb3UwemxHaVFEdlBYTjc4NThYbXRrZENsNGtlX3ZVYzZnNk40ajBjTzBLZ3ZPbVNRMm1ydXMwOGpKSk1QUTkwdkNlVUxKY2xpQ3lvRUNyb2ZSNk5YQzhwZ1k5NWhULU9rSTEtMDFqSmpCOA?oc=5",
+          "headline": "Nebius: This AI Cloud Wipeout Has Gone Too Far (Rating Upgrade) (NASDAQ:NBIS) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWW1EYl94Q0FyWW1ncTRYNlhLalNwS2RTTV9jWXRTTU5zN1ZSR21pc1dKVHVkZWc5UG5fYWVCb0hoTUJtN1ZlakVlYnpxVzQ5elNMUUNKczhVVnp6VmpQUVFMNTRMSU1PTHBjNVRCbGpERHZHa01zZmRCaEJZRG1qRmlvUGFjcnFKS3lMelZvRDZMdDBsZW9HSUxBd0lFUXR5S000?oc=5",
           "source": "Seeking Alpha",
-          "published": "Thu, 31 Dec 2026 04:43:00 GMT"
+          "published": "Tue, 29 Dec 2026 21:45:02 GMT"
         }
       ],
       "earnings": {
         "date": "2027-02-11",
-        "days_away": 41
+        "days_away": 40
       },
       "consensus": {
         "target_mean": 218.27274,
@@ -4024,7 +4012,7 @@
       "key_risks": [],
       "suggested_action_detail": "Scale in on dips toward SMA50; do not chase",
       "source": "rules",
-      "rec_id": "3ee6a7cb",
+      "rec_id": "dcda5139",
       "ticker": "AMZN",
       "quote": {
         "ticker": "AMZN",
@@ -4032,7 +4020,7 @@
         "prev_close": 271.8399963378906,
         "day_change_pct": -0.6695141806713845,
         "market_cap": 2919763279872,
-        "pe_ratio": 21.828617,
+        "pe_ratio": 21.810984,
         "high_52w": 284.0199890136719,
         "low_52w": 198.7899932861328,
         "sector": "Consumer Cyclical",
@@ -5080,6 +5068,30 @@
       },
       "news": [
         {
+          "headline": "1 Reason to Buy Amazon Stock for the New Year",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/1-reason-buy-amazon-stock-205001563.html",
+          "source": "Motley Fool",
+          "published": "2027-01-01T20:50:01Z"
+        },
+        {
+          "headline": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/worst-performing-magnificent-seven-stock-191501465.html",
+          "source": "Motley Fool",
+          "published": "2027-01-01T19:15:01Z"
+        },
+        {
+          "headline": "Here Comes 2027: Analysts Choose 3 Top Picks for the New Year",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/comes-2027-analysts-choose-3-190000724.html",
+          "source": "TipRanks",
+          "published": "2027-01-01T19:00:00Z"
+        },
+        {
+          "headline": "How Much Risk is AI Market Concentration Posing?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/much-risk-ai-market-concentration-180000925.html",
+          "source": "Kiplinger",
+          "published": "2027-01-01T18:00:00Z"
+        },
+        {
           "headline": "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
           "url": "https://finance.yahoo.com/markets/stocks/articles/delaware-decided-amazon-stock-abandoned-171112174.html",
           "source": "24/7 Wall St.",
@@ -5116,45 +5128,21 @@
           "published": "2027-01-01T12:58:40Z"
         },
         {
-          "headline": "Amazon, Meta and Google Keep Ohio\u2019s Full Tax Break Into the 2050s",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-meta-google-keep-ohio-124742722.html",
-          "source": "24/7 Wall St.",
-          "published": "2027-01-01T12:47:42Z"
-        },
-        {
-          "headline": "Opinion: \u201cThree to Four Trillion\u201d Is Going to Be Spent on AI Infrastructure, per Dan Ives. Time to Buy Nvidia?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-three-four-trillion-going-123740895.html",
-          "source": "TIKR",
-          "published": "2027-01-01T12:37:40Z"
-        },
-        {
-          "headline": "How Much Further Could Take-Two Stock Fall?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/much-further-could-two-stock-123243881.html",
-          "source": "Trefis",
-          "published": "2027-01-01T12:32:43Z"
-        },
-        {
-          "headline": "Cathie Wood Just Sold $7 Million of Amazon Across 2 ARK Funds",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-sold-7-121311129.html",
-          "source": "TIKR",
-          "published": "2027-01-01T12:13:11Z"
-        },
-        {
           "headline": "Amazon Just Locked Up 20 Years of Nuclear Power. Here's the Stock to Research Before Investing More in AMZN - 24/7 Wall St.",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWWNxZF9iNmlNdE5NMkY4YXA4MGtQLVZPdXNMcU9PYTQxWjhwaFpCdkk1elRuTWdZTGI4ajhiWk1NYUN0Z3BFeWhMNjNFLXNsbWdXQWpSWFVRaGF3YnExLWpndF9mVGRiQ0MxNkxHQnlyREF6YmNESkFmQTZjS080ZTJCYTVSMlpJNDBScDhIdHRTUjItSHVKSXcza2lxRHNzR0dLSWEyOUthbGZFSzVRbGp5SnhjSFU3ZEpNNDF6TXhnTVNwY2tSNkFwRnNRQ2drZV9oQlByY0I0YzBYVWh2NHl0dw?oc=5",
           "source": "24/7 Wall St.",
           "published": "Wed, 30 Dec 2026 12:33:00 GMT"
         },
         {
-          "headline": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2Q2eTAyRWQzZWFqX1BuQ2s5S1VYT0QxQ24yUnlOcklZZDRVcDRfMmVtbEthQlpXQUR6UTVyaHVIODdTV0tickZpNVAzMlJqRWFyX0J4OV9FcjNySTl2am4yOFdtZlJ0SDdMN0c3NW5id3RWdW9VTzdPelpCbkh5eU9rN0p1WFE3NmtGZXJ0aF80bEg2QkJyc1Y3OXZYVHctUnFweXM1RVdkSTlxeW1yME9GeHRHa2xzaUItOW5YRENtLUNxU3VqRng4bUdOdGFUQ01zdHdfdWMzYlRrNlRHd2pZS1JPV252RUx4MQ?oc=5",
+          "headline": "1 Reason to Buy Amazon Stock for the New Year - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVHJGX0dsNG9iUmtSX29ObHd1TEh2NU1HSzcydWx3c1E2WlE2R0NWelBTOHhVbUtyd091ZHlUaEtfQVpITGRrRERMYzQ1RVAxYzVPUGx1alZ6b2JYdVRrRlNCVWtjdDBEYmhYYlVkMUt6LU1tYmwyV3AzUGJteW01Z0tjTnZuME5ZN0Q5VkFCNzhuSTF2?oc=5",
           "source": "Yahoo Finance",
-          "published": "Thu, 31 Dec 2026 13:37:26 GMT"
+          "published": "Fri, 01 Jan 2027 20:50:01 GMT"
         }
       ],
       "earnings": {
         "date": "2027-02-04",
-        "days_away": 34
+        "days_away": 33
       },
       "consensus": {
         "target_mean": 327.2036,
@@ -5271,9 +5259,9 @@
         "percentile_in_sector": 27.3,
         "vs_own_history_percentile": null,
         "metric": "trailing_pe",
-        "metric_value": 22.17,
+        "metric_value": 21.81,
         "n_peers": 11,
-        "summary": "trailing pe 22.2 = 27th percentile in sector (fair)"
+        "summary": "trailing pe 21.8 = 27th percentile in sector (fair)"
       }
     },
     {
@@ -5288,7 +5276,7 @@
       ],
       "suggested_action_detail": "Exit fully on any bounce toward SMA50",
       "source": "rules",
-      "rec_id": "4aa5e592",
+      "rec_id": "b2723093",
       "ticker": "OKLO",
       "quote": {
         "ticker": "OKLO",
@@ -6418,7 +6406,7 @@
       ],
       "earnings": {
         "date": "2027-03-16",
-        "days_away": 74
+        "days_away": 73
       },
       "consensus": {
         "target_mean": 46.78261,
@@ -6616,9 +6604,9 @@
         "percentile_in_sector": 100.0,
         "vs_own_history_percentile": null,
         "metric": "price_to_sales",
-        "metric_value": 1317.62,
+        "metric_value": 1223.5,
         "n_peers": 12,
-        "summary": "price to sales 1317.6 = 100th percentile in sector (extreme)"
+        "summary": "price to sales 1223.5 = 100th percentile in sector (extreme)"
       }
     },
     {
@@ -6633,7 +6621,7 @@
       "key_risks": [],
       "suggested_action_detail": "Maintain current size; review on next earnings or 10%+ move",
       "source": "rules",
-      "rec_id": "da2ca139",
+      "rec_id": "844a7429",
       "ticker": "NFLX",
       "quote": {
         "ticker": "NFLX",
@@ -7752,7 +7740,7 @@
           "headline": "Netflix (NFLX) Could Chase A Risky Acquisition As Growth Slows - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHlQRmtKYjNoVmRJSG8waC04VkdRaW1UVUtKWEo4ZTJXeVdzQXVMTWg1S1BDdGd3eGlmbFRRT2JJZkhNaWtaNld2RmFtMGtpRUxtLTlHaDJ0YTViTkJYWUgxRDA2bWYzaFlfd2RTTXNlRW80cVI1cEE4SHExdzJwdjNXT0xfcXVBZXFhSGU3TTVCam1MZ2J0UUpRTQ?oc=5",
           "source": "Yahoo Finance",
-          "published": "Thu, 31 Dec 2026 00:10:00 GMT"
+          "published": "Thu, 31 Dec 2026 00:24:15 GMT"
         },
         {
           "headline": "Netflix Makes NFL History with 36 Million Christmas Day Viewers \u2014 but NFLX Stock Faces Warning - TipRanks",
@@ -7763,7 +7751,7 @@
       ],
       "earnings": {
         "date": "2027-01-21",
-        "days_away": 20
+        "days_away": 19
       },
       "consensus": {
         "target_mean": 83.24091,
@@ -7951,7 +7939,7 @@
       ],
       "suggested_action_detail": "Exit fully on any bounce toward SMA50",
       "source": "rules",
-      "rec_id": "9978a757",
+      "rec_id": "23648dd5",
       "ticker": "IREN",
       "quote": {
         "ticker": "IREN",
@@ -9067,21 +9055,21 @@
           "published": "2026-12-31T11:21:11Z"
         },
         {
-          "headline": "What to Know About the M&A Rumors Impacting IREN Stock Today - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOblR5ZVV4eXp5VEItWHFoQWZncExkbzhIV19OVExyYVJ0LUJrNGxDcVdOYUQyUkNfT0hlMzRLdW11RGp6Zk1nX29fdGxMVzF6ODdzelJzQVRFREVydFNmdWhqSW52QUZpdTloTlBvWTIyTjlpY2Y1NW9kUlhYcVVpMzA5UG8xUkN0SXRDOFVnNHNKb0JkSGVpNg?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Wed, 30 Dec 2026 21:26:40 GMT"
+          "headline": "IREN Plunges 70% in 2026 \u2014 Here\u2019s Why Analysts Are Still Backing the Stock - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORGpBUnY0eDZEX2h4MnhtcXkxbXJYaWR5bmFyZG5vcXg0eGtWYWNYMXFZTXNwaHdSS3BtU2t2SFBxaWhmaFpuN2taeW5qYnZPVlBqWHZOdVdUZW80d2RPZWV6WWJlR3Z4dHduZlNGd1B0WGZIaWxvZXpzaUZXYjI0QWFrRUk3UWtlRlpKQXZIMkw2eGU2V0o3ZlplY2N3Wm9HeVE?oc=5",
+          "source": "TipRanks",
+          "published": "Fri, 01 Jan 2027 19:02:24 GMT"
         },
         {
-          "headline": "IREN (IREN) Challenges 150 MW Texas Grid Ruling With Formal Complaint - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLUlpZHBkMFBiZVVKNUNlX2dFV2tObGtCQTFLQnZjcGhqMVhRWGJCVUtFR1hocDhjLUV3MnROUjZxeFJqSlVBYU1MU3JOd3JNNm12ODBhN2dSUjBvRTZPREsydk1iVGFXQnlvRkwyY0oybWJxemFXNktFa3ZoMU9HdWJiZHh0WHZFMGl3ag?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Fri, 01 Jan 2027 18:06:42 GMT"
+          "headline": "What to Know About the Texas Grid Dispute Pressuring IREN Stock Heading into 2027 - Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWHZoOFNxX1lmV29fUENTcWloUUE5cEJaSzlHd1o4SGNhRDU4eFFlcWN4SjMwNUM1YWpRZWxGNm0tZ19samp6R01GalMyLVRtTEYtUjliLUs1R2t4TXVDZEdSQkZrSXh5aG1haUNOdm9nMDhMcW9DZllhRHFkTmtJWTJKaHBrUnQ4aXM0SVdHTk82eXZzcUNEWHZNTDlvekFLQUNwZHFGTWFxMzFGRExFT3RUR19UcHdjcE5RT2R1YmNQdmM?oc=5",
+          "source": "Barchart.com",
+          "published": "Thu, 31 Dec 2026 20:04:19 GMT"
         }
       ],
       "earnings": {
         "date": "2027-02-04",
-        "days_away": 34
+        "days_away": 33
       },
       "consensus": {
         "target_mean": 46.32091,
@@ -9194,9 +9182,9 @@
         "percentile_in_sector": 100.0,
         "vs_own_history_percentile": null,
         "metric": "forward_pe",
-        "metric_value": 50.89,
+        "metric_value": 46.78,
         "n_peers": 12,
-        "summary": "forward pe 50.9 = 100th percentile in sector (extreme)"
+        "summary": "forward pe 46.8 = 100th percentile in sector (extreme)"
       }
     },
     {
@@ -9210,7 +9198,7 @@
       "key_risks": [],
       "suggested_action_detail": "Maintain current size; review on next earnings or 10%+ move",
       "source": "rules",
-      "rec_id": "7f655fea",
+      "rec_id": "63dbb25d",
       "ticker": "FBL",
       "quote": {
         "ticker": "FBL",
@@ -10302,6 +10290,12 @@
           "published": "Wed, 30 Dec 2026 15:29:32 GMT"
         },
         {
+          "headline": "FBL Jan 2027 26.000 put (FBL270115P00026000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95VkNoczR4bTdYVHpNVWxTMkdyTk16dmo5SU9ZWXVGZ20yTVZISmppNmtYVlR3blc3YXVqS0FMZVN3Ynk4ZEJCaWZNa25IS09KOWp0Q2IzSUcwTGc1UFU1LXNjcU14dDl1VTY1SFFqaw?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "published": "Wed, 30 Dec 2026 18:54:53 GMT"
+        },
+        {
           "headline": "FBL Jun 2027 31.000 put (FBL270617P00031000) interactive stock chart - Yahoo Finance UK",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGU1VDNFZ5UFNHdnNidVM1Sk0wbTY5d0FNN2VReHlMbTAyVVJUWEp3MUsyaHVqZDR2N2NGVURQOWcyb1dLUmZjemNzS284dEEzcFk5VnBieVRjMTFkdnVzdGhiODdDZDFLWk1ySA?oc=5",
           "source": "Yahoo Finance UK",
@@ -10326,16 +10320,10 @@
           "published": "Wed, 30 Dec 2026 22:26:36 GMT"
         },
         {
-          "headline": "FBL Jan 2027 29.000 put (FBL270115P00029000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOa0RrdlQ4Y2xpRGhlRUt2ZlVrSmc3YXNUY292RW9CMExRcGc2Tk1tQk1HT2JPT3IwNXBuU0VGUWdXTjJxa2ZCR1JkODhrYkxyQlBPcnlzQ3BhUVpadElqams1N1Y?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "published": "Sun, 27 Dec 2026 07:29:17 GMT"
-        },
-        {
-          "headline": "FBL Jan 2027 34.000 call (FBL270115C00034000) interactive stock chart - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LaHB0SjZzZUpVZGJObXd4RU5YZGUwN19mWmc1Y0ZjWktxZE90RnJjTjNGMVhQc0hlcVJYbGdPRkZiYUdpcFgwQWZkb2ZQZ1l6bU56Y0FNSVdZcFN6c21seFNPcldXMWlhNVdyMw?oc=5",
+          "headline": "FBL Jan 2027 23.000 call (FBL270115C00023000) stock historical prices and data - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BN3NnM1ZRbzE2RVlNenlGakZ2V0FiamgzYW0yRTBtUzN4UHBvM2RYVGd4SDYxM1FZNEd4eVNwaGpoMUFockNBX25jN3FXWXhwaTgwN2M3dG9ZbEFobnJxOW1YUWF0d1pSVWFGRTNmZw?oc=5",
           "source": "Yahoo Finance UK",
-          "published": "Mon, 28 Dec 2026 16:06:30 GMT"
+          "published": "Wed, 30 Dec 2026 04:21:30 GMT"
         }
       ],
       "earnings": null,
@@ -10428,7 +10416,7 @@
       "key_risks": [],
       "suggested_action_detail": "Trim immediately to bring weight under 25%",
       "source": "rules",
-      "rec_id": "df3e43a3",
+      "rec_id": "6af1254f",
       "ticker": "META",
       "quote": {
         "ticker": "META",
@@ -11484,6 +11472,36 @@
       },
       "news": [
         {
+          "headline": "Hochul gives OpenAI, Google and Musk\u2019s SpaceX 72 hours to report AI disasters\u2014but most of the law\u2019s triggers require the damage to be done first",
+          "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html",
+          "source": "Fortune",
+          "published": "2027-01-01T22:37:00Z"
+        },
+        {
+          "headline": "Meta (META) Stock Looks Like A Bargain On Earnings",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-bargain-210755065.html",
+          "source": "Simply Wall St.",
+          "published": "2027-01-01T21:07:55Z"
+        },
+        {
+          "headline": "Opinion: \u201cMeta Could Benefit From an AI Bust,\u201d per Dan Niles. Here Are His Other 2027 Picks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-meta-could-benefit-ai-210501612.html",
+          "source": "TIKR",
+          "published": "2027-01-01T21:05:01Z"
+        },
+        {
+          "headline": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html",
+          "source": "Simply Wall St.",
+          "published": "2027-01-01T20:07:01Z"
+        },
+        {
+          "headline": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/worst-performing-magnificent-seven-stock-191501465.html",
+          "source": "Motley Fool",
+          "published": "2027-01-01T19:15:01Z"
+        },
+        {
           "headline": "AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027",
           "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-vs-reddit-look-growth-184033007.html",
           "source": "Motley Fool",
@@ -11514,36 +11532,6 @@
           "published": "2027-01-01T12:49:12Z"
         },
         {
-          "headline": "Amazon, Meta and Google Keep Ohio\u2019s Full Tax Break Into the 2050s",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-meta-google-keep-ohio-124742722.html",
-          "source": "24/7 Wall St.",
-          "published": "2027-01-01T12:47:42Z"
-        },
-        {
-          "headline": "Living On AOM? One Fall Took $200,000 Off $1M",
-          "url": "https://finance.yahoo.com/markets/options/articles/living-aom-one-fall-took-124031106.html",
-          "source": "Trefis",
-          "published": "2027-01-01T12:40:31Z"
-        },
-        {
-          "headline": "Opinion: \u201cThree to Four Trillion\u201d Is Going to Be Spent on AI Infrastructure, per Dan Ives. Time to Buy Nvidia?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-three-four-trillion-going-123740895.html",
-          "source": "TIKR",
-          "published": "2027-01-01T12:37:40Z"
-        },
-        {
-          "headline": "Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don\u2019t Have",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-passive-investing-111733174.html",
-          "source": "24/7 Wall St.",
-          "published": "2027-01-01T11:17:33Z"
-        },
-        {
-          "headline": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/openai-anthropic-meta-just-went-103401250.html",
-          "source": "Motley Fool",
-          "published": "2027-01-01T10:34:01Z"
-        },
-        {
           "headline": "Meta Stock Slips for 3rd Straight Day: What's Going On? - Benzinga",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHZrNUY1X3FIZ1hyampYTXVhVG45eDhwTnYzM21uRThPd191M2pNeElEVm1iR2FZMHJPY3NmSzJLN0RjbHlzZ042Y3d2bi1scmZmcGVpY24xd0hMTW5GNzRqSThTM0p0U3VxNUhNTFljR3hTMHNqM0RGbFJqcU5GT2tXLUcyNG8tVS1MUjRSUDJoYzhiU21QMUwwX2hLQ2c5RlgtRmQ0U2tXb0lDeGlrUnFPVQ?oc=5",
           "source": "Benzinga",
@@ -11558,7 +11546,7 @@
       ],
       "earnings": {
         "date": "2027-01-27",
-        "days_away": 26
+        "days_away": 25
       },
       "consensus": {
         "target_mean": 840.88336,
@@ -11698,12 +11686,12 @@
       },
       "valuation": {
         "tier": "expensive",
-        "percentile_in_sector": 87.5,
+        "percentile_in_sector": 75.0,
         "vs_own_history_percentile": null,
         "metric": "trailing_pe",
-        "metric_value": 24.88,
+        "metric_value": 23.99,
         "n_peers": 8,
-        "summary": "trailing pe 24.9 = 88th percentile in sector (expensive)"
+        "summary": "trailing pe 24.0 = 75th percentile in sector (expensive)"
       }
     },
     {
@@ -11719,7 +11707,7 @@
       ],
       "suggested_action_detail": "Exit fully on bounce toward SMA200",
       "source": "rules",
-      "rec_id": "16c2740e",
+      "rec_id": "5b3bec03",
       "ticker": "INTC",
       "quote": {
         "ticker": "INTC",
@@ -12775,6 +12763,12 @@
       },
       "news": [
         {
+          "headline": "AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-11-stock-10-years-230749405.html",
+          "source": "24/7 Wall St.",
+          "published": "2027-01-01T23:07:49Z"
+        },
+        {
           "headline": "Taiwan Semiconductor\u2019s CEO Dismissed Rival Fabs With \u201cThere Are No Shortcuts\u201d\u2014Why I Can\u2019t Stop Buying",
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-ceo-dismissed-rival-154517339.html",
           "source": "24/7 Wall St.",
@@ -12829,27 +12823,21 @@
           "published": "2026-12-31T21:08:35Z"
         },
         {
-          "headline": "AMD vs. Intel: Here\u2019s the 1 I\u2019d Buy Heading Into 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-intel-1-d-204402089.html",
-          "source": "Motley Fool",
-          "published": "2026-12-31T20:44:02Z"
+          "headline": "Intel Is Trapped at $57 With China Orders Piling Up\u2014Why 2027 Breaks the Lock - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVFlNVjdoNG42WDliZlgxNTliTW05UlJEcXBLa1l0aUR3bFV5WFdUNkdLTmExcklhLWtXWFJDVC1pT3VaMzNXQzFXVUpQaFduN1BiOGZmR3ZYeENHVVdjN1FnbUhyMXhibEFkaWQ1bF9WbXk3RHI1X21PdnRzQkp4TXFLQjJMLWR0Wkl6MUlTcUxnSEpwR0ZCMUVn?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Wed, 30 Dec 2026 15:47:20 GMT"
         },
         {
           "headline": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price. - The Motley Fool",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeU9PdGxzV1c4VzkzVVpQMGx5N3FRa0dvSDUzVUFfUnVuRTdUXzBYblhnMGRERzZ2N2VaVUR2WHU0cGNWcUZKeEJlZ0U2eS0tZC1zMGdkV0RpaTd2MDEwUGNQd2xaRzJPN3BZeGdKVlJ0U0FaNUJSWGVMMklLZlUtLXROM3BkSEQ1clFqNWNnd3I5SHNHVkFBdXcxX0otNHgzOGMxbHUxd19fbGh4Q3F3UXVBQk1RYld2MHB1VU1Xa1BJM2tTZFlDWkJNTHg3STFMUE9KdlU2TVhfZ3B4SXhGelkxbjlrMUJYXzI2UWVVb0JFaWc?oc=5",
           "source": "The Motley Fool",
           "published": "Fri, 01 Jan 2027 00:36:00 GMT"
-        },
-        {
-          "headline": "Intel Is Trapped at $57 With China Orders Piling Up\u2014Why 2027 Breaks the Lock - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVFlNVjdoNG42WDliZlgxNTliTW05UlJEcXBLa1l0aUR3bFV5WFdUNkdLTmExcklhLWtXWFJDVC1pT3VaMzNXQzFXVUpQaFduN1BiOGZmR3ZYeENHVVdjN1FnbUhyMXhibEFkaWQ1bF9WbXk3RHI1X21PdnRzQkp4TXFLQjJMLWR0Wkl6MUlTcUxnSEpwR0ZCMUVn?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Wed, 30 Dec 2026 15:47:20 GMT"
         }
       ],
       "earnings": {
         "date": "2027-01-28",
-        "days_away": 27
+        "days_away": 26
       },
       "consensus": {
         "target_mean": 87.21951,
@@ -12962,9 +12950,9 @@
         "percentile_in_sector": 92.9,
         "vs_own_history_percentile": null,
         "metric": "forward_pe",
-        "metric_value": 31.81,
+        "metric_value": 30.95,
         "n_peers": 14,
-        "summary": "forward pe 31.8 = 93th percentile in sector (extreme)"
+        "summary": "forward pe 30.9 = 93th percentile in sector (extreme)"
       }
     },
     {
@@ -12979,7 +12967,7 @@
       ],
       "suggested_action_detail": "Exit fully on any bounce toward SMA50",
       "source": "rules",
-      "rec_id": "dfe8c6d0",
+      "rec_id": "0a40aeef",
       "ticker": "FPS",
       "quote": {
         "ticker": "FPS",
@@ -12987,7 +12975,7 @@
         "prev_close": 21.979999542236328,
         "day_change_pct": -2.3202922634362646,
         "market_cap": 6536088064,
-        "pe_ratio": 44.729168,
+        "pe_ratio": 48.795452,
         "high_52w": 64.58999633789062,
         "low_52w": 18.0,
         "sector": "Industrials",
@@ -13925,15 +13913,15 @@
           "published": "Fri, 11 Dec 2026 08:00:00 GMT"
         },
         {
-          "headline": "FPS Jan 2027 31.000 call (FPS270108C00031000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ITUpmWGhmTFljSUNZRnJHdHpLVkQwa21rSUIwX28teUZFaWxWODdTNDBNNGJaRnFNaWN6U3dIa0JSazNPZ1VLZGozblZheGJmVk9FSkhISmwyU09fWFFISTd5Ymg?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "published": "Fri, 01 Jan 2027 04:42:20 GMT"
+          "headline": "How Much Upside is Left in Forgent Power (FPS)? Wall Street Analysts Think 84.58% - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGxBSVZRM1B0am5TYWRhREF1MXlkX05PZ2MzSVZiSFNZUHQ3ZEIycTNZQkVpWjFPSzVlaVFNRVpWU25UWFl1UlVES25EdDlXMW16Y1UwWi1GRkFteEJmQThndXo4azlia0lOREM4dE41RDE2WHVoN1FJSFFBdW5kc3pOUVRlQ25KOFBwUXRxa2hOZ3MwWlZQMnNGMHJYcWUwa2hKRg?oc=5",
+          "source": "Nasdaq",
+          "published": "Thu, 03 Dec 2026 08:00:00 GMT"
         }
       ],
       "earnings": {
         "date": "2027-02-15",
-        "days_away": 45
+        "days_away": 44
       },
       "consensus": {
         "target_mean": 38.0,
@@ -14046,9 +14034,9 @@
         "percentile_in_sector": 100.0,
         "vs_own_history_percentile": null,
         "metric": "trailing_pe",
-        "metric_value": 53.86,
+        "metric_value": 48.8,
         "n_peers": 12,
-        "summary": "trailing pe 53.9 = 100th percentile in sector (extreme)"
+        "summary": "trailing pe 48.8 = 100th percentile in sector (extreme)"
       }
     },
     {
@@ -14064,7 +14052,7 @@
       ],
       "suggested_action_detail": "Exit fully on bounce toward SMA200",
       "source": "rules",
-      "rec_id": "91e53ebb",
+      "rec_id": "7b94d9bb",
       "ticker": "AMAT",
       "quote": {
         "ticker": "AMAT",
@@ -14072,7 +14060,7 @@
         "prev_close": 291.1300048828125,
         "day_change_pct": -1.679667010071964,
         "market_cap": 225307377664,
-        "pe_ratio": 23.177326,
+        "pe_ratio": 22.681458,
         "high_52w": 723.0,
         "low_52w": 268.8699951171875,
         "sector": "Technology",
@@ -15180,21 +15168,21 @@
           "published": "2026-12-31T06:08:13Z"
         },
         {
-          "headline": "Applied Materials Stock Halved Despite A Record Quarter - Trefis",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU3VzUTZENWJNazN1MEVJTkxnZGV3Q2xvS19XcGoyQXdzOU55aWppYzhzU080MHhPVnMwbEVuZ0hDTzlZQlNrRjc3UUFoSkktSG05UGtic295TXkzWjNaSHRFaWRhTkV6QWZaU3ZDdjA0RFFfWTJMUTJ2SE8teHZOeVF2SmU0YWo5OGdqYjJHQzlFYXhFRnNrdl93RXRJZ25KNVB0OWpWYlBZUVRmN3NnbjJKN0NycDA?oc=5",
-          "source": "Trefis",
-          "published": "Thu, 31 Dec 2026 12:50:40 GMT"
+          "headline": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: \u2018Communication-Services And Technology Most Undervalued\u2019 - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMWxYMnR3d0dYYlBiWlpKU3lBRGwtV0w0M0hIRHY3NzBhRmFlSWJ5M0xzZklwZi1hNGd6aXBiMGlvTlIySXNQeWZjdlNlM0FwZ2pWNWpvdnVYa2NYTlhoZmdaRGVFeDBTRWVCTENKamRpdkdvb3FyYWFnYlRNLXktOFo5RE5mX2tKSDhMNWlqNHpya0ZCSENXX0dUa3JKdDQ5NXV0cmEtRW1Vb25VeVhOenU1RE5Tc21HS1NwaUFCbG94ei13cTJxdHphcklCX25BOUZoNDJZXy1ZN3pVV280V0w2b1hKdDBCZHkxbHNDaEtjcmVhLUVON21n?oc=5",
+          "source": "Stocktwits",
+          "published": "Fri, 01 Jan 2027 13:56:19 GMT"
         },
         {
-          "headline": "Applied Materials (AMAT) Stock Looks Fairly Valued At Current Cash Flow Levels - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWHprZU50R2VjMm94MEhQbU0xdVVuX3d5REotY2hjSUVuWU1jOFY2WFdUVG03OXhSMTBNS0M5ajNZa1FmSkVNbXlsZEc0amFWLUcyWlNXOFAwSExfeDhVTE9ydGFUSk1kdVdYMndKeDRqQ3A2cW9odjBKZlRBVk1VSE1ydFM0MnhWS19zc19zZ3RjZ1ZXQzZOenY0RFdtV2J2?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Mon, 07 Dec 2026 08:00:00 GMT"
+          "headline": "AMAT Jan 2027 317.500 call (AMAT270108C00317500) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBYnI2eUpDYTk2QVZYTW1QQjNlR1pyenNoWm11X1RvWmtHNkQzQzRHN001X2ZKSTFIaVVMQ0JoVU1ZNzlxZWtrYW5hem1DUnNHZ0UwOUZkc2U1clRrd244VHNLb3JPdw?oc=5",
+          "source": "Yahoo Finance UK",
+          "published": "Fri, 01 Jan 2027 21:30:11 GMT"
         }
       ],
       "earnings": {
         "date": "2027-02-11",
-        "days_away": 41
+        "days_away": 40
       },
       "consensus": {
         "target_mean": 539.6857,
@@ -15393,9 +15381,9 @@
         "percentile_in_sector": 50.0,
         "vs_own_history_percentile": null,
         "metric": "trailing_pe",
-        "metric_value": 23.18,
+        "metric_value": 22.68,
         "n_peers": 14,
-        "summary": "trailing pe 23.2 = 50th percentile in sector (fair)"
+        "summary": "trailing pe 22.7 = 50th percentile in sector (fair)"
       }
     },
     {
@@ -15409,7 +15397,7 @@
       "key_risks": [],
       "suggested_action_detail": "Scale in on dips toward SMA50; do not chase",
       "source": "rules",
-      "rec_id": "462318a1",
+      "rec_id": "e982370f",
       "ticker": "GD",
       "quote": {
         "ticker": "GD",
@@ -15417,7 +15405,7 @@
         "prev_close": 382.8599853515625,
         "day_change_pct": -0.5354405974514003,
         "market_cap": 102903889920,
-        "pe_ratio": 22.413773,
+        "pe_ratio": 21.92343,
         "high_52w": 395.9700012207031,
         "low_52w": 312.5299987792969,
         "sector": "Industrials",
@@ -16528,7 +16516,7 @@
           "headline": "General Dynamics Corporation (GD) stock price, news, quote and history - Yahoo Finance UK",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2THl3TnNLMTRkR2NfaERfaXBiNldHZXI2WlVGbWplOHE4eDJsRDM2YXo3cnlWZ0pjcmFETWs0TFRKZWxGR1FtUzJMWkRTZmMxaC1FbFpVWG9hakVXX01N?oc=5",
           "source": "Yahoo Finance UK",
-          "published": "Fri, 01 Jan 2027 01:44:26 GMT"
+          "published": "Fri, 01 Jan 2027 10:48:38 GMT"
         },
         {
           "headline": "What Could GD Stock Be Worth In Three Years? - Trefis",
@@ -16539,7 +16527,7 @@
       ],
       "earnings": {
         "date": "2027-01-27",
-        "days_away": 26
+        "days_away": 25
       },
       "consensus": {
         "target_mean": 413.23544,
@@ -16688,13 +16676,13 @@
         ]
       },
       "valuation": {
-        "tier": "fair",
-        "percentile_in_sector": 33.3,
+        "tier": "cheap",
+        "percentile_in_sector": 16.7,
         "vs_own_history_percentile": null,
         "metric": "trailing_pe",
-        "metric_value": 22.41,
+        "metric_value": 21.92,
         "n_peers": 12,
-        "summary": "trailing pe 22.4 = 33th percentile in sector (fair)"
+        "summary": "trailing pe 21.9 = 17th percentile in sector (cheap)"
       }
     },
     {
@@ -16709,7 +16697,7 @@
       "key_risks": [],
       "suggested_action_detail": "Maintain current size; review on next earnings or 10%+ move",
       "source": "rules",
-      "rec_id": "0dbd3d0a",
+      "rec_id": "24f22fb8",
       "ticker": "RUN",
       "quote": {
         "ticker": "RUN",
@@ -16717,7 +16705,7 @@
         "prev_close": 8.34000015258789,
         "day_change_pct": -2.7577996607023527,
         "market_cap": 1962300800,
-        "pe_ratio": 3.9560976,
+        "pe_ratio": 4.095959,
         "high_52w": 21.40999984741211,
         "low_52w": 6.599999904632568,
         "sector": "Technology",
@@ -17825,21 +17813,21 @@
           "published": "2026-12-16T15:44:00Z"
         },
         {
+          "headline": "Has Madison Square Garden Entertainment (MSGE) Stock Run Ahead Of Cash Flow? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3VseWRqd0ZsME1Nb3Vrb3pCOGVGVHNmWHdjbUNUY2djRjFIcjl2enR2azN2Z0ZXdk80ZDZ4VUdKV3J3V09SYjlDU3JHWGM3blpuN1ZxaDA2ei1mZlpuaHNfTzZEaUhJUkQyWmdDSy1KRHl2SmU5cGlyYlVBLUZhUHJOWXFDQTQ1RGlqdXZ6VW1PWmVRWFBwNF9FZmQ0STNLcHNFbGV2TTk?oc=5",
+          "source": "Yahoo Finance",
+          "published": "Fri, 01 Jan 2027 22:05:45 GMT"
+        },
+        {
           "headline": "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027? - Nasdaq",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTFkN2RzMHczeWVRYm5mX2J6Z19Eekx1ZEZfT2NQaDhnNjVpYjhRNFA2a280OVdhOXMzd1g3c0VTZWpLbUNLVXFybkU2Z3JXcjNhOERYQm5sWjhLOVE5NXcwYXotRUlwMUx0MWJfNU0xUHRRbnJuZjdHSS1wZ05pRGVnLUxfa3pmWm5yeWk2Yw?oc=5",
           "source": "Nasdaq",
           "published": "Fri, 01 Jan 2027 11:56:00 GMT"
-        },
-        {
-          "headline": "Is Laureate Education (LAUR) Stock Reasonable After A 222% Run? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY0FqWHh1NUc3c0xxODRzQm12WFQtMDRiVjZranBhVXJjOGVDb2hsTFBBM1AyRjQyaGdFV0lwV0NoWlpCRmtWNk52VnMzUTc2RGZNbHlWQTh0Mm9Jc180T1B3aFQtd3hleDZBWF95RTZsQ1FFNERveTJXS1lFSENaT2hkczgtWkVFVTc4RlM0Z0RwYUxiZjROSnJQSWhkZ2xIOG02c0NjeU8?oc=5",
-          "source": "Yahoo Finance",
-          "published": "Fri, 01 Jan 2027 06:06:35 GMT"
         }
       ],
       "earnings": {
         "date": "2027-02-25",
-        "days_away": 55
+        "days_away": 54
       },
       "consensus": {
         "target_mean": 13.35294,
@@ -17962,9 +17950,9 @@
         "percentile_in_sector": 0.0,
         "vs_own_history_percentile": null,
         "metric": "trailing_pe",
-        "metric_value": 3.96,
+        "metric_value": 4.1,
         "n_peers": 14,
-        "summary": "trailing pe 4.0 = 0th percentile in sector (cheap)"
+        "summary": "trailing pe 4.1 = 0th percentile in sector (cheap)"
       }
     }
   ],
@@ -19075,7 +19063,7 @@
   },
   "idea_queue": {
     "prune_stats": {
-      "dropped_open": 0,
+      "dropped_open": 9,
       "expired_pass": 0
     }
   }
